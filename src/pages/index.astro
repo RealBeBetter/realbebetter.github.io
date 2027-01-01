@@ -18,7 +18,7 @@ const fmt = (d: Date) =>
 
     <div class="hero-grid">
       <h1 class="hero-title rise rise-1">
-        Real<br /><em>BeBetter</em><span class="dot">.</span>
+        Real<em>BeBetter</em><span class="dot">.</span>
       </h1>
       <p class="hero-vertical rise rise-2" aria-hidden="true">有一分热 · 发一分光</p>
     </div>
@@ -115,7 +115,8 @@ const fmt = (d: Date) =>
   }
   .hero-title {
     font-family: var(--serif);
-    font-size: clamp(84px, 13.5vw, 196px);
+    font-size: clamp(44px, 11.5vw, 168px);
+    white-space: nowrap;
     font-weight: var(--serif-weight);
     line-height: 0.94;
     letter-spacing: -0.025em;
