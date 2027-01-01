@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="404 — RealBeBetter">
+  <section class="wrap page">
+    <p class="mono-label rise"><span class="accent">Error</span> / 404</p>
+    <h1 class="rise rise-1">Nothing here<em>.</em></h1>
+    <p class="zh rise rise-2">这一页不存在，或者已经搬家了。</p>
+    <p class="links rise rise-3">
+      <a href="/">Index →</a>
+      <a href="/archive/">Archive →</a>
+      <a href="/search/">Search →</a>
+    </p>
+  </section>
+</Base>
+
+<style>
+  .accent { color: var(--accent); }
+  .page { padding-top: 96px; }
+  h1 { font-family: var(--serif); font-size: clamp(56px, 9vw, 120px); font-weight: 480; letter-spacing: -0.025em; line-height: 1; margin: 24px 0 32px; }
+  h1 em { font-style: normal; color: var(--accent); }
+  .zh { color: var(--ink-2); font-size: 17px; }
+  .links { display: flex; gap: 36px; margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--hairline-strong); font-family: var(--serif); font-size: 20px; }
+  .links a:hover { color: var(--accent); }
+</style>

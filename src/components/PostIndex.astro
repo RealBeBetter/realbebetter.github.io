@@ -1,0 +1,75 @@
+---
+interface Post {
+  id: string;
+  data: { title: string; date: Date; category: string; tags: string[] };
+}
+interface Props { posts: Post[] }
+const { posts } = Astro.props;
+const fmt = (d: Date) =>
+  `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
+---
+
+<ol class="post-index">
+  {
+    posts.map((p, i) => (
+      <li>
+        <a href={`/posts/${p.id}/`}>
+          <span class="no">{String(i + 1).padStart(2, '0')}</span>
+          <span class="date">{fmt(p.data.date)}</span>
+          <span class="title">{p.data.title}</span>
+          <span class="cat">{p.data.category}</span>
+          <span class="arrow">→</span>
+        </a>
+      </li>
+    ))
+  }
+</ol>
+
+<style>
+  .post-index { list-style: none; }
+  .post-index a {
+    display: grid;
+    grid-template-columns: 52px 104px minmax(0, 1fr) 150px 28px;
+    align-items: baseline;
+    gap: 24px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .no, .date {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+  }
+  .no { color: var(--accent); }
+  .title {
+    font-family: var(--serif);
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    transition: transform 0.4s var(--ease), color 0.3s;
+  }
+  .cat {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-align: right;
+    color: var(--muted);
+  }
+  .arrow {
+    font-family: var(--serif);
+    font-size: 20px;
+    text-align: right;
+    color: var(--muted);
+    transition: transform 0.4s var(--ease), color 0.3s;
+  }
+  .post-index a:hover .title { transform: translateX(10px); color: var(--accent); }
+  .post-index a:hover .arrow { transform: translateX(6px); color: var(--accent); }
+  @media (max-width: 900px) {
+    .post-index a { grid-template-columns: 40px minmax(0, 1fr) 24px; gap: 16px; }
+    .date, .cat { display: none; }
+    .title { font-size: 22px; }
+  }
+</style>

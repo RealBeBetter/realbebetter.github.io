@@ -1,21 +1,21 @@
 {
-  "name": "blog",
-  "version": "1.0.0",
-  "author": "Real",
-  "homepage": "https://realbebetter.github.io",
+  "name": "realbebetter-blog",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "vuepress dev . --open --host \"localhost\"",
-    "build": "vuepress build ."
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^6.0.3",
+    "@fontsource-variable/inter": "^6.0.2",
+    "@fontsource/ibm-plex-mono": "^6.0.2",
+    "astro": "^7.5.8",
+    "@astrojs/sitemap": "^3.7.0"
   },
   "devDependencies": {
-    "@vuepress/plugin-back-to-top": "^1.9.7",
-    "@vuepress/plugin-nprogress": "^1.9.7",
-    "vuepress": "1.8.2",
-    "vuepress-theme-reco": "1.6.10"
-  },
-  "description": "Real's personal blog.",
-  "dependencies": {
-    "vuepress-plugin-reading-progress": "^1.0.10",
-    "vuepress-plugin-serve": "^2.0.4"
+    "pagefind": "^1.5.0"
   }
 }

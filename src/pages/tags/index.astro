@@ -1,0 +1,41 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { slugify } from '../../lib';
+
+const posts = await getCollection('posts');
+const counts = new Map<string, number>();
+for (const p of posts) for (const t of p.data.tags) counts.set(t, (counts.get(t) ?? 0) + 1);
+const tags = [...counts.entries()].map(([name, count]) => ({ name, count })).sort((a, b) => b.count - a.count);
+---
+
+<Base title="Tags — RealBeBetter" current="tags">
+  <section class="wrap page">
+    <p class="mono-label rise"><span class="accent">Tags</span> / {tags.length} tags</p>
+    <h1 class="rise rise-1">Index of tags<em>.</em></h1>
+    <ul>
+      {
+        tags.map((t) => (
+          <li>
+            <a href={`/tags/${slugify(t.name)}/`}>
+              <span class="name">#{t.name}</span>
+              <span class="count">{t.count}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .accent { color: var(--accent); }
+  .page { padding-top: 72px; }
+  h1 { font-family: var(--serif); font-size: clamp(52px, 7.5vw, 96px); font-weight: 480; letter-spacing: -0.025em; line-height: 1.05; margin: 24px 0 56px; }
+  h1 em { font-style: normal; color: var(--accent); }
+  ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); column-gap: 56px; border-top: 1px solid var(--hairline-strong); }
+  li a { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--hairline); }
+  .name { font-family: var(--serif); font-size: 22px; transition: transform 0.4s var(--ease), color 0.3s; }
+  .count { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+  li a:hover .name { transform: translateX(8px); color: var(--accent); }
+</style>

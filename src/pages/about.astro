@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="About — RealBeBetter" current="about">
+  <section class="wrap page">
+    <p class="mono-label rise"><span class="accent">About</span> / RealBeBetter</p>
+    <h1 class="rise rise-1">
+      Hi, I'm <em>Real</em><span class="dot">.</span>
+    </h1>
+    <div class="grid">
+      <div class="body rise rise-2">
+        <p class="lead">
+          I specialize in AI development, focused on bringing large language
+          models into real-world products. I mainly work with Go and Java,
+          building backend systems and microservices; Python and PHP are also
+          in the toolbox.
+        </p>
+        <p>
+          主攻 Go / Java 后端与微服务，擅长 AI 开发与大模型落地。这个博客从
+          2021 年写起，记录学习、项目与日常——有一分热，发一分光。
+        </p>
+        <p>
+          大学期间写过前端，转过后端；现在关注如何把 AI 做成真正可用的产品，
+          而不是演示。Coding, reading, music。
+        </p>
+      </div>
+      <dl class="facts rise rise-3">
+        <div><dt>GitHub</dt><dd><a href="https://github.com/RealBeBetter" target="_blank" rel="noopener">@RealBeBetter ↗</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:swrely@qq.com">swrely@qq.com ↗</a></dd></div>
+        <div><dt>Focus</dt><dd>Go · Java · AI</dd></div>
+        <div><dt>Writing since</dt><dd>2021</dd></div>
+      </dl>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .accent, .dot { color: var(--accent); }
+  .page { padding-top: 72px; }
+  h1 {
+    font-family: var(--serif);
+    font-size: clamp(56px, 8.5vw, 116px);
+    font-weight: 480;
+    letter-spacing: -0.025em;
+    line-height: 1;
+    margin: 24px 0 64px;
+  }
+  h1 em { font-style: italic; font-weight: 420; }
+  .grid {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+    gap: 80px;
+    border-top: 1px solid var(--hairline-strong);
+    padding-top: 48px;
+  }
+  .lead {
+    font-family: var(--serif);
+    font-size: 26px;
+    line-height: 1.5;
+    margin-bottom: 32px;
+  }
+  .body p:not(.lead) { color: var(--ink-2); line-height: 1.95; margin-bottom: 24px; max-width: 36em; }
+  .facts div {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 24px;
+    padding: 14px 0;
+    border-top: 1px solid var(--hairline);
+  }
+  .facts div:last-child { border-bottom: 1px solid var(--hairline); }
+  .facts dt {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .facts dd { font-family: var(--serif); font-size: 18px; text-align: right; }
+  .facts a:hover { color: var(--accent); }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; gap: 48px; } }
+</style>

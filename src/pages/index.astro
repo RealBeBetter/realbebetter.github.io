@@ -1,0 +1,283 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const posts = (await getCollection('posts')).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
+);
+const fmt = (d: Date) =>
+  `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
+---
+
+<Base title="RealBeBetter — Go / Java / AI" current="index">
+  <section class="hero wrap">
+    <div class="hero-meta rise">
+      <span class="mono-label">Personal journal — Est. 2021</span>
+      <span class="mono-label">Vol. 01 / 2021—2027</span>
+    </div>
+
+    <div class="hero-grid">
+      <h1 class="hero-title rise rise-1">
+        Real<br /><em>BeBetter</em><span class="dot">.</span>
+      </h1>
+      <p class="hero-vertical rise rise-2" aria-hidden="true">有一分热 · 发一分光</p>
+    </div>
+
+    <div class="hero-lower">
+      <div class="hero-statement rise rise-2">
+        <p class="en">
+          Backend engineer working with <em>Go</em> &amp; <em>Java</em>,
+          building <em>AI products</em> with large language models.
+        </p>
+        <p class="zh">
+          主攻 Go / Java 后端与微服务，擅长 AI 开发与大模型落地；
+          Python、PHP 也能上手。把想法做成可用的产品，是这里的主题。
+        </p>
+      </div>
+      <dl class="hero-facts rise rise-3">
+        <div><dt>Focus</dt><dd>Go · Java · AI</dd></div>
+        <div><dt>Archive</dt><dd>{posts.length} articles</dd></div>
+        <div><dt>Since</dt><dd>2021</dd></div>
+        <div>
+          <dt>Elsewhere</dt>
+          <dd>
+            <a href="https://github.com/RealBeBetter" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="mailto:swrely@qq.com">Email ↗</a>
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="index wrap">
+    <div class="section-head">
+      <span class="mono-label"><span class="accent">01</span> — Selected writing</span>
+      <a class="mono-label more" href="/archive/">All {posts.length} articles →</a>
+    </div>
+
+    <ol class="post-list">
+      {
+        posts.slice(0, 10).map((post, i) => (
+          <li>
+            <a class:list={['post-row', { featured: i === 0 }]} href={`/posts/${post.id}/`}>
+              <span class="post-no">{String(i + 1).padStart(2, '0')}</span>
+              <span class="post-date">{fmt(post.data.date)}</span>
+              <span class="post-main">
+                <span class="post-title">{post.data.title}</span>
+                {i === 0 && <span class="post-desc">{post.data.description}</span>}
+              </span>
+              <span class="post-cat">
+                {post.data.category}
+                <span class="post-tags">{post.data.tags.map((t) => `#${t}`).join(' ')}</span>
+              </span>
+              <span class="post-arrow">→</span>
+            </a>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  <section class="notes wrap">
+    <div class="section-head">
+      <span class="mono-label"><span class="accent">02</span> — Practice</span>
+      <a class="mono-label more" href="/about/">About →</a>
+    </div>
+    <div class="notes-grid">
+      <p class="notes-statement">
+        Code is a craft of <em>restraint</em> —<br />
+        写代码，也写字。
+      </p>
+      <ul class="practice-list">
+        <li><span class="mono-label">A</span><span>Backend systems &amp; microservices</span><span class="mono-label">Go / Java</span></li>
+        <li><span class="mono-label">B</span><span>AI products &amp; LLM applications</span><span class="mono-label">Agents / RAG</span></li>
+        <li><span class="mono-label">C</span><span>Tools, automation &amp; side projects</span><span class="mono-label">Python / PHP</span></li>
+      </ul>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .accent { color: var(--accent); }
+
+  /* ——— Hero ——— */
+  .hero { padding-top: 64px; }
+  .hero-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--hairline-strong);
+  }
+  .hero-grid {
+    position: relative;
+    padding: 56px 0 8px;
+  }
+  .hero-title {
+    font-family: var(--serif);
+    font-size: clamp(84px, 13.5vw, 196px);
+    font-weight: 480;
+    line-height: 0.94;
+    letter-spacing: -0.025em;
+    font-variation-settings: "opsz" 144;
+  }
+  .hero-title em { font-style: italic; font-weight: 420; }
+  .hero-title .dot { color: var(--accent); }
+  .hero-vertical {
+    position: absolute;
+    right: 6px;
+    top: 72px;
+    writing-mode: vertical-rl;
+    letter-spacing: 0.5em;
+    font-family: var(--serif);
+    font-size: 15px;
+    color: var(--muted);
+  }
+  .hero-lower {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+    gap: 64px;
+    padding: 56px 0 88px;
+  }
+  .hero-statement .en {
+    font-family: var(--serif);
+    font-size: clamp(26px, 3vw, 38px);
+    line-height: 1.28;
+    letter-spacing: -0.01em;
+    max-width: 21em;
+  }
+  .hero-statement .en em { font-style: italic; color: var(--accent); }
+  .hero-statement .zh {
+    margin-top: 26px;
+    max-width: 34em;
+    color: var(--ink-2);
+    font-size: 15.5px;
+    line-height: 1.9;
+  }
+  .hero-facts { align-self: end; }
+  .hero-facts div {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 24px;
+    padding: 13px 0;
+    border-top: 1px solid var(--hairline);
+  }
+  .hero-facts div:last-child { border-bottom: 1px solid var(--hairline); }
+  .hero-facts dt {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .hero-facts dd { font-family: var(--serif); font-size: 18px; text-align: right; }
+  .hero-facts dd a { margin-left: 18px; transition: color 0.25s; }
+  .hero-facts dd a:hover { color: var(--accent); }
+
+  /* ——— Sections ——— */
+  .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--hairline-strong);
+  }
+  .section-head .more { transition: color 0.25s; }
+  .section-head .more:hover { color: var(--accent); }
+
+  /* ——— Post index ——— */
+  .post-list { list-style: none; }
+  .post-row {
+    display: grid;
+    grid-template-columns: 56px 108px minmax(0, 1fr) 180px 32px;
+    align-items: baseline;
+    gap: 24px;
+    padding: 30px 0;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .post-no, .post-date {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+  }
+  .post-no { color: var(--accent); }
+  .post-title {
+    display: block;
+    font-family: var(--serif);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    transition: transform 0.4s var(--ease), color 0.3s;
+  }
+  .post-row.featured { padding: 44px 0 40px; }
+  .post-row.featured .post-title { font-size: clamp(38px, 4.6vw, 58px); line-height: 1.12; }
+  .post-desc {
+    display: block;
+    margin-top: 14px;
+    max-width: 36em;
+    color: var(--ink-2);
+    font-size: 15px;
+    line-height: 1.8;
+  }
+  .post-cat {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-align: right;
+  }
+  .post-tags { display: block; margin-top: 6px; color: var(--muted); text-transform: none; letter-spacing: 0.04em; }
+  .post-arrow {
+    font-family: var(--serif);
+    font-size: 22px;
+    text-align: right;
+    color: var(--muted);
+    transition: transform 0.4s var(--ease), color 0.3s;
+  }
+  .post-row:hover .post-title { transform: translateX(10px); color: var(--accent); }
+  .post-row:hover .post-arrow { transform: translateX(6px); color: var(--accent); }
+
+  /* ——— Practice ——— */
+  .notes { margin-top: 104px; }
+  .notes-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+    gap: 64px;
+    padding-top: 48px;
+  }
+  .notes-statement {
+    font-family: var(--serif);
+    font-size: clamp(30px, 3.6vw, 46px);
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+  }
+  .notes-statement em { font-style: italic; color: var(--accent); }
+  .practice-list { list-style: none; }
+  .practice-list li {
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: 16px;
+    padding: 18px 0;
+    border-top: 1px solid var(--hairline);
+    font-size: 15.5px;
+  }
+  .practice-list li:last-child { border-bottom: 1px solid var(--hairline); }
+
+  @media (max-width: 900px) {
+    .hero-lower, .notes-grid { grid-template-columns: 1fr; gap: 40px; }
+    .post-row { grid-template-columns: 40px minmax(0, 1fr) 28px; gap: 16px; }
+    .post-date, .post-cat { display: none; }
+    .post-title { font-size: 24px; }
+  }
+  @media (max-width: 720px) {
+    .hero { padding-top: 40px; }
+    .hero-grid { padding-top: 36px; }
+    .hero-vertical { display: none; }
+    .hero-lower { padding: 40px 0 64px; }
+    .hero-meta span:last-child { display: none; }
+  }
+</style>

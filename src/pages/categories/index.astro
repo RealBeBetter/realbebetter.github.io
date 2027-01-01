@@ -1,0 +1,48 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { slugify } from '../../lib';
+
+const posts = await getCollection('posts');
+const cats = [...new Set(posts.map((p) => p.data.category))]
+  .map((name) => ({ name, count: posts.filter((p) => p.data.category === name).length }))
+  .sort((a, b) => b.count - a.count);
+---
+
+<Base title="Categories — RealBeBetter" current="categories">
+  <section class="wrap page">
+    <p class="mono-label rise"><span class="accent">Categories</span> / {cats.length} sections</p>
+    <h1 class="rise rise-1">Sections<em>.</em></h1>
+    <ol>
+      {
+        cats.map((c, i) => (
+          <li>
+            <a href={`/categories/${slugify(c.name)}/`}>
+              <span class="no">{String(i + 1).padStart(2, '0')}</span>
+              <span class="name">{c.name}</span>
+              <span class="count">{c.count} articles</span>
+              <span class="arrow">→</span>
+            </a>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+</Base>
+
+<style>
+  .accent { color: var(--accent); }
+  .page { padding-top: 72px; }
+  h1 { font-family: var(--serif); font-size: clamp(56px, 8vw, 104px); font-weight: 480; letter-spacing: -0.025em; line-height: 1; margin: 24px 0 64px; }
+  h1 em { font-style: normal; color: var(--accent); }
+  ol { list-style: none; border-top: 1px solid var(--hairline-strong); }
+  li a { display: grid; grid-template-columns: 56px minmax(0, 1fr) 160px 32px; align-items: baseline; gap: 24px; padding: 28px 0; border-bottom: 1px solid var(--hairline); }
+  .no, .count { font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; color: var(--muted); }
+  .no { color: var(--accent); }
+  .name { font-family: var(--serif); font-size: clamp(30px, 4vw, 44px); font-weight: 500; transition: transform 0.4s var(--ease), color 0.3s; }
+  .count { text-align: right; }
+  .arrow { font-family: var(--serif); font-size: 22px; text-align: right; color: var(--muted); transition: transform 0.4s var(--ease), color 0.3s; }
+  li a:hover .name { transform: translateX(10px); color: var(--accent); }
+  li a:hover .arrow { transform: translateX(6px); color: var(--accent); }
+  @media (max-width: 720px) { li a { grid-template-columns: 40px minmax(0, 1fr) 24px; } .count { display: none; } }
+</style>

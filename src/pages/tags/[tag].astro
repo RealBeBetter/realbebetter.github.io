@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PostIndex from '../../components/PostIndex.astro';
+import { slugify } from '../../lib';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('posts');
+  const tags = [...new Set(posts.flatMap((p) => p.data.tags))];
+  return tags.map((name) => ({
+    params: { tag: slugify(name) },
+    props: {
+      name,
+      posts: posts
+        .filter((p) => p.data.tags.includes(name))
+        .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()),
+    },
+  }));
+}
+const { name, posts } = Astro.props;
+---
+
+<Base title={`#${name} — RealBeBetter`} current="tags">
+  <section class="wrap page">
+    <p class="mono-label rise"><span class="accent">Tag</span> / {posts.length} articles</p>
+    <h1 class="rise rise-1">#{name}<em>.</em></h1>
+    <PostIndex posts={posts} />
+  </section>
+</Base>
+
+<style>
+  .accent { color: var(--accent); }
+  .page { padding-top: 72px; }
+  h1 { font-family: var(--serif); font-size: clamp(52px, 7.5vw, 96px); font-weight: 480; letter-spacing: -0.025em; line-height: 1.05; margin: 24px 0 56px; }
+  h1 em { font-style: normal; color: var(--accent); }
+</style>

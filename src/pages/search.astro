@@ -1,0 +1,96 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Search — RealBeBetter" current="search">
+  <section class="wrap page">
+    <p class="mono-label rise"><span class="accent">Search</span> / Full text</p>
+    <h1 class="rise rise-1">Find a note<em>.</em></h1>
+    <div class="search-box rise rise-2">
+      <input id="q" type="search" placeholder="Redis、JVM、登录、Docker…" autocomplete="off" />
+    </div>
+    <p id="status" class="mono-label"></p>
+    <ol id="results"></ol>
+  </section>
+</Base>
+
+<script>
+  const input = document.getElementById('q');
+  const list = document.getElementById('results');
+  const status = document.getElementById('status');
+  let pagefind = null;
+  let timer;
+
+  async function ensureIndex() {
+    if (pagefind) return pagefind;
+    try {
+      // Generated at build time by Pagefind into /pagefind/
+      pagefind = await import(/* @vite-ignore */ '/pagefind/pagefind.js');
+      await pagefind.init();
+    } catch {
+      status.textContent = 'Search index is available on the deployed site.';
+    }
+    return pagefind;
+  }
+
+  input.addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = setTimeout(async () => {
+      const term = input.value.trim();
+      list.innerHTML = '';
+      if (!term) { status.textContent = ''; return; }
+      const pf = await ensureIndex();
+      if (!pf) return;
+      const search = await pf.search(term);
+      status.textContent = `${search.results.length} result(s)`;
+      const items = await Promise.all(search.results.slice(0, 20).map((r) => r.data()));
+      for (const item of items) {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = item.url;
+        const title = document.createElement('span');
+        title.className = 'r-title';
+        title.textContent = item.meta.title || item.url;
+        const excerpt = document.createElement('span');
+        excerpt.className = 'r-excerpt';
+        excerpt.innerHTML = item.excerpt;
+        a.append(title, excerpt);
+        li.append(a);
+        list.append(li);
+      }
+    }, 180);
+  });
+</script>
+
+<style>
+  .accent { color: var(--accent); }
+  .page { padding-top: 72px; }
+  h1 { font-family: var(--serif); font-size: clamp(52px, 7.5vw, 96px); font-weight: 480; letter-spacing: -0.025em; line-height: 1.05; margin: 24px 0 48px; }
+  h1 em { font-style: normal; color: var(--accent); }
+  .search-box { border-top: 1px solid var(--hairline-strong); border-bottom: 1px solid var(--hairline); }
+  input {
+    width: 100%;
+    padding: 26px 0;
+    background: none;
+    border: none;
+    outline: none;
+    font-family: var(--serif);
+    font-size: clamp(24px, 3.4vw, 36px);
+    color: var(--ink);
+  }
+  input::placeholder { color: var(--muted); font-style: italic; }
+  #status { display: block; margin: 20px 0 8px; }
+  #results { list-style: none; }
+  #results :global(li a) { display: block; padding: 24px 0; border-bottom: 1px solid var(--hairline); }
+  #results :global(.r-title) {
+    display: block;
+    font-family: var(--serif);
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 1.3;
+    transition: transform 0.4s var(--ease), color 0.3s;
+  }
+  #results :global(li a:hover .r-title) { transform: translateX(10px); color: var(--accent); }
+  #results :global(.r-excerpt) { display: block; margin-top: 10px; color: var(--ink-2); font-size: 15px; line-height: 1.8; max-width: 44em; }
+  #results :global(mark) { background: none; color: var(--accent); font-weight: 650; }
+</style>
