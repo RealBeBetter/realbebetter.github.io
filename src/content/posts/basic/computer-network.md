@@ -1,8 +1,8 @@
 ---
 title: "计算机网络"
 date: 2021-10-01
-category: "Basic"
-tags: ["Network"]
+category: "Fundamentals"
+tags: ["Network", "TCP/IP"]
 description: "计算机网络体系结构划分："
 ---
 

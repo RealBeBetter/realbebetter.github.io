@@ -2,7 +2,7 @@
 title: "JVM（上）"
 date: 2021-05-21
 category: "Java"
-tags: ["Java"]
+tags: ["JVM"]
 description: "程序计数器是通过寄存器实现的，用来记住下一条JVM指令的执行地址。"
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "分布式版本控制系统"
 date: 2022-05-08
-category: "Project"
-tags: ["Project"]
+category: "Tools & Misc"
+tags: ["Git"]
 description: "分布式版本控制系统没有“中央服务器”，每个人的电脑上都是一个完整的版本库，这样工作的时候，无需联网，因为版本库就在你自己的电脑上。多人协作只需要各自的修改推送给对方，就能互相看到对方的修改。"
 ---
 

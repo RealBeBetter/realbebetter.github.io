@@ -2,7 +2,7 @@
 title: "实现鉴权管理的方式"
 date: 2021-12-23
 category: "Project"
-tags: ["Project"]
+tags: ["Authentication"]
 description: "最近的项目中涉及到了登录用户的鉴权管理。对于权限管理，一共采用过两种方式：自定义注解拦截标注方法、 Spring Security 权限管理。根据可扩展性以及复用性考量，更推荐使用 Spring Security 方式。但是对于要求不…"
 ---
 

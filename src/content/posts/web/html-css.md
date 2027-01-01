@@ -2,7 +2,7 @@
 title: "HTML、CSS"
 date: 2021-06-30
 category: "Web"
-tags: ["Web"]
+tags: ["HTML", "CSS"]
 description: "分类：成对标签、单标签（空标签）"
 ---
 

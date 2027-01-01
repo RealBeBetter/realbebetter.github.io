@@ -1,8 +1,8 @@
 ---
 title: "分布式技术Zookeeper"
 date: 2021-06-28
-category: "Frame"
-tags: ["Java", "Frame"]
+category: "Framework"
+tags: ["Zookeeper"]
 description: "Zookeeper是Apache基金组织下的一个开源项目，是Apache Hadoop下的一个子项目，是一个树形目录服务。"
 ---
 

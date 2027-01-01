@@ -1,8 +1,8 @@
 ---
 title: "如何搭建一个这样的网站"
 date: 2022-01-27
-category: "Other"
-tags: ["Other"]
+category: "Tools & Misc"
+tags: ["VuePress"]
 description: "安装开发工具以及开发环境"
 ---
 

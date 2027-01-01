@@ -2,7 +2,7 @@
 title: "基础知识部分-数组、类、继承多态、接口泛型"
 date: 2021-05-03
 category: "Java"
-tags: ["Java"]
+tags: ["Java Basics"]
 description: "这种情况下，多个数组指向同一个地址值。"
 ---
 

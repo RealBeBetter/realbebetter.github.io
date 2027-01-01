@@ -1,8 +1,8 @@
 ---
 title: "Mybatis-Plus框架"
 date: 2021-07-03
-category: "Frame"
-tags: ["Java", "Frame"]
+category: "Framework"
+tags: ["MyBatis", "ORM"]
 description: "首先在使用之前，我们先使用Mybatis完成CRUD操作，之后对Mybatis与Mybatis-Plus进行整合操作。"
 ---
 

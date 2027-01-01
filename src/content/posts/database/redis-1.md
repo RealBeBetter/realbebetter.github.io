@@ -2,7 +2,7 @@
 title: "Redis基础（Redis数据类型、通用指令、Jedis）"
 date: 2021-12-26
 category: "Database"
-tags: ["Database", "Redis"]
+tags: ["Redis"]
 description: "在Redis诞生之前，使用的一直是关系型数据库，无法解决海量用户、高并发的访问需求"
 ---
 

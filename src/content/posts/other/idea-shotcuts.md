@@ -1,8 +1,8 @@
 ---
 title: "IDEA 快捷键（Windows）"
 date: 2020-09-11
-category: "Other"
-tags: ["Other"]
+category: "Tools & Misc"
+tags: ["IDEA"]
 description: "IDEA 快捷键（Windows）"
 ---
 

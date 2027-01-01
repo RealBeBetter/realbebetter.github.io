@@ -1,7 +1,7 @@
 ---
 title: "MySQL数据库"
 date: 2021-10-11
-category: "Basic"
+category: "Database"
 tags: ["MySQL"]
 description: "在缺省模式下，MySQL是autocommit模式的，所有的数据库更新操作都会即时提交，所以在缺省情况下，mysql是不支持事务的。但是如果数据库存储引擎是InnoDB或者BDB（BerkeleyDB），就可以支持事务管理，使用 SE…"
 ---

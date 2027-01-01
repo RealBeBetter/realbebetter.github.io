@@ -2,7 +2,7 @@
 title: "学生考试系统"
 date: 2020-12-29
 category: "Project"
-tags: ["Project"]
+tags: ["Full Stack"]
 description: "整个考试系统应该结合实际情况来，先让考生登录自己的账号。"
 ---
 

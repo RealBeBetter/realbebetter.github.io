@@ -1,8 +1,8 @@
 ---
 title: "Redis解决BigKey"
 date: 2022-11-07
-category: "Middleware"
-tags: ["Java", "Middleware", "Backend"]
+category: "Cloud & Middleware"
+tags: ["Redis"]
 description: "BigKey 需要解决，根源就在于 BigKey 会带来的问题。"
 ---
 

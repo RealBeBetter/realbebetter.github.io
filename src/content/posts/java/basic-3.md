@@ -2,7 +2,7 @@
 title: "基础知识部分-集合容器之Set、Map"
 date: 2021-05-03
 category: "Java"
-tags: ["Java"]
+tags: ["Collections"]
 description: "②没有带索引的方法，所以不能用普通for循环进行遍历"
 ---
 

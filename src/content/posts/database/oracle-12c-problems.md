@@ -2,7 +2,7 @@
 title: "Oracle 12c版本创建数据库连接遇到的问题汇总"
 date: 2020-09-21
 category: "Database"
-tags: ["Database", "Oracle"]
+tags: ["Oracle"]
 description: "这次的错误情况是因为本地变量没有创建，打开高级系统设置，在本地环境变量中创建新的环境变量。"
 ---
 

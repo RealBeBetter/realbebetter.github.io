@@ -2,7 +2,7 @@
 title: "Java Web 基础知识"
 date: 2021-07-10
 category: "Java"
-tags: ["Java", "Web"]
+tags: ["Java Web"]
 description: "安装了服务器软件的计算机，本质上还是计算机"
 ---
 

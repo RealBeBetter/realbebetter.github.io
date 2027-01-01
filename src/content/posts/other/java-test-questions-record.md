@@ -1,8 +1,8 @@
 ---
 title: "牛客网Java专项练习刷题记录"
 date: 2021-12-26
-category: "Other"
-tags: ["Other"]
+category: "Java"
+tags: ["Interview"]
 description: "数组是一个对象，创建的时候语法规则如下："
 ---
 

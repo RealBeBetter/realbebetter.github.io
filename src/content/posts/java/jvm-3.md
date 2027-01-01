@@ -2,7 +2,7 @@
 title: "JVM（下）"
 date: 2021-05-21
 category: "Java"
-tags: ["Java"]
+tags: ["JVM"]
 description: "用HSDB工具，利用进程ID获取进程相关信息。"
 ---
 

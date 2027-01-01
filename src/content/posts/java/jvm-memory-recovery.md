@@ -2,7 +2,7 @@
 title: "JVM 内存回收"
 date: 2022-01-01
 category: "Java"
-tags: ["Java", "JVM"]
+tags: ["JVM", "GC"]
 description: "Safepoint 可以理解成是在代码执行过程中的一些特殊位置，当线程执行到这些位置的时候，线程可以暂停。在 SafePoint 保存了其他位置没有的一些当前线程的运行信息，供其他线程读取。这些信息主要为线程上下文的任何信息，例如对象…"
 ---
 

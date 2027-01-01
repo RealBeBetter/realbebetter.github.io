@@ -2,7 +2,7 @@
 title: "Vue入门知识"
 date: 2021-06-04
 category: "Web"
-tags: ["Web"]
+tags: ["Vue"]
 description: "Vue属于JavaScript框架，主要是为了简化DOM操作，响应式数据驱动"
 ---
 

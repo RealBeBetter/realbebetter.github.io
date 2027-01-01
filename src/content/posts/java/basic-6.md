@@ -2,7 +2,7 @@
 title: "基础知识部分-多线程"
 date: 2021-05-03
 category: "Java"
-tags: ["Java"]
+tags: ["Concurrency"]
 description: "进程：是系统正在运行的程序，"
 ---
 

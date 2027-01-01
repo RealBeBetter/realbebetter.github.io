@@ -1,8 +1,8 @@
 ---
 title: "Mybatis框架"
 date: 2021-05-24
-category: "Frame"
-tags: ["Java", "Frame"]
+category: "Framework"
+tags: ["MyBatis", "ORM"]
 description: "原始的jdbc查询操作中，一共是上述的几个步骤。如果是插入操作，则使用的是占位符，需要设置占位符操作。"
 ---
 

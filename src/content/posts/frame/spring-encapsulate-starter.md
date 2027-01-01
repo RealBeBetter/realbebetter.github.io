@@ -1,8 +1,8 @@
 ---
 title: "如何封装一个 Spring Boot Starter"
 date: 2022-01-01
-category: "Frame"
-tags: ["Frame", "Spring"]
+category: "Framework"
+tags: ["Spring Boot"]
 description: "定义：Spring Boot 中的 Starter 是 Spring Boot 相对于传统的 Spring 的优势原因之一。Starter 相当于模块，它能将模块所需要的依赖进行整合并对模块内部的 Bean 根据环境进行自动配置。"
 ---
 

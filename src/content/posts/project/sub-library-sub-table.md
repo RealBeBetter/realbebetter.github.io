@@ -2,7 +2,7 @@
 title: "数据库的分库分表"
 date: 2022-01-31
 category: "Project"
-tags: ["Project", "Database"]
+tags: ["Sharding"]
 description: "通常项目如果需要应对大数据、高并发时，都会选择对数据库进行分库分表的优化操作。分库是为了应对高并发，分表是为了应对大数据。"
 ---
 

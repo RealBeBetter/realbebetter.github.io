@@ -2,7 +2,7 @@
 title: "Redis高级（Linux环境）Redis持久化、事务、删除策略"
 date: 2021-12-27
 category: "Database"
-tags: ["Database", "Redis"]
+tags: ["Redis", "Persistence"]
 description: "首先需要安装Linux环境，下载VMware虚拟机软件，之后安装运行即可"
 ---
 

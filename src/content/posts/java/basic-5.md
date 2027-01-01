@@ -2,7 +2,7 @@
 title: "基础知识部分-IO流（下）"
 date: 2021-05-03
 category: "Java"
-tags: ["Java"]
+tags: ["IO"]
 description: "需求：把ArrayList集合中的数据写入到文本文件中；要求：每一个字符串元素作为文件中的一行数据"
 ---
 

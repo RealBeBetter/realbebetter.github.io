@@ -2,7 +2,7 @@
 title: "Bootstrap框架认识和使用"
 date: 2021-06-04
 category: "Web"
-tags: ["Web"]
+tags: ["Bootstrap", "CSS"]
 description: "Bootstrap是一个Web开发的框架"
 ---
 

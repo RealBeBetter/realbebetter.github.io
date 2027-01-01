@@ -2,7 +2,7 @@
 title: "基础知识部分-Lambda表达式"
 date: 2021-05-03
 category: "Java"
-tags: ["Java"]
+tags: ["JDK 8"]
 description: "面向对象的思想强调：”必须通过对象的形式来工作“ 函数式编程思想则尽量忽略面向对象的复杂思想；”强调做什么，而不是以什么形式去做“"
 ---
 

@@ -2,7 +2,7 @@
 title: "多种方式统一登录入口的设计方案"
 date: 2022-01-29
 category: "Project"
-tags: ["Project", "Database"]
+tags: ["Authentication"]
 description: "在编写项目的时候，通常会遇到很多情况下，需要实现统一登录入口。统一登录入口通常指的是：能够实现手机号、邮箱、用户名等信息登录，且共用一个登录入口。"
 ---
 

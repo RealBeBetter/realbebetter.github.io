@@ -1,8 +1,8 @@
 ---
 title: "Docker 入门"
 date: 2023-01-12
-category: "Cloud Native"
-tags: ["Container", "Cloud-Native"]
+category: "Cloud & Middleware"
+tags: ["Docker"]
 description: "Docker 使用 Google 公司推出的 Go 语言进行开发实现，基于 Linux 内核的 cgroup、namespace 以及 OverlayFS 类的 Union FS 等技术，对进程进行封装隔离，属于操作系统层面的虚拟化技…"
 ---
 

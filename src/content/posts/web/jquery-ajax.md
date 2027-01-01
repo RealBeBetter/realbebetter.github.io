@@ -2,7 +2,7 @@
 title: "JQuery、Ajax框架"
 date: 2021-07-11
 category: "Web"
-tags: ["Web"]
+tags: ["jQuery"]
 description: "一个JavaScript框架，简化js开发"
 ---
 

@@ -2,7 +2,7 @@
 title: "MySQL的安装和使用"
 date: 2021-09-12
 category: "Database"
-tags: ["Database", "MySQL"]
+tags: ["MySQL"]
 description: "安装之前，我们先登录 官网 获取下载文件。"
 ---
 

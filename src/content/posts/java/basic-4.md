@@ -2,7 +2,7 @@
 title: "基础知识部分-IO流（上）"
 date: 2021-05-03
 category: "Java"
-tags: ["Java"]
+tags: ["IO"]
 description: "磁盘中并没有添加新的文件，路径下没有新建的java.txt文件"
 ---
 

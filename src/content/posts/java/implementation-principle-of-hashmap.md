@@ -2,7 +2,7 @@
 title: "HashMap的实现原理"
 date: 2021-06-23
 category: "Java"
-tags: ["Java"]
+tags: ["Collections", "HashMap"]
 description: "HashMap是基于Map接口的具体实现类，可以存储null键和null值。"
 ---
 

@@ -2,7 +2,7 @@
 title: "JavaScript基础知识"
 date: 2021-06-03
 category: "Web"
-tags: ["Web"]
+tags: ["JavaScript"]
 description: "浏览器分成两部分：渲染引擎和JS引擎"
 ---
 

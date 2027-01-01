@@ -1,8 +1,8 @@
 ---
 title: "Spring框架"
 date: 2021-05-18
-category: "Frame"
-tags: ["Java", "Frame", "Spring"]
+category: "Framework"
+tags: ["Spring", "IoC", "AOP"]
 description: "Spring是分层的Java SE/EE应用full-stack轻量级开源框架，以IoC（Inverse Of Control：反转控制）和AOP（Aspect Oriented Programming：面向切面编程）为内核。提供了展…"
 ---
 

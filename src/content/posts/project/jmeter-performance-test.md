@@ -2,7 +2,7 @@
 title: "JMeter性能测试"
 date: 2022-10-20
 category: "Project"
-tags: ["Java", "Test"]
+tags: ["JMeter", "Performance Testing"]
 description: "常用的性能测试方法有：基准测试、压力测试、负载测试、并发测试、疲劳测试、数据量测试、配置测试。"
 ---
 

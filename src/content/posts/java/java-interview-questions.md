@@ -2,7 +2,7 @@
 title: "Java面试题"
 date: 2022-01-01
 category: "Java"
-tags: ["Java"]
+tags: ["Interview"]
 description: "简单来说，就是通过 new 关键字创建的对象会存放在堆Heap中；而直接赋值的字符串会存放在常量池中。"
 ---
 

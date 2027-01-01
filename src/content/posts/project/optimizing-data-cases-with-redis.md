@@ -2,7 +2,7 @@
 title: "使用Redis优化项目实例"
 date: 2021-09-10
 category: "Project"
-tags: ["Project", "Database", "Redis"]
+tags: ["Redis"]
 description: "业务分析：编写一个简单的前端页面，选择用一个 列表，页面加载完成后发送Ajax请求， 加载所有省份。"
 ---
 

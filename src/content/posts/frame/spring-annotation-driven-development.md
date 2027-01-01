@@ -1,8 +1,8 @@
 ---
 title: "Spring注解驱动开发"
 date: 2021-06-13
-category: "Frame"
-tags: ["Java"]
+category: "Framework"
+tags: ["Spring", "IoC"]
 description: "首先进行一个注解案例的开发：创建数据库，然后创建JdbcTemplate对象，对数据库进行插入数据的操作。"
 ---
 

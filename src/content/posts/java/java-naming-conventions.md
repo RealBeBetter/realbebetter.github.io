@@ -2,7 +2,7 @@
 title: "命名规范"
 date: 2021-12-16
 category: "Java"
-tags: ["Java"]
+tags: ["Code Style"]
 description: "创建一个项目之后，子类中的东西命名规范如下："
 ---
 

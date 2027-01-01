@@ -2,7 +2,7 @@
 title: "基础知识部分-网络编程"
 date: 2021-05-03
 category: "Java"
-tags: ["Java"]
+tags: ["Network Programming"]
 description: "IP地址是网络中设备的唯一标识，IP地址分为两大类"
 ---
 

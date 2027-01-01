@@ -2,7 +2,7 @@
 title: "社区论坛项目"
 date: 2021-12-23
 category: "Project"
-tags: ["Project"]
+tags: ["Full Stack"]
 description: "仿照牛客网的社区论坛，包括页面以及后端开发、数据库搭建。"
 ---
 

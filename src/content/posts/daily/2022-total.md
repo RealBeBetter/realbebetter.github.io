@@ -2,7 +2,7 @@
 title: "2022年度总结"
 date: 2023-01-02
 category: "Daily"
-tags: ["Daily"]
+tags: ["Daily", "Year in Review"]
 description: "2022 年结束，2023 年伊始。"
 ---
 

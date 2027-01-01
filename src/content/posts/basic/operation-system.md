@@ -1,8 +1,8 @@
 ---
 title: "计算机操作系统"
 date: 2021-10-05
-category: "Basic"
-tags: ["System"]
+category: "Fundamentals"
+tags: ["Operating System"]
 description: "1. 进程是资源分配的基本单位。所有与该进程有关的资源，如外部设备、缓冲区队列等，都被记录在PCB中，以表示该进程拥有这些资源。同一进程的所有线程共享该进程的所有资源。 2. 线程是分配处理机的基本单位。它与资源分配无关，即真正在处理…"
 ---
 

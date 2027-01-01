@@ -2,7 +2,7 @@
 title: "基础知识部分-集合容器之Collection、List"
 date: 2021-05-03
 category: "Java"
-tags: ["Java"]
+tags: ["Collections"]
 description: "提供一种存储空间可变的存储模型，存储的数据容量可以随时发生改变"
 ---
 

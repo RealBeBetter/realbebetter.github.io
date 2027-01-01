@@ -2,7 +2,7 @@
 title: "synchronized关键字详解"
 date: 2021-12-26
 category: "Java"
-tags: ["Java"]
+tags: ["Concurrency", "Synchronized"]
 description: "多个线程对同一个共享变量的环境中，单一线程对共享变量进行修改，不能让其他线程立马感知到。这就是个可见性的问题。主要解决方式：volatile 关键字。"
 ---
 

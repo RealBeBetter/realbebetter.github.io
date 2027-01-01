@@ -1,8 +1,8 @@
 ---
 title: "Dubbo的概述、快速入门"
 date: 2021-05-22
-category: "Frame"
-tags: ["Java", "Frame"]
+category: "Framework"
+tags: ["Dubbo", "Microservices"]
 description: "传统项目指的是在一定范围内限定人群使用的项目，比如各种小范围的管理系统。 互联网项目指的是在互联网上面发布使用的项目，比如各种商用应用网站。"
 ---
 

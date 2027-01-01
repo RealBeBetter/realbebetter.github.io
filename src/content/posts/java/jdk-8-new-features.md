@@ -2,7 +2,7 @@
 title: "JDK 8 新特性"
 date: 2022-10-20
 category: "Java"
-tags: ["Java"]
+tags: ["JDK 8"]
 description: "以下面的代码为例，查看 Lambda 表达式的使用。"
 ---
 

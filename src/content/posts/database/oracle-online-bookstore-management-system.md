@@ -2,7 +2,7 @@
 title: "Oracle实现网上书店管理系统"
 date: 2021-09-12
 category: "Database"
-tags: ["Database", "Oracle"]
+tags: ["Oracle"]
 description: "需要有图书管理、图书查询、图书添加、库存、图书修改、图书删除等功能。"
 ---
 

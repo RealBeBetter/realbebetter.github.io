@@ -2,7 +2,7 @@
 title: "JVM（中）-垃圾回收（下）"
 date: 2021-05-21
 category: "Java"
-tags: ["Java"]
+tags: ["JVM", "GC"]
 description: "使用串行垃圾回收器的代码："
 ---
 

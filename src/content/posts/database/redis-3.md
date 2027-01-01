@@ -2,7 +2,7 @@
 title: "Redis集群环境的设计与搭建、主从复制、哨兵模式"
 date: 2021-12-28
 category: "Database"
-tags: ["Database", "Redis"]
+tags: ["Redis", "Cluster"]
 description: "其中，什么是高可用？假设有一处的服务器，一年之中的宕机时间为866467秒。"
 ---
 

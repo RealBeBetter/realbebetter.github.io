@@ -1,8 +1,8 @@
 ---
 title: "SpringMVC框架"
 date: 2021-05-22
-category: "Frame"
-tags: ["Java", "Frame", "Spring"]
+category: "Framework"
+tags: ["Spring MVC"]
 description: "创建相应的三层架构，然后分别编写对应的接口以及实现"
 ---
 
