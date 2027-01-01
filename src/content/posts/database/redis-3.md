@@ -16,7 +16,7 @@ description: "其中，什么是高可用？假设有一处的服务器，一年
 
 其中，什么是高可用？假设有一处的服务器，一年之中的宕机时间为866467秒。
 
-![image-20210531151105863](https://img-blog.csdnimg.cn/img_convert/197e2c59c438ede485bd9989d8e33e9d.png)
+![image-20210531151105863](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4b526290aa8ce081.webp)
 
 **判断Redis是否高可用**
 
@@ -41,7 +41,7 @@ description: "其中，什么是高可用？假设有一处的服务器，一年
 - 需要解决的问题： 数据同步
 - 核心工作： **master的数据复制到slave中**
 
-![image-20210531151942161](https://img-blog.csdnimg.cn/img_convert/1920a90c9788fed6355bbe5ce91c8d94.png)
+![image-20210531151942161](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9225145b86638c88.webp)
 
 其中，为了避免数据产生大大小小的问题，我们需要对多台服务器的连接方案进行一些规定限制
 
@@ -58,7 +58,7 @@ description: "其中，什么是高可用？假设有一处的服务器，一年
 
 #### 高可用集群
 
-![image-20210531152453098](https://img-blog.csdnimg.cn/img_convert/291889f858f8fc2bad4c784d0f1ad6bf.png)
+![image-20210531152453098](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/cd12b6e130f9c412.webp)
 
 #### 主从复制的作用
 
@@ -76,7 +76,7 @@ description: "其中，什么是高可用？假设有一处的服务器，一年
 - 数据同步阶段
 - 命令传播阶段
 
-![image-20210531153020881](https://img-blog.csdnimg.cn/img_convert/4c43d58dc1998052e4674d976d5b10b0.png)
+![image-20210531153020881](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/530e5d15fa334229.webp)
 
 #### 建立连接
 
@@ -90,7 +90,7 @@ description: "其中，什么是高可用？假设有一处的服务器，一年
   - master： 保存slave的端口
 - 总体： 之间创建了连接的socket
 
-![image-20210531153652475](https://img-blog.csdnimg.cn/img_convert/3b18785535cca2c5164cda6a4025fb3a.png)
+![image-20210531153652475](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1aa18826a2351edb.webp)
 
 #### 阶段一、主从连接（slave连接master）
 
@@ -134,17 +134,17 @@ slave_listening_port(多个)
 slaveof 127.0.0.1 6379
 ```
 
-![image-20210531155505870](https://img-blog.csdnimg.cn/img_convert/99208f9242d7ced9e3c18cbbe139352c.png)
+![image-20210531155505870](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d1c45b12d976c7fa.webp)
 
 连接成功之后，可以在服务器的启动页面看到对应的连接master的相关信息
 
-![image-20210531155735351](https://img-blog.csdnimg.cn/img_convert/8092bc718a2df0879e7f15b5af1bd964.png)
+![image-20210531155735351](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/87752f21045e1bb0.webp)
 
 这样九简单完成了主从服务器的搭建，根据业务的建议逻辑，我们只在master中写入数据，而在slave中读取数据，这样可以有效地避免数据的同步的一些问题。
 
-![image-20210531160122937](https://img-blog.csdnimg.cn/img_convert/6d59800526b7ead85f0a21a1785beb13.png)
+![image-20210531160122937](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c68d600a157af868.webp)
 
-![image-20210531160133593](https://img-blog.csdnimg.cn/img_convert/a8b3d65e866a8b6f044237c60da793f0.png)
+![image-20210531160133593](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0834159a44b10014.webp)
 
 这样配置，就可以完成上述的操作了
 
@@ -201,7 +201,7 @@ redis-server –a <password>
 - 在slave初次连接master后，复制master中的所有数据到slave
 - 将slave的数据库状态更新成master当前的数据库状态
 
-![image-20210531161531762](https://img-blog.csdnimg.cn/img_convert/7d27ee2e0e873e5d5317c223bc3a11aa.png)
+![image-20210531161531762](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2792e2ef884c05c9.webp)
 
 数据同步整个过程为上图的1-8条，分为全量复制和部分复制（增量复制）
 
@@ -234,7 +234,7 @@ redis-server –a <password>
 
 这里涉及到的问题主要是复制缓冲区的内存大小，设置不合理要么导致全量复制阶段产生的新数据部分丢失（后产生的数据溢出就会挤掉最先产生的数据），要么导致还速度下降（复制缓冲区内存过大，导致分配给其他部分的内存太小，影响IO性能）
 
-![image-20210531162933595](https://img-blog.csdnimg.cn/img_convert/65a94f35719900c82edfa7efee302888.png)
+![image-20210531162933595](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7f0d205023486186.webp)
 
 **注意事项（slave后期）**
 
@@ -276,7 +276,7 @@ master将接收到的数据变更命令发送给slave，slave接收命令后执�
 
 - 服务器的运行 id（run id）
 
-  ![image-20210531163605924](https://img-blog.csdnimg.cn/img_convert/7a578d4798b24da753478fd1ae19d122.png)
+  ![image-20210531163605924](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/dce62b82ec6f5711.webp)
 
 - 主服务器的复制积压缓冲区
 
@@ -299,7 +299,7 @@ master将接收到的数据变更命令发送给slave，slave接收命令后执�
 
 内部工作原理：
 
-![image-20210531164646455](https://img-blog.csdnimg.cn/img_convert/51eb156981ab136d7fa9df43f954389f.png)
+![image-20210531164646455](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/71716869d041c45d.webp)
 
 **主从服务器复制偏移量（offset）**
 
@@ -314,7 +314,7 @@ master将接收到的数据变更命令发送给slave，slave接收命令后执�
 
 #### 数据同步+命令传播阶段工作流程
 
-![image-20210531165411947](https://img-blog.csdnimg.cn/img_convert/54f6cad86aab6e25fe622bc2fc794f4e.png)
+![image-20210531165411947](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/bf3bd15c0df6e2d5.webp)
 
 #### 心跳机制
 
@@ -347,7 +347,7 @@ master将接收到的数据变更命令发送给slave，slave接收命令后执�
 
 **主从复制工作流程**
 
-![image-20210531170127664](https://img-blog.csdnimg.cn/img_convert/b590f9dfbf30a2d6e12908e11d6e759c.png)
+![image-20210531170127664](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d3cd318564d4dd03.webp)
 
 ### 常见问题
 
@@ -459,7 +459,7 @@ master宕机该如何解决？
 
 哨兵(sentinel) 是一个分布式系统，用于对主从结构中的每台服务器进行**监控**，当出现故障时通过投票机制**选择**新的master并将所有slave连接到新的master。
 
-![image-20210531173012265](https://img-blog.csdnimg.cn/img_convert/98ac28107d893422445d9b8cce3231ef.png)
+![image-20210531173012265](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2acc0c1b7fbed1f4.webp)
 
 **作用**
 
@@ -481,7 +481,7 @@ master宕机该如何解决？
 - 配置三个哨兵（配置相同，端口不同）
 
   - 参看sentinel.conf
-  - ![image-20210531173701117](https://img-blog.csdnimg.cn/img_convert/be1140bc6ecbda9a298cdbd8452e7c21.png)
+  - ![image-20210531173701117](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/db40927ff8bff400.webp)
 
 - 启动哨兵
 
@@ -526,27 +526,27 @@ master宕机该如何解决？
     - offset
     - ……
 
-![image-20210531175409360](https://img-blog.csdnimg.cn/img_convert/7010cb2c9caaab26c442d0ee68152dad.png)
+![image-20210531175409360](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/65b1bb7569e8ce45.webp)
 
 创建哨兵之后，哨兵向master和slave发送相关的指令获取到对应的信息。只要其中有一个哨兵获取到新的信息，就会使用专门的通信信道在所有sentinel中传播，相当于以广播的方式传播到所有sentinel
 
-![image-20210531180019874](https://img-blog.csdnimg.cn/img_convert/8b5db18cf60076e3bf2585aa2a7530a7.png)
+![image-20210531180019874](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ab55cb0b9dc6f200.webp)
 
 #### 阶段二：通知阶段
 
 维护一个长期的信息对等的阶段
 
-![image-20210531180138581](https://img-blog.csdnimg.cn/img_convert/68d36ae46d202d6e05617bf5f9ffd089.png)
+![image-20210531180138581](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7d06acba8d505618.webp)
 
 #### 阶段三：故障转移阶段
 
-![image-20210531180247374](https://img-blog.csdnimg.cn/img_convert/b22ce0f217198188e4b4c4515772fba6.png)
+![image-20210531180247374](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0c82bed89e74cb92.webp)
 
 超过半数的sentinel判断出服务器宕机，则标记为这个服务器客观下线。主观下线则是部分（不到半数）认为服务器宕机。
 
 这个时候sentinel们就要派出一个代表来处理故障，派出的sentinel该怎么选择？
 
-![image-20210531180825865](https://img-blog.csdnimg.cn/img_convert/57a337e5130b6916765b0c998f1c92d5.png)
+![image-20210531180825865](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/931f9c9a8833dbb4.webp)
 
 通过投票机制，选出代表去处理故障问题。为了防止票数相同等问题，我们在一开始就设置sentinel的数量为单数；如果经过一轮投票没有选出来，则开始第二轮投票，直到选出代表的sentinel。
 
@@ -594,7 +594,7 @@ master宕机该如何解决？
 - 分散单台服务器的存储压力，实现**可扩展性**
 - 降低单台服务器宕机带来的业务灾难
 
-![image-20210531182839372](https://img-blog.csdnimg.cn/img_convert/e24f5ecfa8e4e3c52dab12aff196b696.png)
+![image-20210531182839372](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6d1eb951f4c85dfb.webp)
 
 ### Redis集群结构设计
 
@@ -605,13 +605,13 @@ master宕机该如何解决？
   - 每份代表的是一个存储空间，不是一个key的保存空间
 -    将key按照计算出的结果放到对应的存储空间
 
-![image-20210531190410315](https://img-blog.csdnimg.cn/img_convert/96def6b93c923b49537b1eb6b83ed95a.png)
+![image-20210531190410315](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/30debda6c3ebb82b.webp)
 
 其中用到了循环冗余校验（CRC16），用这个计算出数据应该存放的位置，之后再将数据存放到目的位置。
 
 **增强可扩展性**
 
-![image-20210531190615849](https://img-blog.csdnimg.cn/img_convert/1847656cdcadd07bb635e32f35f0a357.png)
+![image-20210531190615849](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/89d784a9de5f67c9.webp)
 
 **集群内部通讯设计**
 
@@ -619,7 +619,7 @@ master宕机该如何解决？
 - 一次命中，直接返回
 - 一次未命中，告知具体位置
 
-![image-20210531190758428](https://img-blog.csdnimg.cn/img_convert/ddb7b10b46866d6013792da062bdb852.png)
+![image-20210531190758428](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/019e07307666fa06.webp)
 
 ### cluster集群结构搭建
 
@@ -714,11 +714,11 @@ redis-trib.rb reshard
 
 一、在原先的redis-6379.conf文件中添加对应的配置
 
-![image-20210531191543452](https://img-blog.csdnimg.cn/img_convert/ed6f9b70d3b651565b904dea4de19178.png)
+![image-20210531191543452](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4cf12584dd770ecc.webp)
 
 二、将原先的6379的配置文件分别复制五个，生成新的文件
 
-![image-20210531191633549](https://img-blog.csdnimg.cn/img_convert/938256be018680434748f19e3d8bd497.png)
+![image-20210531191633549](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4d90f6620bec3b0f.webp)
 
 三、数据上的存储会对应哪个端口，对应存放在对应的槽；取数据的时候要针对cluster做特别的适配操作。
 

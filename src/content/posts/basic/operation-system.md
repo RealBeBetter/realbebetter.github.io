@@ -38,7 +38,7 @@ Linux的内核级线程也称为系统级线程。Linux的内核级线程和其�
   - 异常终止：出现故障或者错误导致的终止。比如：越界错误、保护错、特权指令错、IO故障等。
   - 外界终止：进程应外界的请求而停止运行。比如：用户或操作系统干预、父进程请求、父进程终止。
 
-![image-20211021131006840](https://img-blog.csdnimg.cn/img_convert/32153d5d035536f82ec3c333cfb859cd.png)
+![image-20211021131006840](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a139955a8410a2a1.webp)
 
 ## 存储管理方式
 
@@ -51,7 +51,7 @@ Linux的内核级线程也称为系统级线程。Linux的内核级线程和其�
   - 内存分区分为分区大小相等和分区大小不等两种。分区大小相等的情况下，如果进程大小不相等容易造成内存浪费或者内存不够进程无法运行的问题，所以通常用于进程内存大小相等的情况中。分区大小不相等，就是根据常用的大小（较多的小分区，适量的中分区，少量的大分区）进行分区，这样就可以更好地利用内存空间，但是这样的方式需要维护一个分区使用表。
   - 内存分配要维护一张分区使用表，通常按照进程大小进行排序。每次在进行内存分配的时候，要查看哪些分区能够容纳该进程。
 
-![image-20211021170722101](https://img-blog.csdnimg.cn/img_convert/e3524977656cc224adcbb8e5f472716b.png)
+![image-20211021170722101](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f58f9caa4cc4ed4e.webp)
 
 - 动态分区分配：根据进程的需要，动态地分配内存空间。这样的分配方式涉及到分区中的数据结构、分区分配算法以及分区的分配和回收操作三个问题。
 
@@ -61,10 +61,10 @@ Linux的内核级线程也称为系统级线程。Linux的内核级线程和其�
 
 - 动态重定位分区分配：在连续分配方式中，必须把系统进程或者用户进程装入一个连续的内存空间中。这个时候可能会因为程序的大小与分区的大小不一致的问题产生内存碎片。这个时候我们要想插入新的进程，即使碎片空间总和支持进程，也无法再分配空间，所以我们要把内存空间进行一个整理。
 
-  ![image-20211021174421819](https://img-blog.csdnimg.cn/img_convert/dd432cba5dc94d5c8b8402aa2f1c3eec.png)
+  ![image-20211021174421819](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/75e75c71acfe5882.webp)
 
   - 整理内存地址，是将程序的内存地址整理成在物理上相邻的状态。程序使用的地址在分区装载之后仍然是相对地址，要想将相对地址转换为相邻物理地址，必然会影响到程序的执行。为了不影响程序的执行，需要在硬件上提供对程序的内存地址转换支持，于是引入重定位寄存器，用它来存放程序在内存中的起始地址。
-    ![image-20211021174954736](https://img-blog.csdnimg.cn/img_convert/217c4b002c2aef4a3c953aaad88c21c6.png)
+    ![image-20211021174954736](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/837e55d1c3b55db0.webp)
 
 **非连续分配管理方式**允许将一个程序分散地装入不相邻的内存分区。根据内存分区的大小分为分页式存储管理方式和分段式存储管理方式。
 
@@ -73,10 +73,10 @@ Linux的内核级线程也称为系统级线程。Linux的内核级线程和其�
   - 页面大小：页面大小的选定需要适当。如果过小，虽然可以减少页内碎片的产生，但是需要更大的页表，而且页面切换更频繁；如果太大就会产生较大的内存碎片。所以大小的选择应该适中，通常为2的整数次幂，范围为512B至8KB。
 
   - 页表：页表主要保存进程占用的页数，同时存储逻辑内存空间页到物理内存块的映射。
-    ![image-20211021180335136](https://img-blog.csdnimg.cn/img_convert/ddc99ca00a2e0681bb4d83d8d44694b3.png)
+    ![image-20211021180335136](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/02706807262bd4db.webp)
 
   - 地址转换：页表要存储地址映射，那么首先得有一个地址变换机构。基本地址变换机构，主要用来建立逻辑地址到物理内存空间地址的映射。传统系统中，主要使用寄存器来存放页表（寄存器速度快，有利于变换地址），那么每一个页表都需要寄存器来存放，成本过高。进程数量过多的情况下，首先将页表的**起始地址和页表长度**存放在PCB中，之后在进程运行的时候再将数据读取到PTR（Page-Table Register，页表寄存器）。读取数据的时候，地址转换机构会将相对地址转换为页号以及页内地址两部分，之后根据页号检索页表。检索之前会将页号和页表长度进行比较，如果页号大于或等于页表长度，则说明出现了访问越界，会出现越界中断。
-    ![image-20211021185812233](https://img-blog.csdnimg.cn/img_convert/70238f9d4bb43d8cb50debb18495f1e9.png)
+    ![image-20211021185812233](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d2ee04b666959517.webp)
 
   - 具有块表的地址转换机构：页表存放在内存中，那么将要先查页表，计算得出物理地址之后访问物理地址，是两次检索过程。
 
@@ -172,7 +172,7 @@ IPC，Inter-Process Communication，进程间通信。
 
 ## Linux常用命令
 
-> 参考文档：[史上最全的Linux常用命令汇总（超全面！超详细！）收藏这一篇就够了！_万里羊的博客-CSDN博客_linux常用命令归纳](https://blog.csdn.net/weixin_44895651/article/details/105289038?ops_request_misc=%7B%22request%5Fid%22%3A%22163457412616780274140396%22%2C%22scm%22%3A%2220140713.130102334..%22%7D&request_id=163457412616780274140396&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~top_yy~default-1-105289038.pc_search_result_hbase_insert&utm_term=Linux&spm=1018.2226.3001.4187)
+> 参考文档：[史上最全的Linux常用命令汇总（超全面！超详细！）收藏这一篇就够了！_万里羊的博客-CSDN博客_linux常用命令归纳](https://blog.csdn.net/weixin_44895651/article/details/105289038)
 
 ## LRU和LFU
 

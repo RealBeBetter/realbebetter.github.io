@@ -59,7 +59,7 @@ Class.forname("com.mysql.jdbc.Driver");
 
 ### 什么是Mybatis
 
-![image-20210406173623492](https://s2.loli.net/2022/04/02/IJSQycrXKPHWNvt.png)
+![image-20210406173623492](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d9c1bc27d3baaa16.webp)
 
 ①Mybatis是一个持久层框架
 
@@ -89,7 +89,7 @@ Class.forname("com.mysql.jdbc.Driver");
 
 项目的结构如下
 
-![image-20210406184944348](https://s2.loli.net/2022/04/02/8zcjqPR5Vm6LnDN.png)
+![image-20210406184944348](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f51ff5c605b25f00.webp)
 
 ①添加Mybatis的坐标
 
@@ -338,7 +338,7 @@ sqlSession.close();
 
 整个映射文件的解释概述如下图所示：
 
-![image-20210406182939889](https://s2.loli.net/2022/04/02/Wa5e7sXRioN9LTJ.png)
+![image-20210406182939889](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3aa5d467a5d8e3a9.webp)
 
 ## 二十、Mybatis的增删改查操作CRUD
 
@@ -495,19 +495,19 @@ public void test4 () throws IOException {
 
 ### 常用配置解析
 
-![image-20210409170512598](https://s2.loli.net/2022/04/02/DrKae96biFZwohg.png)
+![image-20210409170512598](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/da64d373f080f977.webp)
 
-![image-20210409170530005](https://s2.loli.net/2022/04/02/e5xRUolbcOEVfTh.png)
+![image-20210409170530005](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c4a8306b3d605a8c.webp)
 
-![image-20210409172308322](https://s2.loli.net/2022/04/02/QvM7eRWz5OHpDfV.png)
+![image-20210409172308322](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/03cf302e49576ca7.webp)
 
-![image-20210409172512847](https://s2.loli.net/2022/04/02/DfWE2xNeatlQcbZ.png)
+![image-20210409172512847](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/37a42ac5fd75ba46.webp)
 
-![image-20210409173050962](https://s2.loli.net/2022/04/02/aDzbSpPG2jWIyhB.png)
+![image-20210409173050962](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e94b5a02afae9ab7.webp)
 
-![image-20210409173326684](https://s2.loli.net/2022/04/02/Vut7qswT1vArCk4.png)
+![image-20210409173326684](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/daaa31e99ccd4fb5.webp)
 
-![image-20210409173434652](https://s2.loli.net/2022/04/02/Zz6h5pniyclgVTF.png)
+![image-20210409173434652](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/50cc9853aa28df4f.webp)
 
 所以在使用的时候，之前删除操作中的java.lang.Integer也可以改成int
 
@@ -527,21 +527,21 @@ public void test4 () throws IOException {
 
 ### 知识总结
 
-![image-20210409174043242](https://s2.loli.net/2022/04/02/JlAzeocYpnFtvUM.png)
+![image-20210409174043242](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/cb1dc6a8f43f3f38.webp)
 
-![image-20210409174105971](https://s2.loli.net/2022/04/02/jlVNtIUmhFMDGA1.png)
+![image-20210409174105971](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1333ed3349170936.webp)
 
 ## 二十二、Mybatis相应API
 
 ### SqlSession工厂构建器SqlSessionFactoryBuilder
 
-![image-20210409174500298](https://s2.loli.net/2022/04/02/THPD1xzAC3q64YW.png)
+![image-20210409174500298](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/011ed919a49e43fb.webp)
 
 ### SqlSession工厂对象SqlSessionFactory
 
 SqlSessionFactory有多个方法创建SqlSession实例，常用 的方法有两个：
 
-![image-20210412143356511](https://s2.loli.net/2022/04/02/wz2s9XoDUp1ECGu.png)
+![image-20210412143356511](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/713237e085b236c1.webp)
 
 选择了打开事务提交，就不需要后面手动地提交事务了。
 
@@ -584,7 +584,7 @@ public void test5 () throws IOException {
 
 ### SqlSession会话对象
 
-![image-20210412160618617](https://s2.loli.net/2022/04/02/CcMlX2O3x4nQzfh.png)
+![image-20210412160618617](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1ab6f3d8dfbb06b2.webp)
 
 ## 二十三、Mybatis的dao层实现
 
@@ -592,7 +592,7 @@ public void test5 () throws IOException {
 
 ①编写dao层实现接口
 
-![image-20210412163243950](https://s2.loli.net/2022/04/02/WUuSCEe7kszZI9Y.png)
+![image-20210412163243950](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2413198cd0c0007f.webp)
 
 ```java
 public interface UserMapper {
@@ -636,9 +636,9 @@ public class ServiceDemo {
 
 ### 代理开发方式
 
-![image-20210412163730093](https://s2.loli.net/2022/04/02/89DEjyJMg2sYKFX.png)
+![image-20210412163730093](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/afa1e92cb75903ea.webp)
 
-![image-20220406200129602](https://s2.loli.net/2022/04/07/G3xpViFdNQu4oLY.png)
+![image-20220406200129602](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/12d8283a1a18fe3e.webp)
 
 ①UserMapper.xml文件中的namespace与mapper的接口全限定名相同
 
@@ -741,7 +741,7 @@ Mybatis的Dao层的两种实现方式
 UserMapper userMapper = sqlSession.getMapper(UserMapper.class);
 ```
 
-![image-20210412164255644](https://s2.loli.net/2022/04/02/2LPRBoMdqjHEIrV.png)
+![image-20210412164255644](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/01030fcd5858bc72.webp)
 
 在连接数据库的时候，出现了几个问题，在这里总结一下
 
@@ -765,7 +765,7 @@ UserMapper userMapper = sqlSession.getMapper(UserMapper.class);
 
 ### 动态sql语句
 
-![image-20210412182802926](https://s2.loli.net/2022/04/02/qsL1AiSHUQEXNgo.png)
+![image-20210412182802926](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b41cbddb9d9378bb.webp)
 
 **实际操作**
 
@@ -852,7 +852,7 @@ log4j.rootLogger=debug, stdout
 
 我们根据实体类的不同取值，使用不同的Sql语句来进行查询。比如在id如果不为空时可以根据id查询，如果username不为空时还要加入用户名为条件。这种情况在我们的多条件组合查询中经常会碰到。
 
-![image-20210412200234445](https://s2.loli.net/2022/04/02/CWuGtfws2BA8oUH.png)
+![image-20210412200234445](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e9b90fc03fcbb7f0.webp)
 
 实际使用中，使用if标签，可以实现多条件组合查询
 
@@ -1017,9 +1017,9 @@ sql语句在使用标签的时候经常会出现，为了解耦合的需求，�
 
 ### typeHandles标签
 
-![image-20210413234132318](https://s2.loli.net/2022/04/02/Hzk9p26WSAFrgoQ.png)
+![image-20210413234132318](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/47cf696efb20c672.webp)
 
-![image-20210413234453812](https://s2.loli.net/2022/04/02/tVCpREzocvkD2dh.png)
+![image-20210413234453812](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/5c26e8156ec5070f.webp)
 
 **实际使用过程**
 
@@ -1159,7 +1159,7 @@ public class MapperTest {
 >
 > Process finished with exit code 0
 
-![image-20210414003554714](https://s2.loli.net/2022/04/02/NBGc9C1xausHkm8.png)
+![image-20210414003554714](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a379f07fa6093a2c.webp)
 
 数据库中的查询数据是bigint类型，但是在Java中保存的是一个long类型，自定义的类型处理器就是将java中的类型转换成数据库中的数据类型。但是在查询数据的时候，为了真正实现需求，我们需要将数据转换成日期date格式的数据。
 
@@ -1357,7 +1357,7 @@ Mybatis核心配置文件常用标签：
 
 一对一查询的模型
 
-![image-20220402112019233](https://s2.loli.net/2022/04/02/ALY5loTDIUtHrqC.png)
+![image-20220402112019233](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/eafb88fb84e76606.webp)
 
 环境搭建
 
@@ -1441,7 +1441,7 @@ public class Order {
 </typeAliases>
 ```
 
-![image-20210414170227943](https://s2.loli.net/2022/04/02/Wg1OCq9TfVJHZ8v.png)
+![image-20210414170227943](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d5ab225bbffe5ca2.webp)
 
 ④在SqlMapConfig.xml文件中引入刚刚创建好的OrderMapper.xml文件
 
@@ -1719,7 +1719,7 @@ public void test2() throws IOException {
 
 ### 多对多模型
 
-![image-20220402113936475](https://s2.loli.net/2022/04/02/J85sY1PlDAxG7oO.png)
+![image-20220402113936475](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/5497199288ec5d07.webp)
 
 实际操作中，步骤如下
 
@@ -1880,7 +1880,7 @@ public interface UserMapper {
 
 在MySQL中的查询结果如下
 
-![image-20220402114915687](https://s2.loli.net/2022/04/02/nf6pFqBWtXigYR1.png)
+![image-20220402114915687](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/256ef0652c063928.webp)
 
 之后我们根据查询结果，对应出相关的column属性以及property属性，编写好配置文件之后，我们开始进行编写测试类的工作。
 
@@ -2127,7 +2127,7 @@ public class MybatisTest {
 
 ### 注解完成一对一开发
 
-![image-20220402114936413](https://s2.loli.net/2022/04/02/qDpNiCOkZbX9LUy.png)![image-20220402114946432](https://s2.loli.net/2022/04/02/jxC6HrbDX5zesF1.png)
+![image-20220402114936413](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0cffb6f37739ca19.webp)![image-20220402114946432](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2bf4b33cf22a0177.webp)
 
 实际操作：一对一关系中，我们利用之前的数据模型来完成，用户和订单的关系模型
 
@@ -2213,7 +2213,7 @@ List<Order> findAll();
 
 ### 注解完成一对多开发
 
-![image-20220402115017917](https://s2.loli.net/2022/04/02/eiD9oBpJLuYAI5O.png)
+![image-20220402115017917](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/71c028738759ba69.webp)
 
 现在我们的需求是完后一对多的开发并利用注解实现。
 
@@ -2311,7 +2311,7 @@ public class MybatisTest3 {
 
 ### 注解完成多对多开发
 
-![image-20220402115029784](https://s2.loli.net/2022/04/02/FVLf46Ox2qZ9TUB.png)
+![image-20220402115029784](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6507da4bcdfe8eeb.webp)
 
 根据这一数据用户模型，我们需要在数据库中创建新的数据表对象。
 

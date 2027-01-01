@@ -133,7 +133,7 @@ Vue属于JavaScript框架，主要是为了简化DOM操作，响应式数据驱�
 </body>
 ```
 
-![image-20210604021356088](https://s2.loli.net/2022/04/01/S14ZPp6tnlVGIos.png)
+![image-20210604021356088](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/12ab23b108f93080.webp)
 
 #### v-on
 

@@ -111,7 +111,7 @@ Infinity：表示无穷大，大于任何数字
 
 NaN：Not a Number，表示不是一个数字，代表一个非数值
 
-![image-20220401092750382](https://s2.loli.net/2022/04/01/OVkxQGClnrU75M8.png)
+![image-20220401092750382](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b65d0922f29cc5a6.webp)
 
 **字符串**
 
@@ -151,17 +151,17 @@ Object
 
 **转换成字符串**
 
-![image-20210531225741065](https://s2.loli.net/2022/04/01/y4QRguZha7efN8S.png)
+![image-20210531225741065](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/914cad9c236e186f.webp)
 
 **转换成数字**
 
-![image-20210531230137864](https://s2.loli.net/2022/04/01/BJ3ZM6ydsuAOwKU.png)
+![image-20210531230137864](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/beb19e6fcfbdacc4.webp)
 
 隐式转换中的运算不能使用+号，即便是`+0`，还是会变成字符串类型
 
 **转换为布尔型**
 
-![image-20210531231101776](https://s2.loli.net/2022/04/01/6nr7CeTkPXBLWjt.png)
+![image-20210531231101776](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/731d0cc496e1e744.webp)
 
 注意：代表空、否定的值都会被转换为`false`；如：`‘’`、0、NaN、null、undefined。其余的全部转为`true`。
 
@@ -169,25 +169,25 @@ Object
 
 ### 算数运算符
 
-![image-20210531231744505](https://s2.loli.net/2022/04/01/HPM4ei9bGyq8Q31.png)
+![image-20210531231744505](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f81cfd86597e9aff.webp)
 
 自增自减运算符分为前置和后置，和其他的语言一致。前置：先运算，再返回值；后置：先返回值，再运算
 
 ### 比较运算符
 
-![image-20210531232225329](https://s2.loli.net/2022/04/01/2irfmsjnyaogI78.png)
+![image-20210531232225329](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/44a25e7cfb85ffbb.webp)
 
 ### 逻辑运算符
 
-![image-20210531232443808](https://s2.loli.net/2022/04/01/SeubDaw4KZCmRAc.png)
+![image-20210531232443808](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/fd9507085bb3dcfe.webp)
 
 ### 赋值运算符
 
-![image-20210531232543286](https://s2.loli.net/2022/04/01/S5Na48i29j6LwJo.png)
+![image-20210531232543286](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/bd0567dd13f04995.webp)
 
 ### 运算符优先级
 
-![image-20220401092550976](https://s2.loli.net/2022/04/01/Dl9UOtEfkMuXVzw.png)
+![image-20220401092550976](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7926e06f135ac6aa.webp)
 
 ### 规范
 
@@ -529,7 +529,7 @@ console.log('您好！今天是' + year + '年' + (month + 1) + '月' + dates + 
 
 常用的Date函数如下所示：
 
-![image-20210603175544907](https://s2.loli.net/2022/04/01/IV1YdpCES8aLy7r.png)
+![image-20210603175544907](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/520f9c5ba7112263.webp)
 
 **数组对象**
 
@@ -544,11 +544,11 @@ console.log(array1);
 
 添加和删除数组元素的方法
 
-![image-20210603180457699](https://s2.loli.net/2022/04/01/tiahfLCQJ5wWTH1.png)
+![image-20210603180457699](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d30f66ff1dc0132d.webp)
 
 数组排序
 
-![image-20210603180721420](https://s2.loli.net/2022/04/01/EaUoglsGMR6VNuQ.png)
+![image-20210603180721420](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/dd1b67c382f40dac.webp)
 
 ```javascript
 // 数组排序
@@ -567,7 +567,7 @@ console.log(array1);
 
 **数组转换为字符串**
 
-![image-20210603183151683](https://s2.loli.net/2022/04/01/WzudDtPAfocC3EZ.png)
+![image-20210603183151683](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3b4360a41f2a0614.webp)
 
 ```javascript
 // 数组转换成字符串
@@ -582,7 +582,7 @@ console.log(colors.join(','));  // green,purple,red
 
 **数组中的其他操作**
 
-![image-20210603190624908](https://s2.loli.net/2022/04/01/BN4dr9VE6eR8jip.png)
+![image-20210603190624908](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c1ce32be330371ea.webp)
 
 ## 十、基本包装类型
 
@@ -607,7 +607,7 @@ console.log(str);       // 这个结果会需要很长时间显示，因为需�
 
 **根据字符返回位置**
 
-![image-20210603192102042](https://s2.loli.net/2022/04/01/Sd3KGjMTFysclna.png)
+![image-20210603192102042](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/61a954e607ced12f.webp)
 
 ```javascript
 var str = 'Real';
@@ -619,7 +619,7 @@ console.log(str[2]);                // 返回字符串的索引值处的字符
 
 **字符串的操作方法**
 
-![image-20210603193002203](https://s2.loli.net/2022/04/01/bI2eumxjDzh4ySP.png)
+![image-20210603193002203](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/342757dbf3397c56.webp)
 
 ```javascript
 var str = 'Real';
@@ -697,7 +697,7 @@ doubleClick = '';		// 双击事件
 
 核心DOM模型包含三个对象：Document（文档对象）、Element（元素对象）、Node（节点对象，其他五个的父对象）
 
-![image-20210603222658885](https://s2.loli.net/2022/04/01/wEc1xLXsIhOa3RB.png)
+![image-20210603222658885](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/424b462a7ea0bb24.webp)
 
 ### Document（文档对象）
 

@@ -17,7 +17,7 @@ description: "磁盘中并没有添加新的文件，路径下没有新建的jav
 - 文件和目录是可以通过File封装成对象的
 - 对于File而言，其封装的并不是一个真正存在的文件，仅仅是一个路径名而已。它可以是存在的，也可以是不存在的。将来是要通过具体的操作把这个路径的内容转换为具体存在的
 
-![image-20210429213119090](https://s2.loli.net/2022/04/06/4agHOmoiF6WrKNp.png)
+![image-20210429213119090](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/60cee008a51ee8b1.webp)
 
 ```java
 public static void main(String[] args) {
@@ -41,7 +41,7 @@ public static void main(String[] args) {
 
 #### File类创建功能
 
-![image-20210429213839391](https://s2.loli.net/2022/04/06/xqK1QyIhJGEW5pO.png)
+![image-20210429213839391](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0171bed07ed620de.webp)
 
 ```java
 public static void main(String[] args) throws IOException {
@@ -63,7 +63,7 @@ public static void main(String[] args) throws IOException {
 
 #### File类判断和获取功能
 
-![image-20210429215744326](https://s2.loli.net/2022/04/06/RV5QHGYA1icDbFa.png)
+![image-20210429215744326](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/35a1e10b42a3a842.webp)
 
 ```java
 public static void main(String[] args) throws IOException {
@@ -110,7 +110,7 @@ public static void main(String[] args) throws IOException {
 
 #### File类删除功能
 
-![image-20210430153149746](https://s2.loli.net/2022/04/06/XE1pV63vSzFWJgq.png)
+![image-20210430153149746](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d837b9134a670f4d.webp)
 
 ```java
 public static void main(String[] args) throws IOException {
@@ -168,11 +168,11 @@ private static int factorial(int n) {
 
 运行时的内存图：进栈过程
 
-![image-20210430154848124](https://s2.loli.net/2022/04/06/Cljv5QBgxidERPb.png)
+![image-20210430154848124](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/600a227aed0193cb.webp)
 
 运行时的内存图：出栈过程
 
-![image-20210430154933302](https://s2.loli.net/2022/04/06/CEoBGtYaTwb2yW4.png)
+![image-20210430154933302](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/04e4f3b0117929c3.webp)
 
 #### 案例：遍历目录
 
@@ -249,7 +249,7 @@ FileOutputStream：文件输出流用于将数据写入File
 
 #### 字节流写数据的三种方式
 
-![image-20210430180513479](https://s2.loli.net/2022/04/06/XOe2MDELiUTwQ3s.png)
+![image-20210430180513479](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1baf5493c4bfb76f.webp)
 
 ```java
 public static void main(String[] args) throws IOException {
@@ -399,7 +399,7 @@ public static void main(String[] args) throws IOException {
 
 运行结果如下：在工作空间下的模块目录中新增了java.txt文件
 
-![image-20210430203019769](https://s2.loli.net/2022/04/06/bVyq2wRzESpuvoj.png)
+![image-20210430203019769](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/cdbafccaef3209f9.webp)
 
 #### 字节流读数据（一次读一个字节数组数据）
 
@@ -453,7 +453,7 @@ public static void main(String[] args) throws IOException {
 
 ### 字节缓冲流
 
-![image-20210430210639846](https://s2.loli.net/2022/04/06/nHcbKjS58pB9Ykt.png)
+![image-20210430210639846](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/383fdefa4d68b80f.webp)
 
 使用过程
 
@@ -576,7 +576,7 @@ public class CopyAviDemo {
 
 ### 字符流
 
-![image-20210501145954622](https://s2.loli.net/2022/04/06/QgmcGLuA17doUBY.png)
+![image-20210501145954622](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/21d05e0647aa98ce.webp)
 
 ```java
 /*
@@ -593,19 +593,19 @@ public static void main(String[] args) throws UnsupportedEncodingException {
 
 #### 编码表
 
-![image-20210501151654340](https://s2.loli.net/2022/04/06/L6qpfwtEYsM1v5k.png)
+![image-20210501151654340](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6dc938109d4ef327.webp)
 
-![image-20210501151717326](https://s2.loli.net/2022/04/06/5XpR8cALwBz3I9Z.png)
+![image-20210501151717326](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b36cd30a2fef4e34.webp)
 
-![image-20210501151819302](https://s2.loli.net/2022/04/06/f1SkDhPHzXCjEni.png)
+![image-20210501151819302](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c7f457eb5dd6b198.webp)
 
-![image-20210501152003084](https://s2.loli.net/2022/04/06/P36gVsFZevzbY8p.png)
+![image-20210501152003084](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/91de5e4f3ba62485.webp)
 
-![image-20210501152119765](https://s2.loli.net/2022/04/06/xMJpIPWevR5OAq4.png)
+![image-20210501152119765](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/26097842ed212aa3.webp)
 
 #### 字符串中编码解码问题
 
-![image-20210501152228740](https://s2.loli.net/2022/04/06/eHIKE3ri68qMYRu.png)
+![image-20210501152228740](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/590a11e8cac8e740.webp)
 
 ```java
 public static void main(String[] args) throws UnsupportedEncodingException {
@@ -651,9 +651,9 @@ public static void main(String[] args) throws IOException {
 
 #### 字符流写数据的五种方式
 
-![image-20210501182733661](https://s2.loli.net/2022/04/06/4JMElW15RemFUNX.png)
+![image-20210501182733661](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/65e01cc532892aab.webp)
 
-![image-20210504133020515](https://s2.loli.net/2022/04/06/BRz2PhO9E5DLGJZ.png)
+![image-20210504133020515](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/01c9e65e69c5d807.webp)
 
 ```java
 public static void main(String[] args) throws IOException {
@@ -681,7 +681,7 @@ public static void main(String[] args) throws IOException {
 
 #### 字符流读数据的两种方式
 
-![image-20210504133127153](https://s2.loli.net/2022/04/06/RB18zPepuwSdJGF.png)
+![image-20210504133127153](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c3762f21d531fcd0.webp)
 
 ```java
 public static void main(String[] args) throws IOException {
@@ -732,7 +732,7 @@ public static void main(String[] args) throws IOException {
 
 #### 案例：复制Java文件（改进版）
 
-![image-20210504141549380](https://s2.loli.net/2022/04/06/BlTPmsIrcSxJCEQ.png)
+![image-20210504141549380](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0b54f9e1df647602.webp)
 
 ```java
 public static void main(String[] args) throws IOException {
@@ -761,7 +761,7 @@ public static void main(String[] args) throws IOException {
 
 ### 字符缓冲流
 
-![image-20210507125006043](https://s2.loli.net/2022/04/06/cPriZQDxFYvf2aw.png)
+![image-20210507125006043](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1d94ad62e8ef15c1.webp)
 
 ```java
 public static void main(String[] args) throws IOException {
@@ -792,7 +792,7 @@ public static void main(String[] args) throws IOException {
 
 #### 案例：复制Java文件
 
-![image-20210507130025862](https://s2.loli.net/2022/04/06/kFhe7CNqmrnDSOR.png)
+![image-20210507130025862](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e42974ed01da951b.webp)
 
 ```java
 public static void main(String[] args) throws IOException {
@@ -820,7 +820,7 @@ public static void main(String[] args) throws IOException {
 
 #### 字符缓冲流特有功能
 
-![image-20210507130849566](https://s2.loli.net/2022/04/06/hPFvYgaOwSsI5Qb.png)
+![image-20210507130849566](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ac27980c36fb3154.webp)
 
 ```java
 public static void main(String[] args) throws IOException {
@@ -860,7 +860,7 @@ public static void main(String[] args) throws IOException {
 
 #### 案例：复制Java文件（字符缓冲流特有功能实现）
 
-![image-20210507132437294](https://s2.loli.net/2022/04/06/9ybrlvNQ3ViWC4S.png)
+![image-20210507132437294](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/09c606630f7a3d42.webp)
 
 ```java
 public static void main(String[] args) throws IOException {

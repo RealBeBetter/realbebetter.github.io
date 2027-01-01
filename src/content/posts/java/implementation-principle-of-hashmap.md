@@ -20,13 +20,13 @@ description: "HashMap是基于Map接口的具体实现类，可以存储null键�
 
 - 如果是引用数据，如`Object`类，则不能保证键的唯一性，即不能保证去重效果。想要保证去重效果，则需要在定义类的时候重写`hashCode()`方法和`equals()`方法
 
-  ![image-20220429213515625](https://s2.loli.net/2022/04/29/L6eGZIvjD4b38Jp.png)
+  ![image-20220429213515625](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2cbe8dae0266b8d8.webp)
 
 ## 三、结构
 
 在jdk 8中，HashMap是由**数组+链表+红黑树**共同实现的。
 
-![image-20220401103313165](https://s2.loli.net/2022/04/01/EMzec6YWyvrhp2o.png)
+![image-20220401103313165](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/496a1920d254f957.webp)
 
 ## 四、扩容
 

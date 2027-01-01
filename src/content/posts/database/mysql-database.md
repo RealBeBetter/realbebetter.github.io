@@ -83,11 +83,11 @@ var的引号不能丢，SQL高级也不难
 
 ## 联合索引的最左前缀匹配原则
 
-> 参考文档：[【大话Mysql面试】-如何通俗易懂的了解Mysql的索引最左前缀匹配原则_Mind_programmonkey的博客-CSDN博客_最左前缀匹配原则](https://blog.csdn.net/Mind_programmonkey/article/details/114693532?ops_request_misc=%7B%22request%5Fid%22%3A%22163431359016780264067123%22%2C%22scm%22%3A%2220140713.130102334..%22%7D&request_id=163431359016780264067123&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~first_rank_ecpm_v1~rank_v31_ecpm-2-114693532.pc_search_result_hbase_insert&utm_term=最左前缀匹配原则&spm=1018.2226.3001.4187)
+> 参考文档：[【大话Mysql面试】-如何通俗易懂的了解Mysql的索引最左前缀匹配原则_Mind_programmonkey的博客-CSDN博客_最左前缀匹配原则](https://blog.csdn.net/Mind_programmonkey/article/details/114693532)
 
 MySQL的索引的底层使用的是B+树，那么联合索引使用的也是B+树，只不过联合索引的键值对不是一个，而是多个。例如创建一个（a，b）的索引：
 
-![image-20220401163535621](https://s2.loli.net/2022/04/01/ypTMIZKwut2iAEV.png)
+![image-20220401163535621](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/aae078c46f48d2bf.webp)
 
 ①这个时候可以看到a的序列是1，1，2，2，3，3有序的，b索引1，2，1，4，1，2无序的。②在a相等的时候，b是有序的，所以一旦前面定义的索引是范围查询，那么后面的索引将会失效，这个现象解释了最左前缀匹配。
 
@@ -151,7 +151,7 @@ MySQL的索引的底层使用的是B+树，那么联合索引使用的也是B+�
 
   - 联合索引的数据结构也是使用B+树。在使用B+树的时候，只能以一个值作为构建基准，所以在使用联合索引的时候，要遵循最左前缀匹配原则。
 
-![image-20220401163535621](https://s2.loli.net/2022/04/01/ypTMIZKwut2iAEV.png)
+![image-20220401163535621](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/aae078c46f48d2bf.webp)
 
 ## 索引的创建
 
@@ -185,7 +185,7 @@ MySQL的索引的底层使用的是B+树，那么联合索引使用的也是B+�
 
 执行之后，获得的数据有以下：
 
-![image-20220401163612705](https://s2.loli.net/2022/04/01/XFiSqPAu6OavVZe.png)
+![image-20220401163612705](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7f0ca23f73e65c1f.webp)
 
 其中，id表示执行顺序（从大到小，相等则从上至下），select_type表示查询类别，table表示查询的表格，type表示访问类型（一般需要达到ref(非唯一索引扫描)/range(检索给定行)级别），possible_keys表示可能使用到的索引，key表示实际用到的索引，key_len表示索引字节数，ref显示索引哪一列被使用到，rows表示大致所需要读取的行数，extra表示额外信息。
 
@@ -371,7 +371,7 @@ show fields from <视图名>			// 查看视图
 
 MS SQL SERVER 支持三种类型的游标： Transact_SQL 游标、 API 服务器游标和客户游标。
 
-> 参考文档：[数据库中cursor游标的概念_yxwb1253587469的博客-CSDN博客_数据库游标的概念](https://blog.csdn.net/yxwb1253587469/article/details/52249174?ops_request_misc=&request_id=&biz_id=102&utm_term=游标 cursor&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduweb~default-1-52249174.nonecase&spm=1018.2226.3001.4187)
+> 参考文档：[数据库中cursor游标的概念_yxwb1253587469的博客-CSDN博客_数据库游标的概念](https://blog.csdn.net/yxwb1253587469/article/details/52249174 cursor&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduweb~default-1-52249174.nonecase&spm=1018.2226.3001.4187)
 
 游标的使用包括定义游标、打开游标、推进游标指向下一条记录以及关闭游标的操作。
 

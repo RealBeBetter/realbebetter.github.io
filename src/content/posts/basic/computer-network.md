@@ -10,11 +10,11 @@ description: "计算机网络体系结构划分："
 
 计算机网络体系结构划分：
 
-![image-20211016010807958](https://img-blog.csdnimg.cn/img_convert/32d6813e607e9524234cfd75e112a189.png)
+![image-20211016010807958](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/365e06bd5f8c63d8.webp)
 
 各体系中的协议分布：
 
-![image-20210930125923460](https://img-blog.csdnimg.cn/img_convert/4beee27d52fb87d55bc0050cb905e117.png)
+![image-20210930125923460](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9b072303792c69cf.webp)
 
 每一层的体系如下：
 
@@ -32,7 +32,7 @@ description: "计算机网络体系结构划分："
 
 - 建立TCP连接，三次握手：第一次握手是客户端向服务器发送一个报文；第二次握手是服务器收到请求报文之后发送一个应答报文给客户端；第三次握手是客户端收到应答报文之后再发送一个报文给服务器，三次握手就算成功。
 
-![image-20211016010504214](https://img-blog.csdnimg.cn/img_convert/ccb96f3e8a9dc0f569231662f2349501.png)
+![image-20211016010504214](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/768e6f4d0dae928d.webp)
 
 - 为什么是三次握手？两次握手不行吗？【**需要双方都确认各自的发送接收正常**】
   - 要想建立一个TCP连接，需要共同确认客户端服务端的发送、接收功能正常。
@@ -49,7 +49,7 @@ description: "计算机网络体系结构划分："
 - 第三次挥手，服务端发出**连接释放报文段**，进入最后确认状态，等待客户端的确认。【**服务端关闭发送**】
 - 第四次挥手，客户端收到**连接释放报文段**，发出确认报文段。客户端进入时间等待状态，TCP未释放，经过2倍最大生存时间MSL，客户端关闭。【**客户端关闭接收**】
 
-![image-20211016010539697](https://img-blog.csdnimg.cn/img_convert/105a47421bdfd87188a9fa94999ba657.png)
+![image-20211016010539697](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/88ef235deeae431a.webp)
 
 为什么要等待2MSL才关闭客户端？
 
@@ -93,7 +93,7 @@ description: "计算机网络体系结构划分："
 
 DNS，Domain Name System，域名系统。就是根据域名（网址/URL）获得对应IP地址，查找哪个服务器上存在对应的资源。
 
-![image-20211016232939108](https://img-blog.csdnimg.cn/img_convert/07d942d49b442b50e66f115d4d7bc132.png)
+![image-20211016232939108](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7c79202ed4bbfd0c.webp)
 
 DNS查询的步骤：（任何一个步骤中查到映射，直接返回，否则进入下一个步骤）
 
@@ -104,7 +104,7 @@ DNS查询的步骤：（任何一个步骤中查到映射，直接返回，否�
 - ④如果本地DNS服务器失效，则使用递归查询或者迭代查询来寻址：
   - **如果未采用转发模式，使用迭代查询**。本地DNS服务器向13台根域名服务器发起DNS请求，返回一个负责该顶级域名的服务器IP，之后向权限域名系统发起请求，获取到IP映射就返回。整个查询过程类比于DFS，有回退。
   - **如果采用转发模式，则使用递归查询**。本地DNS服务器会把请求转发至上一级DNS服务器，直到查询到IP映射返回为止。整个查询过程类比于BFS，没有回退。
-  - ![image-20211016233042343](https://img-blog.csdnimg.cn/img_convert/49a4ff37d22d8e42798758b382196cb4.png)
+  - ![image-20211016233042343](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1eb187cb0b701c38.webp)
 
 ## TCP保证安全传输
 
@@ -130,21 +130,21 @@ DNS查询的步骤：（任何一个步骤中查到映射，直接返回，否�
   - TCP拥塞控制有四种实现算法：慢开始（slow-start）、拥塞避免（congestion avoidance）、快重传（fast retransmit）、快恢复（fast recovery）
   - 慢开始和拥塞避免：（两者一般一起使用）
 
-  ![image-20211016010345034](https://img-blog.csdnimg.cn/img_convert/b1c2f706a3cd475ebdb9e5ccfc515b16.png)
+  ![image-20211016010345034](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/033bf0f8f740570f.webp)
 
   - 慢开始和拥塞避免：这个过程中，发送方维护一个叫做拥塞窗口cwnd（congestion window）的状态变量，拥塞窗口的大小取决于网络的拥塞程度。刚开始的时候，并不清楚网络的拥塞程度，所以最好的方法就是先试探一下，**由小到大逐渐增大发送窗口**，参考上图就是发送方逐渐增大cwnd值。实际上，TCP使用字节数作为窗口大小。**每经过一个传输轮次，拥塞窗口就加倍**。一个传输轮次经过的时间就是RTT。
   - 类比于限流路段，我不知道路况是否拥堵，我每次按照一定的规则开放车道。如果不堵车，我就一直增大开放的数量，最大限度地利用道路。但是这个过程中，我不可能一直按照加倍的规则开放下去，这样迟早会一下子造成严重堵车。所以在实际操作中，我们还要维护一个满开始门限ssthresh，防止一次开放过多的窗口造成拥塞。
   - 当cwnd < ssthresh，使用慢开始；当 cwnd > ssthresh，使用拥塞避免；当 cwnd = ssthresh，两者皆可使用。拥塞避免改用每次探测之后窗口值加1的机制，避免了一次开放过多的拥塞窗口。每经过一个往返时间RTT就把发送方的拥塞窗口`cwnd+1`。
-    ![image-20211016014255688](https://img-blog.csdnimg.cn/img_convert/10472b99be44d609a2a7dd5f3f98685f.png)
+    ![image-20211016014255688](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/8f73ffbb3a345b1e.webp)
   - 快重传和快恢复：快重传可以快速知道个别报文段的丢失。按照下面的这种情况，快重传机制下，接收方应该快速发送连续的三个ACK，发送方收到连续的三个ACK立即开始快重传丢失的报文段。按照上图的显示，在收到三个重复的ACK之后，并不进行慢开始，而是调整慢开始门限值为 ssthresh = cwnd / 2 ，同时设置 cwnd 为1，进入慢开始阶段。
-  - ![image-20211016013843551](https://img-blog.csdnimg.cn/img_convert/6533d9ce49f9afe6acff828a465ff6d0.png)
+  - ![image-20211016013843551](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2afdeda0a716580b.webp)
 
 - 滑动窗口
 
   - 滑动窗口实现的是流量控制，目的就是让发送方发送数据不要过快，接收方要来得及接收。
-  - ![image-20211016014635323](https://img-blog.csdnimg.cn/img_convert/d791b8032c0780841b77c4321d729189.png)
+  - ![image-20211016014635323](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f46c1c0c160cd3c0.webp)
   - 这个阶段中，发送方发送窗口的值不应该超过接收方给出的接收窗口的值。TCP窗口单位是字节，不是报文段。
-  - ![image-20211016015219455](https://img-blog.csdnimg.cn/img_convert/e211ca1e597210dcaa665300bd7516f0.png)
+  - ![image-20211016015219455](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3d459690bb238807.webp)
 
 - 检验和
 
@@ -173,7 +173,7 @@ DNS查询的步骤：（任何一个步骤中查到映射，直接返回，否�
 - Cookie，曲奇，指的是浏览器发给服务器的一种文件；Session，会话。
 - Session是在服务端保存的一个数据结构，**用来跟踪用户的状态**，这个数据可以保存在集群、数据库、文件中；Cookie是**客户端保存用户信息的一种机制**，用来记录用户的一些信息，也是实现Session的一种方式。HTTP协议是无状态的协议，不能对之前的请求和响应状态做出管理，所以为了保证无状态又要进行管理，就提出了Cookie和Session的方案来解决这个问题。常用的场景比如用户登录，如果要进行安全性高的验证登录，HTTP本身并不知道用户是否进行了登录，所以为了避免每次跳转页面都要进行登录，那么就得让HTTP请求携带一个信息，告诉服务器已经登录（管理登录状态）。
 - Cookie从客户端理解：Cookie就是附加在HTTP请求和应答中的一个附加信息。服务器在向客户端发送应答消息的时候，会附带一个Set-Cookie的首部字段信息，告诉客户端浏览器保存Cookie，然后在客户端下次发送请求时携带Cookie信息，这样就保证了服务器对于客户端的状态的管理。如果浏览器禁用了Cookie，那么会使用URL重写来实现，在URL请求参数中添加一个类似于sid=xx的参数以达到相同效果。使用场景：标识用户登录状态、保存用户名和密码等。
-- ![image-20211016205702172](https://img-blog.csdnimg.cn/img_convert/7fa4d4e38901ebb8438dcc96393ab2fa.png)
+- ![image-20211016205702172](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f55bf2a89dfefa1d.webp)
 - Session从服务端理解：Session可以理解为会话。实际中一台服务器不可能只服务于一个用户，那么服务端要得知各种操作归属于哪一用户。为了达到这一目的，服务端会创建一个Session，标识用户并且跟踪用户操作。服务端保存Session的方法一般有文件、数据库、内存。使用场景：用户登录之后加购操作等。
 
 ## HTTP协议
@@ -181,18 +181,18 @@ DNS查询的步骤：（任何一个步骤中查到映射，直接返回，否�
 - HTTP协议，Hyper Text Transfer Protocol，超文本传输协议，是一种**应用层**的协议。
 - HTTP使用统一资源标识符（Uniform Resource Identifiers，URI）来传输数据和建立连接。**URL是一种特殊类型的URI，包含了用于查找某个资源的足够的信息URL**。
 
-> 参考文档：[HTTP协议简单解释_一个菜鸟的博客-CSDN博客_http协议](https://blog.csdn.net/u010710458/article/details/79636625?ops_request_misc=&request_id=&biz_id=102&utm_term=http协议&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduweb~default-0-79636625.pc_search_result_hbase_insert&spm=1018.2226.3001.4187)
+> 参考文档：[HTTP协议简单解释_一个菜鸟的博客-CSDN博客_http协议](https://blog.csdn.net/u010710458/article/details/79636625)
 > https://mp.weixin.qq.com/s/1Z8ieE_HKTzEBVQ54v0hqA
 
 - HTTP的特点主要为：①简单快速；②灵活；③无状态（现在一般可以使用Cookie保持Session，实现了状态追踪）；④无连接（服务器一般对Keep-Alive功能提供支持，可以实现长连接）
 - HTTP协议主要分为请求和应答过程。这两个过程又分为：Http Request 和 Http Response
-  ![image-20211016213210284](https://img-blog.csdnimg.cn/img_convert/669387030f2ae6c4062f944b0783f181.png)
+  ![image-20211016213210284](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2fcb0dd30694c47d.webp)
   - Http Request：Http请求一般分为请求行（标识请求的方法）、请求头部（请求目的地、User-Agent等）、空行（分隔请求头部和请求正文）、请求正文（请求的数据）
-    ![image-20211016194744332](https://img-blog.csdnimg.cn/img_convert/f167d9bff758faf584058c45bc2f952a.png)
+    ![image-20211016194744332](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2e16af0037a9398b.webp)
   - Http Response：Http应答一般分为状态行（响应消息的状态码存放处）、消息报头（客户端要使用的附加信息）、空行（分隔作用）、响应正文（对应请求应该发送的数据）
-    ![image-20211016195116748](https://img-blog.csdnimg.cn/img_convert/80a8a5340dd4a4945f71ff499162083d.png)
+    ![image-20211016195116748](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e2af43e943152935.webp)
 - HTTP协议中常用的请求报文方法主要为GET和POSt，但是还包含一些其他方法。
-  ![image-20211016213331963](https://img-blog.csdnimg.cn/img_convert/557073f86fc945e35114bf2f69eb5455.png)
+  ![image-20211016213331963](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/df5c06fd3a3edba8.webp)
 
 ## URI和URL
 
@@ -201,7 +201,7 @@ DNS查询的步骤：（任何一个步骤中查到映射，直接返回，否�
 
 ## HTTP各版本
 
-![image-20211016212014171](https://img-blog.csdnimg.cn/img_convert/3e152b21021c0aa8e110d171e65416e1.png)
+![image-20211016212014171](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a6333f43916e283f.webp)
 
 - HTTP 0.9版本
 
@@ -234,9 +234,9 @@ DNS查询的步骤：（任何一个步骤中查到映射，直接返回，否�
   - 基于UDP的QUIC多路复用：在一个QUIC中可以并发发送多个HTTP请求Stream，且如果各个Stream互不依赖，那么就不会造成**使用TCP带来的队头阻塞问题**。这个问题源头上是因为TCP连接，TCP连接的性质决定了重传会影响队后的数据发送，所以干脆选用UDP来解决这个方案。
   - 0RRT建链：RRT表示Round-Trip Time，3.0可以实现0RRT建链。一般来说HTTPS协议要建立完整链接包括**TCP握手**和**TLS握手**，总计需要至少2-3个RTT，普通的HTTP协议也需要至少1个RTT才可以完成握手。基于UDP的QUIC协议可以在第一次发送包的时候直接发送业务数据。但是由于首次连接需要发送公钥数据，所以首次连接并不使用这一方法。
 
-  ![img](https://img-blog.csdnimg.cn/img_convert/3dd74d13450dfca0de085fe532014440.png)
+  ![img](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/78018df1fab20d23.webp)
 
-  > 参考文档：[图解 | 为什么HTTP3.0要弃用TCP协议，而改用UDP协议？_涛哥聊Python-CSDN博客](https://blog.csdn.net/wuShiJingZuo/article/details/112914514?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-0.no_search_link&spm=1001.2101.3001.4242)
+  > 参考文档：[图解 | 为什么HTTP3.0要弃用TCP协议，而改用UDP协议？_涛哥聊Python-CSDN博客](https://blog.csdn.net/wuShiJingZuo/article/details/112914514)
 
 ## HTTP断点续传
 
@@ -262,7 +262,7 @@ HTTP协议在使用的时候是进行一个明文传输的，这样不可避免�
 
 HTTPS即HTTP+SSL协议，SSL，Secure Sockets Layer，安全套接字协议，现在实际使用中SSL已经被TLS替代。TLS，Transport Layer Security，安全传输层协议。使用这两个协议可以一定程度加强安全性。
 
-![image-20211016021633904](https://img-blog.csdnimg.cn/img_convert/c9433a6bd1ec6782bf95a05084e0af4a.png)
+![image-20211016021633904](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/00e27176f80db8b3.webp)
 
 - 证书加密：服务器在使用证书加密之前，需要向证书颁发机构CA申请证书。在HTTPS的连接过程中，服务器会把证书发送给客户端，客户端验证证书是否过期、合法等，以此来判定服务器的身份。虽然证书很多，但是CA机构是有限的，一般的操作系统都会将CA写到系统中，所以验证合法性其实很简单。
   - 验证合法性的操作：①首先根据证书层级关系找到**上级证书**；②**服务器证书**中存在一个**证书指纹**，利用上级证书的**公钥**解密证书指纹得到**签名sign1**；③通过**签名算法**算得服务器证书的**签名sign2**；④如果`sign1==sign2`则代表证书不是伪造的也没被篡改。
@@ -279,7 +279,7 @@ HTTPS即HTTP+SSL协议，SSL，Secure Sockets Layer，安全套接字协议，�
 
 HTTPS在加密的过程中使用的是**非对称加密**，使用公钥对要进行传输的信息进行加密，再使用私钥可以对加密过后的信息进行解密（逆向也行）。不同于对称加密中加密解密使用的是相同的密钥，非对称加密即便公钥泄露也无法用公钥解密加密的信息。
 
-![image-20211016214026660](https://img-blog.csdnimg.cn/img_convert/0ce14ab985e57d33737a3b27af2f76b5.png)
+![image-20211016214026660](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0e6d419404fb9ff7.webp)
 
 > 不使用对称加密进行加密的原因：要对信息进行加密，那么客户端必须要接收到来自服务器的密钥，密钥的传输不加密等于没加密，密钥的传输加密也需要一个密钥，这样嵌套下去最终不是解决问题的办法。
 
@@ -297,25 +297,25 @@ HTTPS在加密的过程中使用的是**非对称加密**，使用公钥对要�
 
 对于非对称加密，难点在于找到一对公钥私钥。利用公钥不可以推算出私钥，或者使用私钥不可以推算出公钥。这就要求找到一种不可逆的算法，加减乘除这样的计算是可逆的，知道其中的两个数（可以类比于加密信息、公钥或私钥的一个）可以推算出另外一个数。不可逆的计算最典型的就是取模计算。例如 `10 % 3 = 1`，知道1和3两个数字并不能知道目标数字就是10，所以是不可逆的。
 
-![image-20211016220633551](https://img-blog.csdnimg.cn/img_convert/1bf399735374714c49a41c5c33450ccb.png)
+![image-20211016220633551](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/8d0a9e9c93e4e36c.webp)
 
 要算出这个x的值，唯一方法就是遍历，小的数字范围是可行的，但是如果是这种：
 
-![image-20211016220727373](https://img-blog.csdnimg.cn/img_convert/06e7e5bb2a1a65f80c3fb9eae27e2f3f.png)
+![image-20211016220727373](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/434a5347b9612349.webp)
 
 这样的情况下基本不可能通过遍历的方法求结果。所以就称模运算是单向函数，不可逆计算。
 
 如果要加密的内容是m，加密使用的密钥是e，加密之后的密文是c。要求出这个m只需要将c用解密的密钥d进行幂运算，再对N取模即可。
 
-![image-20211016220920646](https://img-blog.csdnimg.cn/img_convert/a2047fccafa72aaf74f1d2c7f68cc0ad.png)
+![image-20211016220920646](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/fb5a125fa8ec9290.webp)
 
 再将上面的两个公式合并，可以得到：
 
-![image-20211016221224781](https://img-blog.csdnimg.cn/img_convert/d640f9b31783767d6effae051544cba0.png)
+![image-20211016221224781](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/34685863c2326495.webp)
 
 如何对e和d进行取值，需要用到欧拉定理：
 
-![image-20211016221324526](https://img-blog.csdnimg.cn/img_convert/12b20911ea646fe3289083770ef5e7fb.png)
+![image-20211016221324526](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/20eee40a8c5d2751.webp)
 
 > 欧拉函数：对于一个正整数n，小于n且和n互质的正整数（包括1）的个数，记作φ(n) 。
 
@@ -323,21 +323,21 @@ HTTPS在加密的过程中使用的是**非对称加密**，使用公钥对要�
 
 将等式进行变换之后，可以得到下面的形式：
 
-![image-20211016221435629](https://img-blog.csdnimg.cn/img_convert/f4fb2def7bbf7bfb9ad249b0259420e8.png)
+![image-20211016221435629](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b241a00a97a2542c.webp)
 
 这个时候对比上面的加密解密过程，可以得到d和e的关系：
 
-![image-20211016221514621](https://img-blog.csdnimg.cn/img_convert/da0d9833e4e74a6a43606c7f3f4e886e.png)
+![image-20211016221514621](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/adbad9731be5fd0e.webp)
 
 根据欧拉函数的性质，可以得到质数的欧拉函数结果等于本身-1，且两个质数的乘积的欧拉函数的值等于各自的欧拉函数结果乘积。根据这两个性质，一般计算欧拉函数的方法就是质因数分解（利用递归计算）。可以得到：
 
-![image-20211016221826773](https://img-blog.csdnimg.cn/img_convert/941f070282bcf861a647b832e8b79939.png)
+![image-20211016221826773](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4861c1f0cc09e527.webp)
 
 在这里e和n就作为加密的公钥，d就作为解密的私钥。例如：对字符a的加密解密过程
 
-![image-20211016222113715](https://img-blog.csdnimg.cn/img_convert/1ead0adf3a3b4f6658d616e353f8b862.png)
+![image-20211016222113715](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/409b3f21a09a6189.webp)
 
-> 参考文档：[对称加密与非对称加密，以及RSA的原理_LeeLu的博客-CSDN博客_rsa对称加密还是非对称](https://blog.csdn.net/u014079662/article/details/61169607?ops_request_misc=&request_id=&biz_id=102&utm_term=对称加密和非对称加密&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduweb~default-1-61169607.nonecase&spm=1018.2226.3001.4187)
+> 参考文档：[对称加密与非对称加密，以及RSA的原理_LeeLu的博客-CSDN博客_rsa对称加密还是非对称](https://blog.csdn.net/u014079662/article/details/61169607)
 > 参考资料：[探秘公钥加密算法 RSA_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV14y4y1272w)
 
 ## 对称加密和非对称加密
@@ -360,7 +360,7 @@ HTTPS在加密的过程中使用的是**非对称加密**，使用公钥对要�
 
 - ARP协议，Address Resolution Protocol，地址解析协议。根据IP地址找到设备的物理地址，ARP协议归属于网络层，因为IP协议中使用了ARP协议。
 
-![image-20211016023701257](https://img-blog.csdnimg.cn/img_convert/51c9df7f2ab0019605bda7fcaeb616f2.png)
+![image-20211016023701257](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a2c49b849be79493.webp)
 
 - RARP协议，Reverse Address Resolution Protocol，反向地址转换协议。根据MAC地址找到IP地址，现在一般使用DHCP协议，这个协议实现了RARP协议的功能。
 - 每一台主机都设有一个ARP高速缓存（ARP cache），里面有本局域网上的各主机和路由器的IP地址到硬件地址的映射表，这些都是该主机目前知道的一些地址。

@@ -16,7 +16,7 @@ description: "程序计数器是通过寄存器实现的，用来记住下一条
   - 多态
 - 区别：JVM、JRE、JDK
 
-![image-20210310195453022](https://s2.loli.net/2022/04/06/viFhLeYmapVO7cJ.png)
+![image-20210310195453022](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9ff59d46e1385d7c.webp)
 
 - 学习JVM的意义
   - 面试
@@ -25,11 +25,11 @@ description: "程序计数器是通过寄存器实现的，用来记住下一条
 
 - 常见的JVM
 
-![image-20210310195818991](https://s2.loli.net/2022/04/06/HQezlsd5Rym91CF.png)
+![image-20210310195818991](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2c677eacf44145e8.webp)
 
 - 学习路线
 
-![image-20220406101317920](https://s2.loli.net/2022/04/06/8TpXQlJCsKuBYIb.png)
+![image-20220406101317920](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/cbb49abc2e72d93f.webp)
 
 ## 二、内存结构
 
@@ -43,7 +43,7 @@ description: "程序计数器是通过寄存器实现的，用来记住下一条
 
 程序计数器是通过**寄存器**实现的，用来记住**下一条JVM指令的执行地址**。
 
-![image-20210310201006611](https://s2.loli.net/2022/04/06/dTscRtUKCqQA9u5.png)
+![image-20210310201006611](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2b920962cfef989a.webp)
 
 特点：①是线程私有的；②是JVM中唯一不会出现内存溢出的区域
 
@@ -79,7 +79,7 @@ description: "程序计数器是通过寄存器实现的，用来记住下一条
 
 2.程序运行很长时间没有结果
 
-![image-20210310210247573](https://s2.loli.net/2022/04/06/C6RLsJM1udcxEZD.png)
+![image-20210310210247573](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/8f33ed7a5774efcf.webp)
 
 ### 本地方法栈（Native Method Stacks）
 
@@ -121,7 +121,7 @@ object中的一些方法无具体实现，是通过C/C++编写的，调用本地
 
 JVM内存结构在1.6版本和1.8版本存在差异：
 
-![image-20210311202543653](https://s2.loli.net/2022/04/06/Wc67ZIzuO5vHdXn.png)
+![image-20210311202543653](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/eba52c3f82193762.webp)
 
 #### **方法区内存溢出**
 
@@ -164,11 +164,11 @@ jdk1.8版本时，提示的错误是 **元空间内存溢出 `java.lang.OutOfMem
 
 因为原有的s3是放入了字符串池中的，之后由于s4相当于`new`了一个新的字符串对象ab，存放的位置是堆空间。二者的地址不一样，实际上是相当于两个对象，所以不相等，输出`false`。s1、s2、s3都是用字符串常量创建的变量，“a”、“b”、“ab”都是创建之后放在堆内存中并加入到字符串常量池中的，而又s1和s2拼接而来的字符串s4并没有放在字符串常量池中 ，仅仅是放在堆内存中。
 
-![image-20210311211846769](https://s2.loli.net/2022/04/06/wYol3Z59satk8Ar.png)
+![image-20210311211846769](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a9ab751cd5f3195f.webp)
 
 由于javac在编译期间能够确切地知道编译之后s5的结果，而不是像s4那样更改其他变量而导致新的结果，所以能够直接invoke virtual调用虚拟，使用常量池中已有的常量，所以s3==s5成立，输出`true`。s4的创建是使用变量创建，而s5则是通过字符常量直接拼接，所以二者有区别。【动态创建的字符串没有存放在字符串常量池中，比如s4就为动态创建】
 
-![image-20210311213343600](https://s2.loli.net/2022/04/06/JN15QB2tylmAOUb.png)
+![image-20210311213343600](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/455f526f5273584b.webp)
 
 #### **StringTable特性**
 
@@ -180,11 +180,11 @@ jdk1.8版本时，提示的错误是 **元空间内存溢出 `java.lang.OutOfMem
 
 根据前面的知识，要想将动态创建的字符串对象放入字符串池，可以使用intern方法（如果有则不放入，如果没有则放入，并且该方法会返回串池中的对象）。【s.intern】
 
-![image-20210311221442495](https://s2.loli.net/2022/04/06/34qcUz9dRBnaipN.png)
+![image-20210311221442495](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2f82d110185a4945.webp)
 
 下面的案例中，x最先被放入串池中，所以s2返回的是串池中已有的对象“ab”，而s则是堆中的对象，调用intern方法的时候发现字符串池中已有“ab”，所以有则不会放入，此时“ab”是原有字符串池中，x对象放入的，并不是s经过intern方法调用后放入的，所以后面`s==x`输出`false`。
 
-![image-20210311221300863](https://s2.loli.net/2022/04/06/jNytFmc1k7nzTSC.png)
+![image-20210311221300863](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e430baec94b30536.webp)
 
 【**intern方法在1.6和1.8版本的区别**】
 
@@ -202,15 +202,15 @@ jdk1.8版本时，提示的错误是 **元空间内存溢出 `java.lang.OutOfMem
 
 演示程序：当版本为jdk1.6时，将数字转换成字符串并进行intern如池操作，循环多次，设置jvm的永久代内存限制，最终导致的是永久代的内存不足，所以可以证明jdk1.6的时候，字符串池的位置处于永久代中。
 
-![image-20210315201026206](https://s2.loli.net/2022/04/06/a5WDO2j6RqwKbE1.png)
+![image-20210315201026206](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d1516537d4fc5fc0.webp)
 
-![image-20220406104110524](https://s2.loli.net/2022/04/06/Dt95finzXWENrVe.png)
+![image-20220406104110524](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/34511e4a9e9dba09.webp)
 
 【演示程序】
 
 设置内存限制之后，运行相同的上述程序，最终导致下面的错误：
 
-![image-20210315201452850](https://s2.loli.net/2022/04/06/Zp9dizS72RGcyug.png)
+![image-20210315201452850](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/637293997f3a073d.webp)
 
 报错的解释意思是：当垃圾回收占用了98%以上的时间，却只回收了不到2%的内存。
 
@@ -224,7 +224,7 @@ jdk1.8版本时，提示的错误是 **元空间内存溢出 `java.lang.OutOfMem
 
 - 解决方法：在 jdk 8 下设置： `-Xmx10m -XX:-UserGCOverheadLimit`
 
-![image-20210315201846353](https://s2.loli.net/2022/04/06/OlmgZKuaPRpGSnd.png)
+![image-20210315201846353](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b34ac8206714a765.webp)
 
 由此，可以看出：**jdk1.8中，串池用的是堆空间；1.6中，串池用的是永久代**。
 
@@ -245,7 +245,7 @@ jdk1.8版本时，提示的错误是 **元空间内存溢出 `java.lang.OutOfMem
 
 程序演示
 
-![image-20210315204129727](https://s2.loli.net/2022/04/06/OMYGUVni96rfISF.png)
+![image-20210315204129727](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/cfa78279d03db242.webp)
 
 ### 直接内存（Direct Memory）
 
@@ -261,19 +261,19 @@ jdk1.8版本时，提示的错误是 **元空间内存溢出 `java.lang.OutOfMem
 
 传统的文件读取方式，整个过程的流程图
 
-![image-20210315204735836](https://s2.loli.net/2022/04/06/BiOgRZsKPnam9IM.png)
+![image-20210315204735836](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2a6f8e262bb8f506.webp)
 
 使用直接内存之后，文件的读取流程：
 
-![image-20210315205130570](https://s2.loli.net/2022/04/06/FesIzlU1nkw6HXh.png)
+![image-20210315205130570](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/50eeddc7055eec00.webp)
 
 直接内存的使用，不受JVM内存回收管理，有可能导致内存溢出。
 
-![image-20210315205433840](https://s2.loli.net/2022/04/06/aGBknKHvD58eIFR.png)
+![image-20210315205433840](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1bb73acf98096a7c.webp)
 
 因为直接内存的使用，不受JVM内存回收管理，属于操作系统的内存。因此，想要观察直接内存的使用，需要使用到系统提供的内存管理器（任务管理器）。但是，创建的直接内存却可以通过调用unsafe对象来进行回收，不能直接使用GC算法对操作系统中的直接内存进行回收。直接内存释放需要主动调用`unsafe`对象的`freeMemory()`方法。演示程序：
 
-![image-20210315211641760](https://s2.loli.net/2022/04/06/ioJgA8I2CT4yLxw.png)
+![image-20210315211641760](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ff76e46d398ff95c.webp)
 
 直接内存分配和回收原理：
 

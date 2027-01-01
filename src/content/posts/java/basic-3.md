@@ -65,7 +65,7 @@ public static void main(String[] args) {
 
 #### HashSet保证元素唯一性分析
 
-![image-20210427221941612](https://s2.loli.net/2022/04/06/oDMQs964yFpLamZ.png)
+![image-20210427221941612](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d6d201680216bd90.webp)
 
 ```java
 HashSet<String> hashSet = new HashSet<String>();
@@ -150,7 +150,7 @@ final V putVal(int hash, K key, V value, boolean onlyIfAbsent,
 
 在jdk 8之后，对哈希表底层做了优化
 
-![image-20210427222307522](https://s2.loli.net/2022/04/06/8MrNEhg9oyO4eTK.png)
+![image-20210427222307522](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2e94376406516376.webp)
 
 关于存储对象中，使用哈希表存储不同的对象：
 
@@ -457,7 +457,7 @@ public static void main(String[] args) {
 
 #### Map集合的基本功能
 
-![image-20210428104144495](https://s2.loli.net/2022/04/06/ic72oMsarUk8WSV.png)
+![image-20210428104144495](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d25c30d54d153648.webp)
 
 ```java
 public static void main(String[] args) {
@@ -486,7 +486,7 @@ public static void main(String[] args) {
 
 #### Map集合的获取功能
 
-![image-20210428105302542](https://s2.loli.net/2022/04/06/zqFW5Ka67rPkACD.png)
+![image-20210428105302542](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/51981c699b484971.webp)
 
 ```java
 public static void main(String[] args) {
@@ -659,7 +659,7 @@ public static void main(String[] args) {
 
 ### Collections
 
-![image-20210429191917166](https://s2.loli.net/2022/04/06/nP7Q9GTsIaFNSHh.png)
+![image-20210429191917166](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/01c66dee0aa03fef.webp)
 
 ```java
 public static void main(String[] args) {
@@ -817,7 +817,7 @@ public class PokerSimulation {
 
 #### 案例：将斗地主中的牌进行排序
 
-![image-20210429203158066](https://s2.loli.net/2022/04/06/znjcsBoHLUD1NmQ.png)
+![image-20210429203158066](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6a7e47a80fe2e65f.webp)
 
 ①创建HashMao集合，键是编号，值是牌
 

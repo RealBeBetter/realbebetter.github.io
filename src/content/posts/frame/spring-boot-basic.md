@@ -91,11 +91,11 @@ public class HelloApplication {
 
 运行结果如下所示：
 
-![image-20220331175233687](https://s2.loli.net/2022/03/31/sdyjW1N34SKk2Ei.png)
+![image-20220331175233687](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/477e1daada637c56.webp)
 
 最终，打开浏览器输入URL，可以得到如下结果：
 
-![image-20220331175159221](https://s2.loli.net/2022/03/31/ztMKdrHDRne1qyo.png)
+![image-20220331175159221](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9401b1bf69633969.webp)
 
 上述的项目全部都是基于普通的Maven项目搭建，搭建的过程中较多的步骤不够快捷。IDEA提供了默认的快速搭建的方式。
 
@@ -103,15 +103,15 @@ public class HelloApplication {
 
 一、创建新的模块的时候选择Spring Initializr一项
 
-![image-20220331175141756](https://s2.loli.net/2022/03/31/qL1J86schKRlUop.png)
+![image-20220331175141756](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/13b5e4f338dd5e93.webp)
 
 二、按需要填写好上面的选项之后，开始选择开发所需要的一些模块包
 
-![image-20220331175045199](https://s2.loli.net/2022/03/31/eaIoh2mYtMWBCR9.png)
+![image-20220331175045199](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0bf77cddadcb64cb.webp)
 
 三、勾选好所需要的模块包之后，点击确认即可成功搭建项目
 
-![image-20220331174953492](https://s2.loli.net/2022/03/31/tsgcu5ZD9vk4dKy.png)
+![image-20220331174953492](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c2a0be6c0900679e.webp)
 
 这样的创建方式，系统会自动填充所需要的pom.xml文件中的依赖以及SpringBoot的引导类。
 
@@ -327,7 +327,7 @@ person3:
     - 在命令行使用`java -jar pathName --spring.profiles.active=profileName`
 
       - 此方法需要先导出jar包，之后运行命令行参数（提前配置好Java环境变量）
-      - ![image-20220331174933858](https://s2.loli.net/2022/03/31/tsgcu5ZD9vk4dKy.png)
+      - ![image-20220331174933858](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c2a0be6c0900679e.webp)
 
     - 在配置环境中指定Program arguments（程序参数）
 
@@ -335,7 +335,7 @@ person3:
       --spring.profiles.active=profileName
       ```
 
-  ![image-20220331174923484](https://s2.loli.net/2022/03/31/tsgcu5ZD9vk4dKy.png)
+  ![image-20220331174923484](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c2a0be6c0900679e.webp)
 
 当两者同时指定的时候，将会使用程序命令行参数。
 
@@ -406,7 +406,7 @@ public class UserServiceTest {
 
 一、首先创建Spring初始化项目，选择redis所需要的依赖包
 
-![image-20220331174852243](https://s2.loli.net/2022/03/31/PF7mv54cxTLZ9Kk.png)
+![image-20220331174852243](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d48ddd3139cebb2a.webp)
 
 二、创建相关的测试类，新建RedisTemplate对象
 
@@ -457,7 +457,7 @@ spring:
 
 一、创建项目，勾选所需要的依赖：Mybatis和Mysql
 
-![image-20220331174745703](https://s2.loli.net/2022/03/31/Fs1bViR2aNunc3k.png)
+![image-20220331174745703](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2d535824039be9f6.webp)
 
 二、利用注解开发的方式对数据库数据进行查询操作，首先创建数据库并添加测试数据
 
@@ -859,7 +859,7 @@ SpringBoot项目开发完毕后，支持两种方式部署到服务器：
 
 打包完成之后会提示信息：
 
-![image-20210623104231605](https://s2.loli.net/2022/03/31/xsGjXDEq4dnNScF.png)
+![image-20210623104231605](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d792bd36b351c7ae.webp)
 
 之后在命令行里面输入命令
 
@@ -869,7 +869,7 @@ java -jar D:\Java\IdeaProjects\SpringBoot\deploy\target\deploy-0.0.1-SNAPSHOT.ja
 
 可以在命令行看到运行信息
 
-![image-20210623104250566](https://s2.loli.net/2022/03/31/Uba8uWF36PT4H7j.png)
+![image-20210623104250566](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/bea466d3865301f7.webp)
 
 如果想要打包成war包格式：
 

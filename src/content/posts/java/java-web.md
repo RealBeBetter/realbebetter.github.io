@@ -61,7 +61,7 @@ description: "安装了服务器软件的计算机，本质上还是计算机"
 
 [下载链接](https://tomcat.apache.org/)
 
-![image-20220401162410332](https://s2.loli.net/2022/04/01/4zYoUpQeul3a1X9.png)
+![image-20220401162410332](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/fd633ffbd49caeaa.webp)
 
 根据系统版本，选择下载响应的版本，我这里下载其中的64-bit版本
 
@@ -73,7 +73,7 @@ description: "安装了服务器软件的计算机，本质上还是计算机"
 
 删除解压缩之后的文件夹即可
 
-![image-20220401162423649](https://s2.loli.net/2022/04/01/hvPAZMHiakcKfsO.png)
+![image-20220401162423649](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e856ea873bafde1c.webp)
 
 目录结构如上所示。之后大多Apache相关的项目，目录结构均类似。
 
@@ -89,7 +89,7 @@ work	存放运行时的数据
 
 找到bin目录下的startup文件，根据对应的操作系统启动不同的后缀名文件，双击启动即可
 
-![image-20210418201239148](https://s2.loli.net/2022/04/01/4a86QfEYeP3mZI1.png)
+![image-20210418201239148](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/656ee10e285934d8.webp)
 
 **Error信息汇总**
 
@@ -115,13 +115,13 @@ java.util.logging.ConsoleHandler.encoding = GBK
 
 1.在计算机中的“新建系统变量”窗口中，新建一个名为“JAVA_HOME”的环境变量，变量值为Java的安装路径，如D:\Java\jdk-14.0.1
 
-![image-20210418203643873](https://s2.loli.net/2022/04/01/oCYJ3zXvBpTOn59.png)
+![image-20210418203643873](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2e17ba6134a31086.webp)
 
-![image-20220401162649099](https://s2.loli.net/2022/04/01/ZcsAIDWLp46z8e5.png)
+![image-20220401162649099](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/cc89009fe04417fe.webp)
 
 2.设置Path环境变量，该变量已经存在，所以在列表中选择Path，点击下方的“编辑”按钮，在弹出的窗口中添加如下信息：%JAVA_HOME%\bin;%JAVA_HOME%\jre\bin
 
-![image-20210418203826772](https://s2.loli.net/2022/04/01/W8vrSpHfxuV1BeX.png)
+![image-20210418203826772](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/43628f455b607336.webp)
 
 3.和JAVA_HOME一样，新建一个名为“classpath”的环境变量，变量值为：
 
@@ -129,11 +129,11 @@ java.util.logging.ConsoleHandler.encoding = GBK
 %JAVA_HOME%\lib\dt.jar;%JAVA_HOME%\lib\tools.jar
 ```
 
-![image-20210418203859773](https://s2.loli.net/2022/04/01/MRFkx59nt37KDPG.png)
+![image-20210418203859773](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7c2fe93143b1d22e.webp)
 
 配置完之后，再进入cmd中输入java，即可看到相关信息。此时在浏览器中输入localhost:8080，可以看到tomcat的界面
 
-![image-20210418204019936](https://s2.loli.net/2022/04/01/YXclwCk2A3VRdab.png)
+![image-20210418204019936](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/002be661e6e876e2.webp)
 
 ④启动报错
 
@@ -141,11 +141,11 @@ java.util.logging.ConsoleHandler.encoding = GBK
 
 第一种解决方法，在cmd中输入netstat -ano命令
 
-![image-20210418205118940](https://s2.loli.net/2022/04/01/gPXlEc19AVyrHxR.png)
+![image-20210418205118940](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0303289f01c27f14.webp)
 
 可以查到占用8080端口的程序的PID为11156，启动任务管理器，选择查看，根据进程id排序，找到该pid对应的程序，结束任务即可。
 
-![image-20210418205403208](https://s2.loli.net/2022/04/01/JlWei6UdOS4yZfu.png)
+![image-20210418205403208](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c06eab224b85497a.webp)
 
 第二种，修改自身的端口号。在conf目录下的server.xml文件中，修改其中69行代码的port值。
 
@@ -214,25 +214,25 @@ Java动态项目的目录结构
 
 ①点击run，选择Edit configuration，选择Templates，选择到Tomcat Server
 
-![image-20220401162750206](https://s2.loli.net/2022/04/01/VvfRGosdXT2kmx6.png)
+![image-20220401162750206](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/245175a2803695d9.webp)
 
 ②点击右侧的Configure即可，选择apache目录即可
 
-![image-20220401162805718](https://s2.loli.net/2022/04/01/odkys836pIzDjP9.png)
+![image-20220401162805718](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/704d66eb9e894c15.webp)
 
 ③根据需要选择浏览器，之后点击OK即可
 
-![image-20220401162827876](https://s2.loli.net/2022/04/01/f2Uv3HdBIRAgSDp.png)
+![image-20220401162827876](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/446451fca6d71ef6.webp)
 
 ### 创建项目运行
 
 ①创建一个新的Java项目
 
-![image-20210420175821929](https://s2.loli.net/2022/04/01/wWospl3OvSJxNRk.png)
+![image-20210420175821929](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/efc082ccff15c6f8.webp)
 
 ②右键点击项目的名称，之后选择Add Framework Support
 
-![image-20210420180019336](https://s2.loli.net/2022/04/01/NjXyhaOIq7erBu4.png)
+![image-20210420180019336](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2e81b089bc3b9653.webp)
 
 勾选上述的选项，之后点击确认即可。
 
@@ -251,15 +251,15 @@ Java动态项目的目录结构
 
 这样编写之后，我们选择run->Edit Configuration，选择添加Tomcat环境部署，并且修改其中的虚拟路径为默认的主页路径
 
-![image-20210420181018391](https://s2.loli.net/2022/04/01/M1gcek7mQA5IKEP.png)
+![image-20210420181018391](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/962078e327dfe644.webp)
 
 修改界面如下所示
 
-![image-20210420181123541](https://s2.loli.net/2022/04/01/fbSpij1JIA4BmtM.png)
+![image-20210420181123541](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9e5c4b456210a789.webp)
 
 如果没有这个界面需要点击Templates添加Tomcat服务器的环境，之后再在Deployment中添加开发项目
 
-![image-20210420181231892](https://s2.loli.net/2022/04/01/D4XdOPFbIuZipgr.png)
+![image-20210420181231892](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1c78f3441ad305c3.webp)
 
 因为在开发中，时常会往Tomcat中添加多个新的资源，想要重新加载新的资源文件的话需要重新启动Tomcat项目，比较繁琐而且影响性能，我们将上述的On update action和下面的选项一律改成Update resources选项，实现资源的即时更新，避免了繁琐地启动Tomcat服务。
 
@@ -267,7 +267,7 @@ Java动态项目的目录结构
 
 这个时候运行完毕就会直接跳转到浏览器并且打开刚才编写的界面。
 
-![image-20210420181555300](https://s2.loli.net/2022/04/01/Wzpi78gevtcjwnq.png)
+![image-20210420181555300](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/246479b688308a36.webp)
 
 结果符合编写内容
 

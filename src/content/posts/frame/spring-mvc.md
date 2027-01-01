@@ -12,13 +12,13 @@ description: "创建相应的三层架构，然后分别编写对应的接口以
 
 ①创建基本的环境架构
 
-![image-20210406000256774](https://s2.loli.net/2022/04/02/sDOGFTX83eoKQg7.png)
+![image-20210406000256774](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1cfc5400036c7165.webp)
 
 创建相应的三层架构，然后分别编写对应的接口以及实现
 
-![image-20210406000416383](https://s2.loli.net/2022/04/02/PSiztL1WYlowrRD.png)
+![image-20210406000416383](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/679a852ecc6b3603.webp)
 
-![image-20210406000435437](https://s2.loli.net/2022/04/02/WL4KRJ8sVvhDZ5M.png)
+![image-20210406000435437](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a42f698f5918f0c3.webp)
 
 编写UserServlet类
 
@@ -90,7 +90,7 @@ public class UserServlet extends HttpServlet {
 
 点击右上角的Edit Configuration，然后进入下面的配置界面
 
-![image-20210406000626167](https://s2.loli.net/2022/04/02/SdeR4xaITvNWqlP.png)
+![image-20210406000626167](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ae57b4d23df33ba3.webp)
 
 之后运行Tomcat即可。
 
@@ -285,7 +285,7 @@ public class UserServlet extends HttpServlet {
 
 ## 十一、SpringMVC的简介
 
-![image-20210816203006595](https://s2.loli.net/2022/04/02/tmePvuwpD3MSbTJ.png)
+![image-20210816203006595](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/19bdd53edc687c6f.webp)
 
 ### 简介
 
@@ -295,7 +295,7 @@ MVC：Model View Controller，模型视图控制器
 
 ### SpringMVC工作流程
 
-![image-20210406152142560](https://s2.loli.net/2022/04/02/GfBtUlOoLmHxiCg.png)
+![image-20210406152142560](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/fd315e9163f8d536.webp)
 
 Tomcat服务器在这里进行了三个步骤：①接收客户端请求；②封装代表请求的req、代表响应的resp；③请求调用资源
 
@@ -303,7 +303,7 @@ Tomcat服务器在这里进行了三个步骤：①接收客户端请求；②�
 
 ### SpringMVC的开发步骤
 
-![image-20210406152824755](https://s2.loli.net/2022/04/02/j4ZBspor3mkYXzv.png)
+![image-20210406152824755](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ff9bd909e626742f.webp)
 
 根据上述的步骤图，实际开发中，一共需要解决六个步骤。
 
@@ -425,11 +425,11 @@ public class UserController {
 
 在上述的工程中，运行的流程，在用户输入localhost:8080/quick之后，业务的运行逻辑如下
 
-![image-20210406164028467](https://s2.loli.net/2022/04/02/hX7RmnL4NSb3UWi.png)
+![image-20210406164028467](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4efec22a071d6ae2.webp)
 
 在实际上的SpringMVC项目中，流程图示如下：
 
-![image-20210406164246476](https://s2.loli.net/2022/04/02/YOq5SceNKa3vtgJ.png)
+![image-20210406164246476](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/43bf9a17101f5188.webp)
 
 发起请求的是红色线条，响应请求的是蓝色线条。整个流程反映了SpringMVC在实际情况中的运行过程。
 
@@ -453,13 +453,13 @@ public class UserController {
 
 ### SpringMVC的执行流程
 
-![image-20210420215106320](https://s2.loli.net/2022/04/02/qsGB97IQdO1oaV6.png)
+![image-20210420215106320](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2c82827605a2127a.webp)
 
-![image-20210420215253943](https://s2.loli.net/2022/04/02/vngNsYMqxD8C7wd.png)
+![image-20210420215253943](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/5fe1de2d1b1d16b1.webp)
 
 ### SpringMVC注解解析
 
-![image-20210420221052639](https://s2.loli.net/2022/04/02/UTWJtHVbzDlsuCX.png)
+![image-20210420221052639](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/11b08cd63c9a183d.webp)
 
 ```java
 @RequestMapping("/user")
@@ -501,11 +501,11 @@ public class UserController {
 
 关于RequestMapping可以设置的参数，上述的例子的运行结果如下所示：
 
-![image-20210420221736620](https://s2.loli.net/2022/04/02/HizgckuJfwn5DaI.png)
+![image-20210420221736620](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9560eeea6463ff82.webp)
 
 在输入正常的params约束条件之后，按照正确的参数进行访问，即可以出现相对应的结果。
 
-![image-20210420221658128](https://s2.loli.net/2022/04/02/xvKOud1aI9crUYm.png)
+![image-20210420221658128](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/15b9101c3531fb07.webp)
 
 关于组件扫描，也有三种不同的方式
 
@@ -544,7 +544,7 @@ public class UserController {
 
 在这种情况下，我们要想访问jsp文件夹下的success.jsp文件，需要如右边的代码一样配置。然而在有多个jsp文件的情况下，这样写会出现多个重复，我们需要配置一下内部资源视图解析器，达到代码复用率高的目的。
 
-![image-20210420224528107](https://s2.loli.net/2022/04/02/5zwjNV2Spa8eTRg.png)
+![image-20210420224528107](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/20c680ec546f8b15.webp)
 
 我们在spring-mvc.xml文件中添加内部资源视图解析器
 
@@ -568,7 +568,7 @@ public String save() {
 
 这样配置好内部资源视图解析器之后就可以直接返回文件的名称
 
-![image-20210420230115774](https://s2.loli.net/2022/04/02/nVtTavgwdmx92yb.png)
+![image-20210420230115774](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3b66172fd996ab0c.webp)
 
 ### 知识要点
 
@@ -610,7 +610,7 @@ SpringMVC的注解和配置
 
 #### 返回字符串形式
 
-![image-20210421180230133](https://s2.loli.net/2022/04/02/ga8O3U6uPit1eHE.png)
+![image-20210421180230133](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3fe6e3cce49eb82e.webp)
 
 #### 通过ModelAndView对象返回①
 
@@ -651,7 +651,7 @@ public ModelAndView save2() {
 
 ③重新启动Tomcat服务，最终产生的结果如下所示
 
-![image-20210421181444425](https://s2.loli.net/2022/04/02/tvM1orulNbAcTzE.png)
+![image-20210421181444425](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b8aa99056fcb956b.webp)
 
 #### 通过ModelAndView返回②
 
@@ -669,7 +669,7 @@ public ModelAndView save3(ModelAndView modelAndView) {
 
 运行结果如下所示：
 
-![image-20210421182223698](https://s2.loli.net/2022/04/02/5imG4No6fwysVDc.png)
+![image-20210421182223698](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4010f2eeb50e3d61.webp)
 
 二、第三种方式，我们将ModelAndView分开设置，不直接创建ModelAndView对象，而是利用Model返回封装的数据，利用String返回视图
 
@@ -684,7 +684,7 @@ public String save4(Model model) {
 
 运行结果如下所示：
 
-![image-20210421182404905](https://s2.loli.net/2022/04/02/gEJu5IB7pbdSOKm.png)
+![image-20210421182404905](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d6902142fce65b0f.webp)
 
 #### 通过ModelAndView返回③
 
@@ -704,13 +704,13 @@ public String save5(HttpServletRequest request) {
 
 最终运行结果如下所示：
 
-![image-20210421183137699](https://s2.loli.net/2022/04/02/UVDb5K2Sa9k1JtZ.png)
+![image-20210421183137699](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6a342614448a277e.webp)
 
 ### 回写数据
 
 #### 直接回写字符串
 
-![image-20210421184241921](https://s2.loli.net/2022/04/02/KTGQ8vtpVruLPY1.png)
+![image-20210421184241921](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4ae93b554e831e1d.webp)
 
 这个案例中我们直接使用HttpServletResponse进行字符串对象的返回
 
@@ -724,7 +724,7 @@ public void save6(HttpServletResponse response) throws IOException {
 
 运行结果如下所示：
 
-![image-20210421184357211](https://s2.loli.net/2022/04/02/7D6oahiZ5TIdreE.png)
+![image-20210421184357211](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e80985a32a34610e.webp)
 
 第二种方式就是添加注解，@ResponseBody，告知SpringMVC框架不直接跳转视图，而是进行数据响应
 
@@ -740,7 +740,7 @@ public String save7()  {
 
 这样设置后，运行结果如下：
 
-![image-20210421184734265](https://s2.loli.net/2022/04/02/SoWVP3D2JLHT6B1.png)
+![image-20210421184734265](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/02ca3639a10071d3.webp)
 
 #### 直接回写json格式字符串
 
@@ -761,7 +761,7 @@ public String save8()  {
 
 在实际编写的时候@ResponseBody还是不能去掉，因为本质上还是一个字符串，去掉的话会返回一个名字为返回值的视图，运行结果如下：
 
-![image-20210421185734251](https://s2.loli.net/2022/04/02/bcefS2hr894gdjY.png)
+![image-20210421185734251](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e6001294cf8cd029.webp)
 
 ②利用json转换工具进行转换实例后返回
 
@@ -840,7 +840,7 @@ public String save9() throws JsonProcessingException {
 
 适配器在spring-webmvc框架中存在
 
-![image-20210421200113717](https://s2.loli.net/2022/04/02/teAV9OJ4BoGlEKS.png)
+![image-20210421200113717](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/188ce9545ec1a40f.webp)
 
 ```xml
 <!--配置处理器映射器-->
@@ -868,11 +868,11 @@ public User save10() {
 }
 ```
 
-![image-20210421201311928](https://s2.loli.net/2022/04/02/xKgOXiqJuVEIrLS.png)
+![image-20210421201311928](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9150a587fe122da3.webp)
 
 #### 返回对象或集合②
 
-![image-20210421201924371](https://s2.loli.net/2022/04/02/HUlMs7hguvQxSbT.png)
+![image-20210421201924371](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/8666ea63bac840a1.webp)
 
 ```xml
 <!--配置MVC注解驱动-->
@@ -895,11 +895,11 @@ public User save10() {
 
 ### 获得请求参数
 
-![image-20210421202557767](https://s2.loli.net/2022/04/02/BH18n3PGS4fwoyR.png)
+![image-20210421202557767](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4347c0483d39d7b8.webp)
 
 ### 获得基本类型参数
 
-![image-20210421202759229](https://s2.loli.net/2022/04/02/DXB3dRuV8WTLQP6.png)
+![image-20210421202759229](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/376e69c81353ccc5.webp)
 
 按照步骤编写下面的方法，之后访问
 
@@ -915,15 +915,15 @@ public void save11(String username, int age) {
 
 在浏览器中输入相关的参数
 
-![image-20210421203428508](https://s2.loli.net/2022/04/02/lKy2mBH7qPhnLsj.png)
+![image-20210421203428508](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f2003b4ef58b5af2.webp)
 
 此时浏览器内部不打印任何信息，但是在控制台会输出相关的信息
 
-![image-20210421203500780](https://s2.loli.net/2022/04/02/UwWIszA7ZyP4dHY.png)
+![image-20210421203500780](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/179842ecdab8589a.webp)
 
 ### 获取POJO类型参数
 
-![image-20210423124200253](https://s2.loli.net/2022/04/02/tACJhIsxUZfpyDc.png)
+![image-20210423124200253](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a0f68fe15b644832.webp)
 
 ①首先在User类中添加toString方法
 
@@ -950,13 +950,13 @@ public void save12(User user) {
 
 ③运行Tomcat服务器，获得最终结果
 
-![image-20210423124715309](https://s2.loli.net/2022/04/02/p46ngQF8hHOvPqU.png)
+![image-20210423124715309](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/72e7f9286e0d2c1c.webp)
 
-![image-20210423124826187](https://s2.loli.net/2022/04/02/v98PSByIb3Dnwgh.png)
+![image-20210423124826187](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/5d217b3404859611.webp)
 
 ### 获取数组类型参数
 
-![image-20210423130202824](https://s2.loli.net/2022/04/02/8qX7FydCDGJH2zR.png)
+![image-20210423130202824](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/cd7a446e26de1669.webp)
 
 ①在Controller中创建新的方法，使用Strs作为方法的参数使用
 
@@ -971,11 +971,11 @@ public void save13(String[] strs) {
 
 ②在使用的时候请求访问正确的URL地址
 
-![image-20210423125244327](https://s2.loli.net/2022/04/02/xyIafzMgJWvdU8Y.png)
+![image-20210423125244327](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d00a9edcccfeba52.webp)
 
 ③查看运行效果
 
-![image-20210423125727948](https://s2.loli.net/2022/04/02/pXLz3QNhyAv2Tof.png)
+![image-20210423125727948](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0cc4359f6301ee7e.webp)
 
 ### 获得集合类型参数①
 
@@ -1030,9 +1030,9 @@ public void save14(VO vo) {
 
 ④重新提交运行，结果如下：
 
-![image-20210423132259342](https://s2.loli.net/2022/04/02/ANH8J4XeoDq5R3Z.png)
+![image-20210423132259342](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/46a36623ffe9396e.webp)
 
-![image-20210423132509389](https://s2.loli.net/2022/04/02/MfAe71gZQXCoI9q.png)
+![image-20210423132509389](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/bf2f4e4a445ca3b6.webp)
 
 ### 获得集合类型参数②
 
@@ -1106,7 +1106,7 @@ public void save15(@RequestBody List<User> userList) {
 
 ### 请求数据乱码问题
 
-![image-20210423182111197](https://s2.loli.net/2022/04/02/EIv1mqi5lCSAMFc.png)
+![image-20210423182111197](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1b3e1ee65a819738.webp)
 
 ①在web.xml文件中配置全局过滤的filter
 
@@ -1128,9 +1128,9 @@ public void save15(@RequestBody List<User> userList) {
 
 ②使用form.jsp文件验证结果
 
-![image-20210423190221747](https://s2.loli.net/2022/04/02/wbRc4gOXVI7ZTQB.png)
+![image-20210423190221747](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1258073f90d56b17.webp)
 
-![image-20210423190232426](https://s2.loli.net/2022/04/02/e5SF2rTKbJagiPt.png)
+![image-20210423190232426](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/597d5d5f8a0a04df.webp)
 
 ### 参数绑定注解@RequestParam
 
@@ -1151,9 +1151,9 @@ public void save16(@RequestParam("name") String username) {
 
 ②按照原本的设定，访问地址后面应该加上?username=xxx才能获取到目的数据，但是我们在使用参数绑定注解之后，我们使用name=xxx也能获取到目的数据，完成最终的数据获取
 
-![image-20210423190911810](https://s2.loli.net/2022/04/02/KrgoG52ZASsbQ9V.png)
+![image-20210423190911810](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2e3f47e252b8887c.webp)
 
-![image-20220402173017997](https://s2.loli.net/2022/04/06/spdHunEvo5qZDmi.png)
+![image-20220402173017997](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1d5e818ab95b041f.webp)
 
 ③@RequestParam的其他参数
 
@@ -1169,7 +1169,7 @@ public void save16(@RequestParam(value = "name", required = false) String userna
 
 访问的结果如下所示
 
-![image-20220402173136975](https://s2.loli.net/2022/04/06/EtZBsN3CYJaqh7F.png)![image-20210423191701123](https://s2.loli.net/2022/04/02/WdJEn9BZU8RL6jx.png)
+![image-20220402173136975](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ee6bbf3488437477.webp)![image-20210423191701123](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3662743e9a955314.webp)
 
 二、defaultValue参数
 
@@ -1183,15 +1183,15 @@ public void save16(@RequestParam(value = "name", required = ture, defaultValue =
 
 访问结果如下所示
 
-![image-20220402173320303](https://s2.loli.net/2022/04/06/Yl7EMCBprIGQJ59.png)
+![image-20220402173320303](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3b13318b85637a6a.webp)
 
-![image-20210423192003258](https://s2.loli.net/2022/04/02/Ad7wVtGOP32aXsm.png)
+![image-20210423192003258](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/28264e167c373dbd.webp)
 
 ### 获取Restful风格的参数
 
-![image-20220402173404985](https://s2.loli.net/2022/04/06/lJy97ILBu45vxkX.png)
+![image-20220402173404985](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a56bc00bc72c8f23.webp)
 
-![image-20210423193208141](https://s2.loli.net/2022/04/02/VtwupTL9BHvkQOz.png)
+![image-20210423193208141](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/605708dad0d61185.webp)
 
 ①使用时，首先编写新的方法
 
@@ -1208,13 +1208,13 @@ public void save17(@PathVariable(value = "username", required = true) String use
 
 输入目标URL：`http://localhost:8080/itheima_spring_mvc_war_exploded/user/quick17/zhangsan`
 
-![image-20210423193045530](https://s2.loli.net/2022/04/02/R6GMDbpVeX75NaS.png)
+![image-20210423193045530](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/14625cf894083c23.webp)
 
-![image-20210423193054098](https://s2.loli.net/2022/04/02/7kQeY6WLgCmGpsN.png)
+![image-20210423193054098](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b53c24061096980f.webp)
 
 ### 自定义类型转换器
 
-![image-20210423193450717](https://s2.loli.net/2022/04/02/YngFe4kCpaJOWKo.png)
+![image-20210423193450717](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3bf3163011279ea5.webp)
 
 我们首先来尝试一下日期格式的数据的获取
 
@@ -1230,15 +1230,15 @@ public void save18(Date date) {
 
 ②在地址栏输入相关的参数进行访问
 
-![image-20210423193855666](https://s2.loli.net/2022/04/02/CZzc5msaoNIPpVq.png)
+![image-20210423193855666](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/aebdd09f8c528c51.webp)
 
-![image-20210423194247300](https://s2.loli.net/2022/04/02/xJUKmaSnl4zGyuM.png)
+![image-20210423194247300](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4a1340138000f8f4.webp)
 
 这种格式的访问方法是正确的，可以在控制台看到正确的数据显示。
 
 但是因为日期格式每个国家地区访问习惯不一样，如果访问的时候写的数据格式是以下这种格式，则会报错400
 
-![image-20210423194047876](https://s2.loli.net/2022/04/02/SltFyIohCX5HkN2.png)
+![image-20210423194047876](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2408f16f8d0eac4d.webp)
 
 这个时候就需要我们使用类型转换器来达到不同格式的数据的访问了，编写步骤如下所示：
 
@@ -1285,9 +1285,9 @@ public class DateConverter implements Converter<String, Date> {
 
 运行结果如下所示
 
-![image-20210423200016938](https://s2.loli.net/2022/04/02/wB5SoR4zOyFVmsI.png)
+![image-20210423200016938](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b4babdb09c1aa605.webp)
 
-![image-20210423200026163](https://s2.loli.net/2022/04/02/L8xAPkapTd16KRb.png)
+![image-20210423200026163](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f81cf7e493589abd.webp)
 
 ### 获取Servlet相关API
 
@@ -1303,17 +1303,17 @@ public void save19(HttpServletRequest request, HttpServletResponse response, Htt
 
 运行过程及结果如下所示：
 
-![image-20210423204321054](https://s2.loli.net/2022/04/02/XqVW9JmoCbyNZGO.png)
+![image-20210423204321054](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/acf2347b0db450ea.webp)
 
-![image-20210423204332792](https://s2.loli.net/2022/04/02/zhY2asWESiMDBvK.png)
+![image-20210423204332792](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/5745e123257eafa7.webp)
 
 ### 获取请求头
 
-![image-20210423203942386](https://s2.loli.net/2022/04/02/6rFbZa4izQxIMBJ.png)
+![image-20210423203942386](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/837daac3b0165e0a.webp)
 
 我们先请求一个URL，然后在该URL中并不给予相关的方法参数，我们通过开发人员工具可以获取相关的Headers
 
-![image-20210423204830401](https://s2.loli.net/2022/04/02/P8XU1SCEAJthDq6.png)
+![image-20210423204830401](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/14486eb45c91c293.webp)
 
 我们的目的就是获取里面的Headers信息
 
@@ -1331,11 +1331,11 @@ public void save20(@RequestHeader(value = "User-Agent", required = false) String
 
 运行访问页面，结果如下：localhost:8080/itheima_ spring_ _mvc_ _war_ exploded/user/quick20
 
-![image-20210423205532355](https://s2.loli.net/2022/04/02/BHWAiXZ2xaNbMER.png)
+![image-20210423205532355](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f8249ee5651f5c0f.webp)
 
 控制台输出的结果为`Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.72 Safari/537.36 Edg/90.0.818.42`，与页面开发工具中查询的结果一致
 
-![image-20210423210153938](https://s2.loli.net/2022/04/02/6LoRuQEUtJ5F3PD.png)
+![image-20210423210153938](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/24bc6fcf510ecaf3.webp)
 
 在quick20页面中，我们看到有cookie值。要想获取Cookie中的值，我们要利用@CookieValue这一注解
 
@@ -1351,15 +1351,15 @@ public void save21(@CookieValue(value = "JSESSIONID") String jSessionId) {
 
 ②运行，看控制台输出的结果
 
-![image-20210423210756674](https://s2.loli.net/2022/04/02/8FuV1DWwq63ClX7.png)
+![image-20210423210756674](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/252100c4a57ed94f.webp)
 
-![image-20210423210807456](https://s2.loli.net/2022/04/02/dWt2fQevCDFnVc1.png)
+![image-20210423210807456](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/069527ad7a576c53.webp)
 
 ### 文件上传
 
-![image-20210423210959690](https://s2.loli.net/2022/04/02/i8DSZuWYIfCqvAF.png)
+![image-20210423210959690](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a1b2273860e1f142.webp)
 
-![image-20210423211832572](https://s2.loli.net/2022/04/02/EI7DF5Vbgn3iUKT.png)
+![image-20210423211832572](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4b6d524023d12b6d.webp)
 
 实际操作：编写新的文件upload.jsp
 
@@ -1482,7 +1482,7 @@ public void save22(String username, MultipartFile upload, MultipartFile upload2)
 
 运行结果如下所示：
 
-![image-20210424143742214](https://s2.loli.net/2022/04/02/7tTU462IyuapOvr.png)
+![image-20210424143742214](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b94d8df192658551.webp)
 
 ### 多文件上传
 
@@ -1518,11 +1518,11 @@ public void save23(String username, MultipartFile[] upload) throws IOException {
 
 ### 拦截器
 
-![image-20210424145455362](https://s2.loli.net/2022/04/02/GgQ9tmRCiqFPMWw.png)
+![image-20210424145455362](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f8d8d61b42f86e01.webp)
 
 ### 拦截器和过滤器的区别
 
-![image-20210424145811309](https://s2.loli.net/2022/04/02/X83DEAKpUhN5bRm.png)
+![image-20210424145811309](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/fa1c6d136a5cb33d.webp)
 
 ### 拦截器的实现
 
@@ -1624,7 +1624,7 @@ public class TargetController {
 
 最终在没有拦截器的情况下，运行结果如下所示：
 
-![image-20210424163706295](https://s2.loli.net/2022/04/02/8OfNWIHaSzLjvPV.png)
+![image-20210424163706295](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c8092bf62b536f41.webp)
 
 ①创建拦截器类实现HandlerInterceptor接口
 
@@ -1672,7 +1672,7 @@ public class MyInterceptor1 implements HandlerInterceptor {
 
 ③测试拦截器的拦截效果
 
-![image-20210424163956114](https://s2.loli.net/2022/04/02/d8qBRCNFhGLUobA.png)
+![image-20210424163956114](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/495e79fb76ca93ad.webp)
 
 页面中的所有元素都消失了，表示无法访问到**目标方法**，拦截器生效
 
@@ -1680,7 +1680,7 @@ public class MyInterceptor1 implements HandlerInterceptor {
 >
 > 过滤器过滤的是访问的资源，是由Servlet中的规范
 
-![image-20210424164051857](https://s2.loli.net/2022/04/02/cJGiE6SsRFzPVID.png)
+![image-20210424164051857](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/88604129119d4f92.webp)
 
 控制台中打印出来*preHandle*，其他都无法打印
 
@@ -1697,13 +1697,13 @@ public boolean preHandle(HttpServletRequest request, HttpServletResponse respons
 
 我们可以尝试将返回值更改成`true`，此时运行效果如下所示：
 
-![image-20210424164625720](https://s2.loli.net/2022/04/02/FDtdYVMIQk93EbN.png)
+![image-20210424164625720](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/444c49a084ba56aa.webp)
 
 那么这个时候可以看到拦截器并没有成功拦截。打印台输出的信息表示：
 
 ***目标方法被正常执行***
 
-![image-20210424164719224](https://s2.loli.net/2022/04/02/lT9R3eQLpDHUOMo.png)
+![image-20210424164719224](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/aacaab7a64ebff36.webp)
 
 ### 拦截器的运用
 
@@ -1741,7 +1741,7 @@ public void postHandle(HttpServletRequest request, HttpServletResponse response,
 
 编写好之后，该方法会在运行时将视图中的对象的name属性值改成itheima。运行结果如下所示
 
-![image-20210424171530167](https://s2.loli.net/2022/04/02/X9wurSYMbipNHv5.png)
+![image-20210424171530167](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/195ce1ee13e2a6e9.webp)
 
 #### afterCompletion
 
@@ -1789,7 +1789,7 @@ public void afterCompletion(HttpServletRequest request, HttpServletResponse resp
 
 ### 拦截器方法说明
 
-![image-20210424172521025](https://s2.loli.net/2022/04/02/K7VcL1osE6PA9hR.png)
+![image-20210424172521025](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/de112a69760cf1bd.webp)
 
 其中，第一个方法起着决定性作用，决定后面的方法能不能运行。
 
@@ -1801,7 +1801,7 @@ public void afterCompletion(HttpServletRequest request, HttpServletResponse resp
 
 ### 异常处理思路
 
-![image-20210424182135519](https://s2.loli.net/2022/04/06/Ewi5jc4WBaph2GI.png)
+![image-20210424182135519](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0c1a6dd81875bc72.webp)
 
 ### 异常处理两种方式
 
@@ -1813,7 +1813,7 @@ public void afterCompletion(HttpServletRequest request, HttpServletResponse resp
 
 SpringMVC已经定义好该类型转换器，在使用时可以根据项目情况进行相应异常与视图的映射配置
 
-![image-20210424183142981](https://s2.loli.net/2022/04/06/hS3wu6cMkzmyVNQ.png)
+![image-20210424183142981](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/161012769c338715.webp)
 
 使用步骤：在spring-mvc.xml文件中配置简单映射异常处理器
 
@@ -1906,13 +1906,13 @@ public class MyExceptionResolver implements HandlerExceptionResolver {
 
 ## 练习：Spring环境的搭建
 
-![image-20210424201042444](https://s2.loli.net/2022/04/06/dVxXUzm4sF9y1wv.png)
+![image-20210424201042444](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/10a2de08e13dba1d.webp)
 
 ①创建工程itheima_spring_test
 
 ②导入静态页面
 
-![image-20210424205134795](https://s2.loli.net/2022/04/06/QENX7DYdlf62WaV.png)
+![image-20210424205134795](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/147c207bdc82965d.webp)
 
 ③导入需要的坐标
 
@@ -2035,13 +2035,13 @@ public class MyExceptionResolver implements HandlerExceptionResolver {
 
 创建四层结构
 
-![image-20210424205447243](https://s2.loli.net/2022/04/06/BJqlyZxPtn65T43.png)
+![image-20210424205447243](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c996b433ea2b2cd8.webp)
 
 ⑤导入数据库脚本（test.sql文件）
 
 导入数据库脚本，执行脚本，创建新的数据库
 
-![image-20210424205511195](https://s2.loli.net/2022/04/06/a743VlvqwUAJsu2.png)
+![image-20210424205511195](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/29ec0093e5929ffe.webp)
 
 ⑥创建POJO类（User.java和Role.java)
 
@@ -2186,7 +2186,7 @@ jdbc.password=123456
 
 上述项目中，用户和角色的关系属于多对多的关系，一个用户可以拥有多个角色，一个角色也可以对应多个用户。
 
-![image-20210424210317563](https://s2.loli.net/2022/04/06/v6WUtgGrB1DQs4l.png)
+![image-20210424210317563](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0b3c1c868f6197b9.webp)
 
 ## 练习：角色列表的操作
 

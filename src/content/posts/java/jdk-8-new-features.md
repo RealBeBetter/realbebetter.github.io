@@ -331,12 +331,12 @@ long count = strings.parallelStream().filter(string -> string.isEmpty()).count()
 | 结束操作(Terminal operations)     | 非短路操作                 | forEach() forEachOrdered() toArray() reduce() collect() max() min() count() |
 |                                   | 短路操作(short-circuiting) | anyMatch() allMatch() noneMatch() findFirst() findAny()      |
 
-① 简单的实现，可以通过操作迭代来完成。<br />![image.png](https://cdn.nlark.com/yuque/0/2022/png/29554606/1666273017823-6c05fd93-5c6d-4133-9bea-b9b2ef1cf2ad.png)
+① 简单的实现，可以通过操作迭代来完成。<br />![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2eea0835673e1dd1.webp)
 
 1. 迭代次数多。迭代次数跟函数调用的次数相等。
 2. 频繁产生中间结果。每次函数调用都产生一次中间结果，存储开销无法接受。
 
-② Java 中的实现，使用流水线操作来完成。<br />![image.png](https://cdn.nlark.com/yuque/0/2022/png/29554606/1666273247069-ecdf7cab-3b40-4ba4-af07-54d842035f74.png)
+② Java 中的实现，使用流水线操作来完成。<br />![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e5c7bf976ce81d6b.webp)
 
 | 方法名                          | 作用                                                         |
 | ------------------------------- | ------------------------------------------------------------ |
@@ -345,9 +345,9 @@ long count = strings.parallelStream().filter(string -> string.isEmpty()).count()
 | boolean cancellationRequested() | 是否可以结束操作，可以让短路操作尽早结束。                   |
 | void accept(T t)                | 遍历元素时调用，接受一个待处理元素，并对元素进行处理。Stage把自己包含的操作和回调方法封装到该方法里，前一个Stage只需要调用当前Stage.accept(T t)方法就行了。 |
 
-Sink的四个接口方法常常相互协作，共同完成计算任务。**实际上Stream API内部实现的的本质，就是如何重载Sink的这四个接口方法**。<br />一次操作中，执行链条因为 Sink 接口，可以理解为：<br />![image.png](https://cdn.nlark.com/yuque/0/2022/png/29554606/1666273744149-530b10ca-3f9f-4107-8064-9a1dac2b9d8d.png)
+Sink的四个接口方法常常相互协作，共同完成计算任务。**实际上Stream API内部实现的的本质，就是如何重载Sink的这四个接口方法**。<br />一次操作中，执行链条因为 Sink 接口，可以理解为：<br />![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a2428e97e4168de1.webp)
 
-> 参考文档：[深入理解Java8中Stream的实现原理_红豆和绿豆的博客-CSDN博客_java8 stream 原理](http://t.csdn.cn/uxpHF)
+> 参考文档：[深入理解Java8中Stream的实现原理_红豆和绿豆的博客-CSDN博客_java8 stream 原理](https://t.csdn.cn/uxpHF)
 > [13万字详细分析JDK中Stream的实现原理_Java知音_的博客-CSDN博客](https://blog.csdn.net/weixin_36380516/article/details/120681732)
 
 ## Optional 类

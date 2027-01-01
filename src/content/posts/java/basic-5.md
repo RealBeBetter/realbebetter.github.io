@@ -10,9 +10,9 @@ description: "需求：把ArrayList集合中的数据写入到文本文件中；
 
 ### IO流小结
 
-![image-20210507133726089](https://s2.loli.net/2022/04/06/Q98udOWvpthwAH7.png)
+![image-20210507133726089](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/32c7df9e45460c0a.webp)
 
-![image-20210507133759490](https://s2.loli.net/2022/04/06/Oqkcx2iM5npw4KG.png)
+![image-20210507133759490](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0fc86fb11c78b2ba.webp)
 
 #### 案例：集合到文件
 
@@ -278,7 +278,7 @@ public class TreeSetToFile {
 
 #### 案例：复制单级文件夹
 
-![image-20210508162805260](https://s2.loli.net/2022/04/06/pnrXNY4JLIlAgmx.png)
+![image-20210508162805260](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/20c9fa578cb2df0a.webp)
 
 复制单级文件夹，但是由于文件夹中的文件不是单一格式，所以我们采用字节流复制文件
 
@@ -600,7 +600,7 @@ public static void main(String[] args) throws FileNotFoundException {
 
 **字符打印流**
 
-![image-20210508200415410](https://s2.loli.net/2022/04/06/yJQuYSIMZwgPeja.png)
+![image-20210508200415410](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/88412e1d70cfe53d.webp)
 
 第二种方式创建PrintWriter对象，会自动执行刷新，将缓冲区的数据读取出来
 
@@ -664,9 +664,9 @@ public static void main(String[] args) throws IOException {
 
 #### 对象序列化流
 
-![image-20210508202806414](https://s2.loli.net/2022/04/06/8eYWQwEgOKD6Lco.png)
+![image-20210508202806414](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9086b1aba95951a8.webp)
 
-![image-20210508203000144](https://s2.loli.net/2022/04/06/kgPwIVmBeGKpQ9y.png)
+![image-20210508203000144](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7311023e0d0d36f2.webp)
 
 对象序列化就是将对象的相关信息，存储到指定的文件中；等到需要重构对象的时候，再通过对文件调用对象反序列化流实现。
 
@@ -710,7 +710,7 @@ public class ObjectOutputStreamDemo {
 
 #### 对象反序列化流
 
-![image-20210508210419862](https://s2.loli.net/2022/04/06/O6uXPemhTyIc5xr.png)
+![image-20210508210419862](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3100d4ca8eaeef2e.webp)
 
 需求：将之前的序列化后的对象文件实现 ***反序列化输出*** 创建原有的对象
 
@@ -824,7 +824,7 @@ public static void main(String[] args) {
 
 Properties作为集合的特有方法：
 
-![image-20210508223144530](https://s2.loli.net/2022/04/06/pV75GExdtUBlybg.png)
+![image-20210508223144530](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d4246288f6b04682.webp)
 
 ```java
 public static void main(String[] args) {
@@ -848,7 +848,7 @@ public static void main(String[] args) {
 
 #### Properties和IO流结合的方法
 
-![image-20210508224042428](https://s2.loli.net/2022/04/06/zMD2mxA7Qf345IH.png)
+![image-20210508224042428](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e7051617cbfa8cc0.webp)
 
 ```java
 public class PropertiesDemo {
@@ -886,7 +886,7 @@ public class PropertiesDemo {
 
 需求：实现猜数字小游戏，每人只能玩三次；如果还想玩，提示：试玩已结束
 
-![image-20210508225458225](https://s2.loli.net/2022/04/06/6CIzoi871hXm2xK.png)
+![image-20210508225458225](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/572a705e50ad9d12.webp)
 
 步骤一：创建游戏类 GuessNumber
 

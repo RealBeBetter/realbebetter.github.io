@@ -224,7 +224,7 @@ public class ThreadPriorityDemo {
 
 #### 线程控制
 
-![image-20210522192936473](https://s2.loli.net/2022/04/06/9J2Ip3DUeFLvOPh.png)
+![image-20210522192936473](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9b185135aa400968.webp)
 
 首先创建对应的线程类，代码如下所示：
 
@@ -331,7 +331,7 @@ public class ThreadDaemonDemo {
 
 #### 线程生命周期
 
-![image-20210524003100680](https://s2.loli.net/2022/04/06/XUKqBM2lrkoesJ6.png)
+![image-20210524003100680](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/8825890fcdb0be90.webp)
 
 #### 多线程的实现方法
 
@@ -385,7 +385,7 @@ public class MyRunnableDemo {
 
 案例：多窗口售卖电影票，总票数100
 
-![image-20210524172442855](https://s2.loli.net/2022/04/06/hEXDxg71i5auJko.png)
+![image-20210524172442855](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a59de30ef985e283.webp)
 
 实现代码如下所示：
 
@@ -457,7 +457,7 @@ public void run() {
 
 问题的原因主要是**线程执行的随机性**，分析过程如下：
 
-![image-20210524174413883](https://s2.loli.net/2022/04/06/oTk5jGgMtEifdhR.png)
+![image-20210524174413883](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/657fdf52c56dcd79.webp)
 
 #### 线程数据安全
 
@@ -647,13 +647,13 @@ public class SellTicket implements Runnable{
 
 为了体现生产者和消费者之间的等待和唤醒，Java中提供了几个方法供我们使用：
 
-![image-20210525130816145](https://s2.loli.net/2022/04/06/B5fC3w8r7qb2FTJ.png)
+![image-20210525130816145](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/447c24c751616291.webp)
 
 实现案例：
 
 牛奶生产者和消费者，通过一个存放牛奶的奶箱实现两者的交流
 
-![image-20210525131042096](https://s2.loli.net/2022/04/06/8BT4fRVgDk3IOY9.png)
+![image-20210525131042096](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/980f145bae970d9d.webp)
 
 开发步骤：
 

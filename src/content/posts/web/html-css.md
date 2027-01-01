@@ -100,8 +100,8 @@ ol{
 
     ```html
      <!-- 绝对路径 -->
-        <img src="https://img2.baidu.com/it/71992034,1360591119&fm=26&fmt=auto&gp=1.jpg" alt="赵四">
-        <img src="https://img2.baidu.com/it/u=3471992034,1360591119&fm=26&fmt=auto&gp=0.jpg" width="200" height="100" alt="" title="尼古拉斯">
+        <img src="https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2eea0835673e1dd1.webp" alt="赵四">
+        <img src="https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2eea0835673e1dd1.webp" width="200" height="100" alt="" title="尼古拉斯">
     
         <!-- <img src="C:\Users\Administrator\Desktop\新建文件夹\实训1\day01\1.png" alt="">
          -->

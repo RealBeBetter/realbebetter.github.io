@@ -16,31 +16,31 @@ Docker 使用 Google 公司推出的 Go 语言进行开发实现，基于 Linux 
 
 在 Docker 和虚拟机 Virtual Machine 未诞生之时，相同的程序在部署时，会需要关注各种软件的兼容性问题。不仅在计算机硬件层面的兼容问题，还在于计算机操作系统层面的兼容问题。
 
-![image.png](https://img-blog.csdnimg.cn/img_convert/565676e6ee26046d6a9c67516ac48de5.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3e8aedb3267a96e2.webp)
 
 相同的软件部署在不同的环境下，呈现的结果可能会有极大差异。
 
 在这种环境下，虚拟机产生了。我们通过虚拟机，可以做到屏蔽操作系统层面的实现，也可以针对不同水平的硬件环境，在硬件这种物理层面进行模拟。
 
-![image.png](https://img-blog.csdnimg.cn/img_convert/60f4e0133a934972043bca02e0337fee.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6b55982266475d5b.webp)
 
 但是如果我们只是想要部署运行一个应用程序，使用虚拟机会显得太过于笨重。因为通常情况下，虚拟机不仅要针对硬件环境模拟，还要针对全套的操作系统环境进行模拟。对于应用程序的部署来说，会有虚拟机模拟的大幅度性能损耗，也不方便部署。
 
 于是 Docker 的产生就解决了这个问题。只需要在不同的操作系统中，安装 Docker 这一软件，我们就能实现操作系统层面的硬件环境的屏蔽。且相对于虚拟机，更加轻便小巧，性能损耗也更小。
 
-![image.png](https://img-blog.csdnimg.cn/img_convert/c98351bbbba42025fb3275cea3429414.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9b12bebc3c2ddd4e.webp)
 
 ## Docker 简介
 
 在 Docker 中，有一些非常重要的概念。
 
-![image.png](https://img-blog.csdnimg.cn/img_convert/47ace07c506ded35ad23b3b106939f8f.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7fc571ef9000fd35.webp)
 
 - Dockerfile：用于创建容器，是一个自动化脚本。使用 Dockerfile 可以很方便地根据镜像创建容器。
 - Image：镜像。提供容器运行时所需的程序、库、资源、配置等文件外，还包含了一些为运行时准备的一些配置参数（如匿名卷、环境变量、用户等）。镜像**不包含**任何动态数据，其内容在构建之后也不会被改变。
 - Container：容器。镜像（Image）和容器（Container）的关系，就像是面向对象程序设计中的 类 和 实例 一样，镜像是静态的定义，容器是镜像运行时的实体。容器可以被创建、启动、停止、删除、暂停等。容器的实质是进程，但与直接在宿主执行的进程不同，容器进程运行于属于自己的独立的命名空间（NameSpace），因此容器可以拥有自己的 root 文件系统、自己的网络配置、自己的进程空间等。
 
-![image.png](https://img-blog.csdnimg.cn/img_convert/85a12fff336758ec277f57b4756d961a.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/adf4bb23c67e9daf.webp)
 
 ## Docker 安装
 
@@ -89,9 +89,9 @@ sudo yum install -y yum-utils \
   lvm2
 ```
 
-![image.png](https://img-blog.csdnimg.cn/img_convert/bee4682095f5b715d87b9ba354a0ed34.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/904c3c2b0720d13e.webp)
 
-![image.png](https://img-blog.csdnimg.cn/img_convert/421c34fc5888933be5b2a068ef2fce8e.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/46bfebceaea17fa2.webp)
 
 设置仓库源地址：
 
@@ -138,7 +138,7 @@ sudo yum install docker-ce-<VERSION_STRING> docker-ce-cli-<VERSION_STRING> conta
 
 接下来就可以使用 docker 了：
 
-![image.png](https://img-blog.csdnimg.cn/img_convert/636e287270712d5db54d0dcbc5ae7f13.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/948c198facc24ae0.webp)
 
 其他命令：
 
@@ -230,11 +230,11 @@ docker exec -it <containerId> /bin/bash
 
 为了实现容器中数据的持久化保存和备份，我们可以使用 Docker 中的 `Volumes` 数据卷来实现。
 
-![image.png](https://img-blog.csdnimg.cn/img_convert/c6cf9b4bdec9487ee4f52d1820c531b4.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ef64ca7b131fad06.webp)
 
 > 参考文档：[https://docs.docker.com/storage/volumes/](https://docs.docker.com/storage/volumes/)
 
-![image.png](https://img-blog.csdnimg.cn/img_convert/0104c95fcb99c6da6f214fd94574fed3.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ede291556fedd5a0.webp)
 
 volume 就相当于在本地主机和不同容器之间的一个共享文件夹。在某一个容器上修改了数据，会对应反映在共同关联在该 volumn 的其他容器上。
 
@@ -297,16 +297,16 @@ docker compose down
 
 Kubernates 能取代的是 Docker 中的容器引擎 Container-Engine，并不能取代 Docker。两者并非一个层面的东西。
 
-![image.png](https://img-blog.csdnimg.cn/img_convert/2b9bfd5ccf904da3ff6d6aa0e7a54bcf.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e3d0e4f06d2b7c75.webp)
 Kubernates 更多做的是容器编排。即在部署容器的时候，相比原有的 Docker-Container-Engine 可以更好地做到负载均衡、故障转移等。
 
-![image-20230112004050931](https://img-blog.csdnimg.cn/img_convert/ca9272bb43868e0e82f04423fd1cf935.png)
+![image-20230112004050931](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c3f980166e2f043b.webp)
 
 > 参考资料：[https://kubernetes.io/docs/concepts/overview/components](https://kubernetes.io/docs/concepts/overview/components/)/
 
 在 Cluster 集群部署中，Kubernates 所做的就是将各个容器分发到一个集群中运行，并进行全自动化的管理，包括应用的部署和升级。
 
-![image.png](https://img-blog.csdnimg.cn/img_convert/4ade70091c5fad7548cf5fbc0bc8be62.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c1012006d4706336.webp)
 
 > 参考资料：
 >

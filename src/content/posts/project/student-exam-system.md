@@ -608,7 +608,7 @@ public void actionPerformed(ActionEvent actionEvent) {
 
 ### 项目结构
 
-![image-20201229214416002](https://img-blog.csdnimg.cn/img_convert/28dedd5e769434753cc61f60d256e10b.png)
+![image-20201229214416002](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/5f4e472908e663a0.webp)
 ### jdbc.properties
 
 ```properties

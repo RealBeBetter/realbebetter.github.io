@@ -132,7 +132,7 @@ description: "简单来说，就是通过 new 关键字创建的对象会存放�
 ## 五、何为反射？反射的优缺点是什么？
 
 - 反射：指在运行时去获取一个类的变量和方法信息，然后通过获取到的信息来**创建对象，调用方法**的一种机制。由于这种动态性，可以极大的增强程序的灵活性，程序不用在编译期就完成确定，在运行期仍然可以扩展
-  ![image-20210626104753272](https://s2.loli.net/2022/04/01/AZbWjqUOm64FaYk.png)
+  ![image-20210626104753272](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ed20484fae7bedbe.webp)
 
 - 优点：提高了代码的灵活性，为各种框架提供了开箱即用功能的底层支持
 
@@ -218,7 +218,7 @@ description: "简单来说，就是通过 new 关键字创建的对象会存放�
 
 - 结构上的区别如下：
 
-![image-20210626112645843](https://s2.loli.net/2022/04/01/mFQXjCipZJP7Gwk.png)
+![image-20210626112645843](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/cdbdf74756c1c9cf.webp)
 
 - JDK：Java Development Kit，Java开发工具包，提供了Java开发环境和运行环境
 - JRE：Java Runtime Environment，Java运行环境，提供了Java的运行环境
@@ -297,7 +297,7 @@ System.out.println(str1.equals(str2));      // true
 
 在jdk 8中，HashMap是由**数组+链表+红黑树**共同实现的。
 
-![img](https://s2.loli.net/2022/04/01/D3hStcyWr8VeNJl.jpg)
+![img](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/cee86d00060558f7.webp)
 
 **扩容**
 
@@ -321,7 +321,7 @@ System.out.println(str1.equals(str2));      // true
 
 为什么负载因子设置为0.75？
 
-![image-20211019111214175](https://s2.loli.net/2022/04/01/B1vWNsYdHy7x8Io.png)
+![image-20211019111214175](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/46047ad428c79c03.webp)
 
 这个问题在源码中有解释，当负载因子为0.75的时候遵循泊松分布，且0.75的时候空间和时间的利用率都比较高，且根据初始值和扩容量计算出来的树形阈值是一个整数。单个hash槽内元素个数为8的概率小于百万分之一，所以将7作为一个分水岭，>7的时候转换为红黑树，=7不操作，<7转为链表。如果是增加则转换为红黑树，如果是减少，则转换为链表。
 
@@ -412,11 +412,11 @@ Integer s4 = new Integer(128);
 ## 三、String、StringBuilder、StringBuffer的区别？
 
 - 对于String类来说，维护的是一个`byte[]`数组（JDK 8以及之前是`char`类型的数组，做出这个改动是为了节省空间），并且是`final`修饰的，是不可改变的。每次对String的操作都会生成新的String对象，会造成内存浪费。
-- ![image-20210925005025291](https://s2.loli.net/2022/04/01/omgdH9luRrGUJfj.png)
+- ![image-20210925005025291](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/621b68d1ec36c804.webp)
 - 对于`StringBuilder`来说，也用的是`final`修饰，但是实例化的对象却是一个能够修改的。可以看到`StringBuilder`底层维护的是一个`byte[]`数组，初始化的`StringBuilder`默认容量是16；如果赋值了字符串，那么容量就是【字符串长度+16】；此外还可以通过指定长度的方式创建，传入`int`类型的参数。
-- ![image-20210925005322696](https://s2.loli.net/2022/04/01/o9VQtWcFuPep6Ui.png)
+- ![image-20210925005322696](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/82c0b3efddf9dfe2.webp)
 - 对于`StringBuffer`来说，相比于`StringBuilder`的区别就是在方法上加了`synchronized`关键字。在多线程的环境下是线程安全的。初始化容量上，和`StringBuilder`一致。
-- ![image-20210925010003215](https://s2.loli.net/2022/04/01/pcb5RmyJSvND2AE.png)
+- ![image-20210925010003215](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/06d3e385c019054b.webp)
 - 后两者能够进行字符串的改变，是因为维护了一个缓冲区，实际上是对缓冲区进行修改，对字符串进行改变并不会产生新的String对象。所以后两者又被归到字符串缓冲区中。
 
 ## 四、如何提高反射的效率？
@@ -498,7 +498,7 @@ CAS的三大问题：
 
 执行之后，获得的数据有以下：
 
-![img](https://s2.loli.net/2022/04/01/wbRCIeEiKqusTWm.png)
+![img](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b9ed4ba24fd6f905.webp)
 
 其中，id表示执行顺序（从大到小，相等则从上至下），select_type表示查询类别，table表示查询的表格，type表示访问类型（一般需要达到ref(非唯一索引扫描)/range(检索给定行)级别），possible_keys表示可能使用到的索引，key表示实际用到的索引，key_len表示索引字节数，ref显示索引哪一列被使用到，rows表示大致所需要读取的行数，extra表示额外信息。
 
@@ -506,7 +506,7 @@ CAS的三大问题：
 
 ## 一、对象的创建过程？
 
-> 参考文档：[对象的创建过程（new 的过程）_西瓜游侠的博客-CSDN博客_new的过程](https://blog.csdn.net/hbtj_1216/article/details/77599911?ops_request_misc=&request_id=&biz_id=102&utm_term=对象的创建过程&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduweb~default-1-77599911.nonecase&spm=1018.2226.3001.4187)
+> 参考文档：[对象的创建过程（new 的过程）_西瓜游侠的博客-CSDN博客_new的过程](https://blog.csdn.net/hbtj_1216/article/details/77599911)
 
 ①检查类是否已经被加载
 
@@ -541,7 +541,7 @@ CAS的三大问题：
 
 参考Map的实现类图可以看出，主要有七个：
 
-![image-20220401150502384](https://s2.loli.net/2022/04/01/qZgCWYQDrsVvUhM.png)
+![image-20220401150502384](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/27cde9015e0e05eb.webp)
 
 - TreeMap
 
@@ -788,7 +788,7 @@ System.out.println(stringObjectMap.get("D"));
 
 使用这个方法构造一个synchronizedMap，传入的Map不能为空，否则将会产生空指针异常。**键值均允许为空**，且构造前后进行修改都是支持的。
 
-![image-20211019105344297](https://s2.loli.net/2022/04/01/CsBuOgrTUbf1pxF.png)
+![image-20211019105344297](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3e0aaf4b25212a7f.webp)
 
 在源码中，这个类维护了两个变量，一共有两个构造方法。mutex表示对象排斥锁，这个变量用于表示哪些用户需要同步锁，哪些用户不需要同步锁。
 
@@ -807,7 +807,7 @@ System.out.println(stringObjectMap.get("D"));
   此时的ConcurrentHashMap使用的数据结构是**Segment数组+HashEntry链表**，Segment是ConcurrentHashMap的一个内部类，每次操作的时候针对某一个Segment进行操作，那么只考虑在这一个Segment上进行加锁，最大限度提高了一个并发量。Segment继承于ReentrantLock可重入锁，不是使用synchronized关键字。HashEntry相比于HashMap中的Entry，它使用了volatile关键字修饰value以及下一个节点next。在查找的时候，会先定位到Segment，之后再定位到HashEntry。
   还有一个优化就是针对get方法（查询操作），并不需要实现加锁。
 
-  ![image-20220401150545760](https://s2.loli.net/2022/04/01/VI5QAlbyEkdCUnF.png)
+  ![image-20220401150545760](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/51ae58e0716cc206.webp)
 
 - JDK 1.8版本中，ConcurrentHashMap使用的是CAS+synchronized实现加锁。这一版本中，将HashEntry改为了Node数组，并且引入了红黑树来优化链表（树形阈值默认是8）。这些优化的原因：①JDK针对`synchronized`关键字进行了一个优化，在使用该关键字的时候，有一个锁升级的过程：无锁->偏向锁->轻量级锁->重量级锁。整个过程，会先使用**偏向锁**获取，失败之后使用**CAS轻量级锁**，失败之后**短暂自旋**变成重量级锁。
 
@@ -1031,7 +1031,7 @@ public ThreadPoolExecutor(int corePoolSize,
 
     重量级锁在加锁的时候使用一个monitorenter和两个monitorexit（失败跳转到两个monitorexit中间的部分），整体为了保证原子性操作字节码中的指令顺序的方式有点类似于数据库事务。在jdk1.6之前，重量级锁可以直接对应底层操作系统中的互斥量（mutex），这种同步实现的成本非常高。
 
-    ![image-20211026105035969](https://s2.loli.net/2022/04/01/TH2VPkKvQBuLlhy.png)
+    ![image-20211026105035969](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/28a80bd67c8be652.webp)
 
 - 公平锁、非公平锁
 
@@ -1045,15 +1045,15 @@ public ThreadPoolExecutor(int corePoolSize,
 
   - Sync的继承体系如下：
 
-    ![image-20220429214203754](https://s2.loli.net/2022/04/29/mrkPODxg9jEWYZB.png)
+    ![image-20220429214203754](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/43d87c9b38107aaa.webp)
 
     可以得知Sync类继承自抽象类AbstractQueuedSynchronizer，也就是平时经常说的AQS，抽象队列同步器。ReentrantLock在创建的时候默认为非公平锁，如果需要指定为公平锁，需要在构造方法中传值为true。
 
-    ![image-20211027181924051](https://s2.loli.net/2022/04/01/bsBlAjTRiOVZaCx.png)
+    ![image-20211027181924051](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9a67c07834cf5d33.webp)
 
     如果要实现非公平锁，那么应该维护三个变量，state表示锁的状态，如果为0表示当前可以获得锁，否则将不能获得锁。在实现的时候，需要先给state设置默认值，分别代表不同的含义。
 
-    ![image-20211027182300913](https://s2.loli.net/2022/04/01/2TPRqiVIvSLs67H.png)
+    ![image-20211027182300913](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/277b12adb06b6691.webp)
 
     另外还需要维护两个变量，一个是当前使用锁的线程，一个是等待队列。当使用锁的线程为空，state应该为1，代表当前锁处于使用的状态不可获得，否则可以立即获得锁。如果使用的非公平锁，那么新加入线程会在第一时间查看state的值，判断是否加入等待队列。这样就实现了非公平锁。如果A线程持有了锁，而B线程处于等待队列，在A线程释放了锁的间隙，A线程唤醒了B线程，C线程加入进来，根据非公平锁，C线程将会率先获得锁，导致B线程无法获得。如果持续这样的情况，将会造成线程饿死的状态。
 
@@ -1123,15 +1123,15 @@ public ThreadPoolExecutor(int corePoolSize,
 
   - 共享锁，共享锁与独享锁相反，如果一个线程对数据加了共享锁，那么其他线程仍然能够对该线程加共享锁，但是不能加共享锁。Java中典型的共享锁是jdk中的可重入读写锁，持有共享锁的线程只应且只能读数据，持有独享锁的线程能进行读写。读写锁中的读锁是共享锁，允许多个线程持有同时查看；而写锁则是独享锁，不能允许多个线程同时持有。
 
-    ![image-20211027184644436](https://s2.loli.net/2022/04/01/H6MWc89gVo47vu2.png)
+    ![image-20211027184644436](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/5249b3bfb74ad077.webp)
 
     对于读写锁，它的构造方法如下：
 
-    ![image-20211027190204212](https://s2.loli.net/2022/04/01/VS2A1P9jMdDE7bR.png)
+    ![image-20211027190204212](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/70cf0569ef3386f2.webp)
 
-    ![image-20211027190300679](https://s2.loli.net/2022/04/01/2tEgSIjnD9YsAhr.png)
+    ![image-20211027190300679](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1ec61caf72c80f52.webp)
 
-    ![image-20211027190356320](https://s2.loli.net/2022/04/01/AQKgEyhpGjTZsnc.png)
+    ![image-20211027190356320](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/97566b4190d02b2f.webp)
 
     > 在独享锁中也维护了一个state，这个值通常是0或者1（如果是重入锁的话state值就是重入的次数），在共享锁中state就是持有锁的数量。但是在ReentrantReadWriterLock中有读、写两把锁，所以需要在一个整型变量state上分别描述读锁和写锁的数量（或者也可以叫状态）。于是state变量“按位切割”切成了两个部分，高16位表示读锁状态（读锁个数），低16位表示写锁状态（写锁个数）。
 
@@ -1210,7 +1210,7 @@ public ThreadPoolExecutor(int corePoolSize,
 
 核心思想：当客户端要获取锁，则创建节点；使用完锁，则删除该节点。
 
-![image-20210718112802792](https://s2.loli.net/2022/04/01/JZOPBt8kxKLsueC.png)
+![image-20210718112802792](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d8f017f98a0f1735.webp)
 
 - 客户端获取锁时，在lock节点下创建**临时顺序**节点。
   - 临时：多个客户端都需要拿到锁的情况下，将锁分配给某个客户端之后，一旦该客户端发生意外情况，导致该节点一直存在无法被删除（锁无法被释放），会导致其他机器一直处于阻塞状态。所以需要创建的是临时节点，而非持久化节点。
@@ -1263,7 +1263,7 @@ AQS，AbstractQueuedSynchronizer，抽象队列同步器。AQS定义了一套多
 
 抽象队列同步器，维护了一个 state 变量代表锁的状态，以及一个 FIFO 的线程等待队列。
 
-![image-20220429214643377](https://img-blog.csdnimg.cn/img_convert/aee822cff75a3ff8b6c81953269ac195.png)
+![image-20220429214643377](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/356b0a09e87d1d93.webp)
 
 对于 state 变量，应该设置为 volatile 的，因为要实现多个线程共享。state 变量不为 0 的时候，就代表这个共享资源正在被使用（没有被释放），依据这个逻辑，要让其他线程得知共享资源的使用状态，就要可以获取到 state 的值，所以应该被设置为 volatile ，保证可见性。
 
@@ -1517,7 +1517,7 @@ BIO （Blocking I/O）同步阻塞的 I/O 、NIO（New/Non-blocking I/O） 同�
 - 同步：发起一个调用之后，被调用者未处理完成之前，调用不返回
 - 异步：发起一个调用之后，立刻得到被调用者的确认表示接收到调用，此时被调用者还没有返回结果，此时我们可以继续处理其他请求，被调用者处理完成之后通过事件、回调等机制来通知调用者
 
-![image-20211126193822720](https://s2.loli.net/2022/04/01/bWfhCt8QBTng5Sj.png)
+![image-20211126193822720](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c7573163e975189e.webp)
 
 采用 BIO 的服务端，通常由一个独立的 Acceptor 线程来监听客户端的连接。通常是使用 `while(true)` 循环与 `accept()` 方法来让线程监听请求。一个线程在处理请求的时候是不能接收到来自其他用户的连接请求的，但是可以通过多线程的方式来让服务端能够同时服务多个用户。这个模型是典型的一请求一应答的通信模型。
 
@@ -1529,7 +1529,7 @@ JDK 中对于 NIO 的实现比较复杂，且还有空轮询的弊端，自行�
 
 采用 AIO 的服务端，是异步非阻塞的。表示在发出请求之后，调用者可以继续执行其他任务，被调用者完成请求任务之后，相应的线程可以立即感知到（通常是操作系统发出通知）并且可以当即处理。目前 AIO 的应用比较少，适用于连接数目多且连接比较长的架构。
 
-> 参考文档：[Java面试常考的 BIO，NIO，AIO 总结_小树的博客-CSDN博客](https://blog.csdn.net/m0_38109046/article/details/89449305?spm=1001.2101.3001.6661.1&utm_medium=distribute.pc_relevant_t0.none-task-blog-2~default~CTRLIST~default-1.no_search_link&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-2~default~CTRLIST~default-1.no_search_link)
+> 参考文档：[Java面试常考的 BIO，NIO，AIO 总结_小树的博客-CSDN博客](https://blog.csdn.net/m0_38109046/article/details/89449305)
 > [Java NIO浅析 - 知乎 (zhihu.com)](https://zhuanlan.zhihu.com/p/23488863)
 > [漫话：如何给女朋友解释什么是Linux的五种IO模型？ (qq.com)](https://mp.weixin.qq.com/s?__biz=Mzg3MjA4MTExMw==&mid=2247484746&idx=1&sn=c0a7f9129d780786cabfcac0a8aa6bb7&source=41&scene=21#wechat_redirect)
 
@@ -1572,11 +1572,11 @@ public class HostHolder {
 
 在 ThreadLocal 中一共存在四个方法，分为是 `initialValue()` 、`set()` 、`get()` 、 `remove()` 。ThreadLocal 底层为了实现线程之间的隔离，使用 Map 来存储每个线程对应的副本，key 对应的是每个线程的线程 ID ，value 值为对应的副本空间中存放的变量。
 
-![image-20211127150926920](https://s2.loli.net/2022/04/01/18PewVO46xGW2as.png)
+![image-20211127150926920](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/12bb585bcca86765.webp)
 
 ThreadLocal  的组成结构：
 
-![image-20211127151029198](https://s2.loli.net/2022/04/01/TJVBgS1NzR38ifs.png)
+![image-20211127151029198](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d4284f16f951fb44.webp)
 
 Thread 类中存在一个属性名为 threadLocals ，归属于 ThreadLocalMap 类，内部存在 Entry 数组，类似于 Map 。 Entry 数组中，key 存放的是 ThreadLocal 类，value 存放的是我们需要存放的对象。
 
@@ -1609,7 +1609,7 @@ static class ThreadLocalMap {
 - 每次在做set方法的时候会清除之前 key 为 null
 - 使用反射机制获取当前线程对应的 ThreadLocalMap ，手动移除
 
-> 参考文档：[史上最全ThreadLocal 详解_fu_bobo-CSDN博客_threadlocal](https://blog.csdn.net/u010445301/article/details/111322569?ops_request_misc=%7B%22request%5Fid%22%3A%22163786206116780366548482%22%2C%22scm%22%3A%2220140713.130102334..%22%7D&request_id=163786206116780366548482&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~top_positive~default-2-111322569.pc_search_result_control_group&utm_term=ThreadLocal&spm=1018.2226.3001.4187)
+> 参考文档：[史上最全ThreadLocal 详解_fu_bobo-CSDN博客_threadlocal](https://blog.csdn.net/u010445301/article/details/111322569)
 > [并发编程-Threadlocal - 简书 (jianshu.com)](https://www.jianshu.com/p/bd1e0bafd464)
 
 ## 四、 Redis 的缓存过期策略有哪些？
@@ -1674,5 +1674,5 @@ Redis 中的 LRU 算法逻辑和普通的 LRU 略有区别。
 - 构建高可用的 Redis 集群：部署多个 Redis 实例，当某个实例不可用的时候，仍然可以保证服务的可用性。
 - 启用限流和降级措施：对存储层增加限流措施，当请求超出限制的时候，对其提供降级服务。
 
-> 参考文档：[牛逼，三句话搞懂 Redis 缓存穿透、击穿、雪崩！_JAVA技术全栈的博客-CSDN博客_redis缓存击穿](https://blog.csdn.net/weixin_47531845/article/details/108950081?spm=1001.2101.3001.6650.2&utm_medium=distribute.pc_relevant.none-task-blog-2~default~CTRLIST~default-2.no_search_link&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2~default~CTRLIST~default-2.no_search_link&utm_relevant_index=5)
+> 参考文档：[牛逼，三句话搞懂 Redis 缓存穿透、击穿、雪崩！_JAVA技术全栈的博客-CSDN博客_redis缓存击穿](https://blog.csdn.net/weixin_47531845/article/details/108950081)
 

@@ -40,9 +40,9 @@ Zookeeper是一个分布式的、开源的分布式应用程序的协调服务�
   - PERSISTENT SEQUENTIAL持久化顺序节点：-s
   - EPHEMERAL SEQUENTIAL临时顺序节点：-es
 
-![image-20210713174933188](https://s2.loli.net/2022/04/01/KXFYdAVrQsToiHw.png)
+![image-20210713174933188](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f2a769d33ef037fa.webp)
 
-![image-20210713175010398](https://s2.loli.net/2022/04/01/9PtxWA2bTyJOvln.png)
+![image-20210713175010398](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4dab1d86c269b621.webp)
 
 ### Zookeeper服务端常用命令
 
@@ -52,9 +52,9 @@ Zookeeper是一个分布式的、开源的分布式应用程序的协调服务�
 - 停止ZooKeeper服务：`./zkServer.sh stop`
 - 重启ZooKeeper服务：`./zkServer.sh restart`
 
-![image-20210713175356266](https://s2.loli.net/2022/04/01/Rh4WUgKsHakoTxG.png)
+![image-20210713175356266](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ff359ab1504d6a8c.webp)
 
-![image-20210713175428990](https://s2.loli.net/2022/04/01/uHaejn5dFyQz6EU.png)
+![image-20210713175428990](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d7e4f882823b2d73.webp)
 
 ### Zookeeper客户端常用命令
 
@@ -72,11 +72,11 @@ Zookeeper是一个分布式的、开源的分布式应用程序的协调服务�
 ./zkCli.sh -server localhost:2181
 ```
 
-![image-20210715151744286](https://s2.loli.net/2022/04/01/fOdlgR35eSohjxw.png)
+![image-20210715151744286](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7d86fce0c147c774.webp)
 
 启动Zookeeper之后可以发现默认的节点有：
 
-![image-20210713175929672](https://s2.loli.net/2022/04/01/zmvKAoJQISsManC.png)
+![image-20210713175929672](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d815741c15526f71.webp)
 
 创建节点的方式 ：
 
@@ -136,7 +136,7 @@ Curator项目的目标是简化KooKeeper客户端的使用。Curator最初是Net
 
 ### Curator API基本操作
 
-![image-20210713174933188](https://s2.loli.net/2022/04/01/KXFYdAVrQsToiHw.png)
+![image-20210713174933188](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f2a769d33ef037fa.webp)
 
 需要使用Java API对Zookeeper进行操作，首先需要将API同Client的操作一样，首先建立与服务器的连接。
 
@@ -240,11 +240,11 @@ public void testConnect() {
 
 对于重试策略，一共有如下几种实现类：
 
-![image-20210715144811161](https://s2.loli.net/2022/04/01/9ByZSwoT2pR5U16.png)
+![image-20210715144811161](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/847850f5cbf4f7d3.webp)
 
 编码完成之后，进行测试，结果如下：
 
-![image-20210715145700430](https://s2.loli.net/2022/04/01/MsfLBQxzESq2aub.png)
+![image-20210715145700430](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3639189ae95b7059.webp)
 
 #### CRUD操作
 
@@ -262,7 +262,7 @@ public void testConnect() {
   systemctl status firewalld.service
   ```
 
-- ![image-20210715161041758](https://s2.loli.net/2022/04/01/SML1pJs6rhqFuD8.png)
+- ![image-20210715161041758](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b8dba5feeffe2b08.webp)
 
 - 输入下面的命令关闭防火墙：
 
@@ -270,7 +270,7 @@ public void testConnect() {
   systemctl stop firewalld.service
   ```
 
-- ![image-20210715161105114](https://s2.loli.net/2022/04/01/1me5durbg3kzWpB.png)
+- ![image-20210715161105114](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/95081ba31ff3ff55.webp)
 
 - 永久禁用防火墙（删除防火墙服务）：
 
@@ -278,7 +278,7 @@ public void testConnect() {
   systemctl disable firewalld.service
   ```
 
-- ![image-20210715161126906](https://s2.loli.net/2022/04/01/v8LsfVRClz2bSuU.png)
+- ![image-20210715161126906](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e9530071983a8b55.webp)
 
 **创建操作**
 
@@ -296,7 +296,7 @@ public void testCreate1() throws Exception {
 }
 ```
 
-![image-20210715161446466](https://s2.loli.net/2022/04/01/8oHfztPCwYFqspS.png)
+![image-20210715161446466](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/27d66df49547803c.webp)
 
 二、创建数据节点：
 
@@ -506,7 +506,7 @@ public void testNodeCache() throws Exception {
 
 当操作zkCli对节点数据进行修改的时候，监听器会监听到修改或删除操作，在控制台打印相关信息：
 
-![image-20210718102253786](https://s2.loli.net/2022/04/01/pbG724qPgyemQDB.png)
+![image-20210718102253786](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e67773804fab9607.webp)
 
 **PathChildrenCache**
 
@@ -562,7 +562,7 @@ public enum Type{
 
 最终运行结果如下所示：
 
-![image-20210718104257258](https://s2.loli.net/2022/04/01/BKcIw5me3nvGsFH.png)
+![image-20210718104257258](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1488661fc1353c41.webp)
 
 **TreeCache**
 
@@ -631,7 +631,7 @@ public void testTreeCache() throws Exception {
 
 核心思想：当客户端要获取锁，则创建节点；使用完锁，则删除该节点。
 
-![image-20210718112802792](https://s2.loli.net/2022/04/01/lJqFINUMeuk8Ec3.png)
+![image-20210718112802792](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/8ef3e71fd807d3df.webp)
 
 - 客户端获取锁时，在lock节点下创建**临时顺序**节点。
   - 临时：多个客户端都需要拿到锁的情况下，将锁分配给某个客户端之后，一旦该客户端发生意外情况，导致该节点一直存在无法被删除（锁无法被释放），会导致其他机器一直处于阻塞状态。所以需要创建的是临时节点，而非持久化节点。
@@ -654,7 +654,7 @@ Curator一共提供了5种分布式锁API：
 
 对于各级代理商的服务来说，加锁并不现实。其二，票务资源属于12306，所以加锁需要加载资源方。
 
-![image-20210718115049202](https://s2.loli.net/2022/04/01/SyuHdhna416bEkf.png)
+![image-20210718115049202](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/63e3c42e0566ac4a.webp)
 
 一、创建Ticket类
 
@@ -742,7 +742,7 @@ public class CuratorLockTest {
   - 服务器中存放的最大数据ID，值越大说明数据越新，在选举算法中数据越新权重越大。
 - 在Leader选举的过程中，如果某台ZooKeeper获得了超过半数的选票，则此ZooKeeper就可以成为Leader了。
 
-![image-20210718121032139](https://s2.loli.net/2022/04/01/PKyjgJ6ZBITrsWV.png)
+![image-20210718121032139](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/06e76dcd0ef5575e.webp)
 
 在以上这五台机器中，如果按顺序启动，那么将会是三号机器当选Leader。三台机器启动，将会是二号机器当选Leader。
 
@@ -835,7 +835,7 @@ server.3=192.168.0.104:2883:3883
 /usr/local/zookeeper-cluster/zookeeper-3/bin/zkServer.sh start
 ```
 
-![image-20210718141534051](https://s2.loli.net/2022/04/01/icIFrKj6eB19S4h.png)
+![image-20210718141534051](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2b25a91bbe50b3b6.webp)
 
 查询每个实例的运行状况：
 

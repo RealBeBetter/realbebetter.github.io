@@ -135,7 +135,7 @@ void* os::malloc(size\_t size, MEMFLAGS memflags, const NativeCallStack& stack) 
 > [https://blog.csdn.net/weixin_70730532/article/details/124734986](https://blog.csdn.net/weixin_70730532/article/details/124734986)
 > [https://www.codenong.com/54267714](https://www.codenong.com/54267714/)
 > [https://blog.csdn.net/xmtblog/article/details/118004663](https://blog.csdn.net/xmtblog/article/details/118004663)
-> [http://t.csdn.cn/SD5BW](http://t.csdn.cn/SD5BW)
+> [https://t.csdn.cn/SD5BW](https://t.csdn.cn/SD5BW)
 
 ## Java加载so解决方案
 

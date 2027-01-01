@@ -28,7 +28,7 @@ description: "分布式版本控制系统没有“中央服务器”，每个人
 
 ### Git工作流程
 
-![image-20220401102649228](https://s2.loli.net/2022/04/01/q5vN14LHjJ6hp3n.png)
+![image-20220401102649228](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ec948b56d580c11a.webp)
 
 命令如下：
 
@@ -42,11 +42,11 @@ description: "分布式版本控制系统没有“中央服务器”，每个人
 
 ### Git 简单的工作机制
 
-![image-20220402145605081](https://s2.loli.net/2022/04/02/r2zRpLFnQ7Ak8Dj.png)
+![image-20220402145605081](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f1405e6378863c09.webp)
 
 Git 中主要存在的结构以及构成：
 
-![image-20220402162550386](https://s2.loli.net/2022/04/02/dnJNfX2iKyLmpcC.png)
+![image-20220402162550386](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/187a7650c3484077.webp)
 
 Git 常用远程代码托管平台
 
@@ -121,13 +121,13 @@ git reset --hard 版本号
 
 Git 的切换版本，实际上是切换了 Head 指针，将 Head （代表当前所在版本指针）指向某一个具体的版本。
 
-![image-20220402151143631](https://s2.loli.net/2022/04/02/s4Vd9qCGUOegy81.png)
+![image-20220402151143631](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/dd058c11d76bf6d8.webp)
 
 ### Git 分支操作
 
 在 Git 中，版本控制过程时，同时推进多个任务，为每个任务，我们就可以创建每个任务的单独分支。使用分支意味着程序员可以把自己的工作从开发主线上分离开来，开发自己分支的时候，不会影响主线分支的运行。
 
-![image-20220402155012687](https://s2.loli.net/2022/04/02/Bamg784EKAL1GQV.png)
+![image-20220402155012687](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/aa7e6838333a7296.webp)
 
 创建分支可以支持同时并行推进多个功能开发，提高开发效率。 各个分支在开发过程中，如果某一个分支开发失败，不会对其他分支有任何影响。失败的分支删除重新开始即可。
 
@@ -161,7 +161,7 @@ git checkout -b 分支名 #创建一个不存在的分支并且切换到该分�
 
 #### 创建分支和切换分支
 
-![image-20220402160020001](https://s2.loli.net/2022/04/02/GBalEv83V1A7gI5.png)
+![image-20220402160020001](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/83f85702fbdd1263.webp)
 
 ### Git 团队协作
 
@@ -169,7 +169,7 @@ Git 被创建的初衷之一就是为了适应团队协作开发。
 
 团队内协作的流程如下：
 
-![image-20220402160110946](https://s2.loli.net/2022/04/02/P4SbxrXfdTLk8gp.png)
+![image-20220402160110946](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/bf5dac1b469e532b.webp)
 
 在团队协作中，通常约定的规范，只允许以下七种 commit 的标识：
 
@@ -199,7 +199,7 @@ git clone 远程地址 #将远程仓库的内容克隆到本地
 git pull 远程库地址别名 远程分支名 #将远程仓库对于分支最新内容拉下来后与当前本地分支直接合并
 ```
 
-![image-20220409120623531](https://s2.loli.net/2022/04/09/wxlDpoYkXFym6EU.png)
+![image-20220409120623531](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3200f901d187e1fe.webp)
 
 ## 四、常用操作
 
@@ -216,11 +216,11 @@ git pull 远程库地址别名 远程分支名 #将远程仓库对于分支最�
 
 merge 的操作示意：
 
-![image-20220402164921787](https://s2.loli.net/2022/04/02/FJWjTd2vk5Dq74l.png)
+![image-20220402164921787](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/86e3e913c8843139.webp)
 
 rebase 的操作示意：
 
-![image-20220402164948951](https://s2.loli.net/2022/04/02/NPJLFeZh7j2bEH6.png)
+![image-20220402164948951](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7e4c6a176c709bf4.webp)
 
 ### Git 合并多次 commit
 

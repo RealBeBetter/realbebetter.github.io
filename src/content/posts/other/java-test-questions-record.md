@@ -117,7 +117,7 @@ HTTP规范中的常用方法：GET（获取文档）、POST（发送数据）、
 
 个人做题时候，心路历程是：语义分析应该是程序员干的事，而不是机器应该做的事。然后我查资料，发现编译程序的工作流程，通常有五个阶段，如下图所示：
 
-![image-20210916224808809](https://s2.loli.net/2022/04/01/DX5UE1NoRfdcPY3.png)
+![image-20210916224808809](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/07fec2fbd698a1cc.webp)
 
 题目可能还是有问题，先记下这张图吧。
 
@@ -162,7 +162,7 @@ finalize：是垃圾回收器操作的运行机制中的一部分，进行垃圾
 所有的类的子类访问
 ```
 
-![image-20220401150914347](https://s2.loli.net/2022/04/01/kVwXjF4LGIvPxfd.png)
+![image-20220401150914347](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6a4bfa7cb47cc76b.webp)
 
 - jdk1.8版本之前的前提下，接口和抽象类描述正确的有（ ）
 

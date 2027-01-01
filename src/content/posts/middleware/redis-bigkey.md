@@ -12,13 +12,13 @@ BigKey 需要解决，根源就在于 BigKey 会带来的问题。
 
 **占用内存**
 因为 Redis 数据结构的底层数据结构，大 Key 会占用更多的内存空间，造成更大的内存消耗。
-![无标题3.png](https://img-blog.csdnimg.cn/img_convert/cab054adb3a10d9cf3d64b2c95732709.png)
+![无标题3.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/639b2947cc17e0fb.webp)
 **单线程模型**
 因为 Redis 的通信依赖于 Socket 连接，Redis 将服务器对 Socket 的操作抽象为**文件事件**，服务端与客户端的通信会产生文件事件。
 Redis 通过单线程，并通过 I/O 多路复用来处理来自客户端的多个连接请求，当产生连接后，将 Socket 放入队列，并通过**事件分派器**来选择相应的处理程序。服务端通过监听这些事件，并完成相应的处理。
 Redis 基于**反应器模型（Reactor Pattern）**开发了网络事件处理器，并称之为文件事件处理器。文件事件处理器使用** I/O 多路复用**来同时监听多个 Socket 套接字，并根据不同的套接字所执行的任务选择相应的事件处理器。被监听的套接字准备好执行连接应答（accept）、读取（read）、写入（write）、关闭（close）等操作，与操作相关的文件事件就会产生，这时文件事件处理器就会调用套接字之前关联好的事件处理器来处理这些事件。
 I/O 多路复用监听多个套接字，并向文件事件分派器分派产生事件的套接字。如果有多个文件事件，I/O 多路复用程序会将所有产生事件的套接字放到一个队列里，并通过有序、同步、一次一个套接字的方式向文件事件分派器传送套接字。当上一个套接字的事件被处理完毕后，I/O 多路复用才会向文件分派器传送下一个套接字。文件事件分派器接受到 I/O 多路复用程序分派的套接字后，根据套接字类型选择相应的事件处理器。服务器根据套接字类型的不同，关联不同的事件处理器，即发生某事件后，该执行哪些操作。
-![无标题1.png](https://img-blog.csdnimg.cn/img_convert/1af9b1882621a77b03b35d2c64a0bfa1.png)
+![无标题1.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3c910d2e46dc4ce6.webp)
 
 1. 客户端连接请求交由 I/O 多路复用程序进行处理；
 2. 将 Socket 操作抽象为文件事件，放入 Socket 队列；
@@ -37,7 +37,7 @@ I/O 多路复用监听多个套接字，并向文件事件分派器分派产生�
 docker exec -it redis redis-cli -p 6379 --bigkeys
 ```
 
-![image.png](https://img-blog.csdnimg.cn/img_convert/52d86e94c40456b6b903184b9352252f.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/88990eda64c858d2.webp)
 如果说存在大 Key ，我们可以得到：
 
 ```shell
@@ -110,7 +110,7 @@ Debug Object 命令是一个调试命令，它不应被客户端所使用。当 
 2. 在机器上使用 save 指令获得 RDB 文件；
 3. 使用工具分析 RDB 文件。
 
-![image.png](https://img-blog.csdnimg.cn/img_convert/cf2aaa7d2076d83ba0e516503c872b2a.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/058b43ca118364f6.webp)
 事实上到这一步，只是解决了 BigKey 的排查问题。但是真正需要解决大 Key ，要依赖一些其他的手段。
 
 ### BigKey解决/减少内存占用

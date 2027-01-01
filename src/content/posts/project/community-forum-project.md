@@ -26,11 +26,11 @@ description: "仿照牛客网的社区论坛，包括页面以及后端开发、
 
 使用Spring Initializr工具初始化项目，名称的处理相关如下：
 
-![image-20220406140233442](https://s2.loli.net/2022/04/09/Nfw5QxWaC476XJz.png)
+![image-20220406140233442](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b84510b587d5f7e2.webp)
 
 需要事先导入的依赖有：
 
-![image-20210916161128193](https://s2.loli.net/2022/04/09/ycFMNUxSdRmetgs.png)
+![image-20210916161128193](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7ac2e3a8748746a7.webp)
 
 之后需要在依赖中手动导入 AOP 依赖，AspectJ依赖包。
 
@@ -120,7 +120,7 @@ public void testSimpleDateFormat() {
 > 错误点一：使用Junit的时候，提示**junit-vintage**错误，经排查发现是test注解导包错误，导致无法使用test。正确的导包应该使用 `import org.junit.Test;` 下的包。
 >
 > 错误点二：Spring Boot启动的时候报找不到类XXX。这个是因为环境配置的问题，在Spring Boot初始化创建项目的时候，更改了目录会导致配置的类层级关系发生改变无法找到。解决方式：删除不必要的启动配置类，最后使用正确的启动类路径。
-> ![image-20211104153354871](https://s2.loli.net/2022/04/09/JeKUmSN2hPoj5I4.png)
+> ![image-20211104153354871](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1320f46c3ebda87c.webp)
 
 Spring 的主要作用以及配置过程：
 
@@ -175,11 +175,11 @@ public void http(HttpServletRequest request, HttpServletResponse response)  {
 
 三层架构包括表现层、业务层、数据访问层。
 
-![image-20211104204642333](https://s2.loli.net/2022/04/09/CPWkRyo4fVt3jGn.png)
+![image-20211104204642333](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3db04508b00f196f.webp)
 
 MVC主要负责的是表现层的工作，MVC一共包括Model模型层、View视图层、Controller控制层。在三层架构中负责表现层的工作，MVC的核心组件是前端控制器 DispatcherServlet 。前端控制器在整个前端的业务中主要是为了解决以下步骤中的一些问题：
 
-![image-20210911214330685](https://s2.loli.net/2022/04/09/aF8qGX9iwupzZOn.png)
+![image-20210911214330685](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/929b368c496a9d76.webp)
 
 > 参考文档：[Web on Servlet Stack (spring.io)](https://docs.spring.io/spring-framework/docs/current/reference/html/web.html)
 
@@ -187,7 +187,7 @@ MVC主要负责的是表现层的工作，MVC一共包括Model模型层、View�
 
 在开发中，如果想要给浏览器返回一个动态的网页，要使用模板引擎来完成这件事。模板引擎的作用主要是生成动态的HTML文件。最常见常用的就是ThymeLeaf模板引擎，优点在于倡导自然模板，即使用HTML文件为模板。它常用的语法包括：标准表达式、判断与循环（主要是循环判断集合元素）、模板的布局（主要包括如何复用网页中相同的部分的页面）。
 
-![image-20211104210343457](https://s2.loli.net/2022/04/09/l9H1a5qXxeRAJvB.png)
+![image-20211104210343457](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4989c9bd57f1b8b3.webp)
 
 > 参考文档：[Thymeleaf](https://www.thymeleaf.org/)、[Thymeleaf入门到吃灰 - 鞋破露脚尖儿 - 博客园 (cnblogs.com)](https://www.cnblogs.com/msi-chen/p/10974009.html)
 
@@ -265,9 +265,9 @@ public String saveStudent(String name, int age) {
 
 运行结果：
 
-![image-20211105184348906](https://s2.loli.net/2022/04/09/Hxsan4vbJWSyCPi.png)
+![image-20211105184348906](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f18152bb80f1b5b8.webp)
 
-![image-20211105184424999](https://s2.loli.net/2022/04/09/LfateQJs1k9i847.png)
+![image-20211105184424999](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/24c5a8feaf065f45.webp)
 
 以上的过程，就代表了MVC对于POST请求处理的一个过程。
 
@@ -308,7 +308,7 @@ public ModelAndView getTeacher() {
 
 根据两者相结合，请求 http://localhost:8080/community/Hello/teacher 应该返回的是 name 和 age 的数据。
 
-![image-20211105190446434](https://s2.loli.net/2022/04/09/t7McdkDPlxvNaXe.png)
+![image-20211105190446434](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/8a33893ace2d20cd.webp)
 
 此外，还有另外一种响应的方式。这个方式直接返回一个页面，不使用 ModelAndView，而是在参数列表中使用 Model 对象，将 Model 对象传入，向 Model 中添加数据，最后返回的 String 就是一个网页的页面文件。
 
@@ -327,7 +327,7 @@ public String getSchool(Model model) {
 
 编译之后，请求路径 http://localhost:8080/community/Hello/school ，运行的结果：
 
-![image-20211105191805887](https://s2.loli.net/2022/04/09/4xZNH9hlsGDQwXB.png)
+![image-20211105191805887](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9cb10b3b6d2ea969.webp)
 
 **响应 JSON 请求数据**
 
@@ -349,7 +349,7 @@ public Map<String, Object> getEmp() {
 
 编译之后，请求 http://localhost:8080/community/Hello/emp 之后，可以得到 JSON 字符串的结果：
 
-![image-20211105192857577](https://s2.loli.net/2022/04/09/lFxaH1TPjsMJCmy.png)
+![image-20211105192857577](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7dd8ed7941b51c69.webp)
 
 这样就成功返回了一个 JSON 格式的字符串。但是这个字符串中，仅有一个对象。要返回多个对象，返回值应该设置为一个 List 集合，这样就可以返回多个对象。
 
@@ -376,7 +376,7 @@ public List<Map<String, Object>> getEmps() {
 
 运行结果：
 
-![image-20211105193623242](https://s2.loli.net/2022/04/09/IMwiutXyqFVxz7C.png)
+![image-20211105193623242](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/dea6b0cc7a380b34.webp)
 
 > 浏览器向服务器传参有两种方式，一是在通过get请求，在路径后加问号携带参数，如/xxx?id=1。另一种是通过post请求，在request请求体中携带表单中的参数，这种参数在路径上是看不到的。这两种方式所传的参数，在服务端都可以通过request.getParameter(参数名)这样的方式来获取。而@RequestParam注解，就相当于是request.getParameter()，是从request对象中获取参数的。有时，我们也愿意利用请求路径本身来传参，即将参数拼到路径里，如/xxx/1，这里的1就是参数，那么在解析路径的时候，也是能获取到这个参数的。而@PathVarible就是解析路径，从中获得对应级次的参数。
 >
@@ -555,7 +555,7 @@ public void testSelectUser() {
 
 利用 Git 将代码推送到代码托管平台，对代码进行版本控制以及代码备份。
 
-![image-20211113030621856](https://s2.loli.net/2022/04/09/wxlDpoYkXFym6EU.png)
+![image-20211113030621856](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3200f901d187e1fe.webp)
 
 `git` 操作之后，使用 `git init` 初始化 git 仓库。 `git add ... `命令添加文件，使用通配符匹配文件名。`git commit -m '...'`  将文件提交到仓库中。
 
@@ -565,15 +565,15 @@ public void testSelectUser() {
 
 ① 选择项目中的 VCS 选项，创建 Git 仓库：
 
-![image-20211113204333814](https://s2.loli.net/2022/04/09/APjsgz7DfUQdOTH.png)
+![image-20211113204333814](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ac74b9af873898b0.webp)
 
 ②创建 Git 仓库之后，菜单栏就会将 VCS 更改为 Git ，之后选择 Git 中的选项 Commit ：
 
-![image-20211113204542096](https://s2.loli.net/2022/04/09/ZKbqaQouJIG3Fpt.png)
+![image-20211113204542096](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9319f4815611bbd6.webp)
 
 ③选中需要提交的代码文件，一般包括： Java 代码文件、配置文件；选择完毕文件之后直接点击 Commit 即可。
 
-![image-20211113204919595](https://s2.loli.net/2022/04/09/FuMrXtDjVmhogO1.png)
+![image-20211113204919595](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d1eebbae00126682.webp)
 
 ④上面的步骤完成之后就相当于提交到了本地仓库，之后我们使用 push 功能将本地仓库的代码推送到远程仓库。
 
@@ -583,17 +583,17 @@ public void testSelectUser() {
 > https://gitee.com/realBeBetter/community.git
 > ```
 
-![image-20211113205400864](https://s2.loli.net/2022/04/09/lvZL1iQAMDG7PWH.png)
+![image-20211113205400864](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/246c7776f8e69554.webp)
 
 ⑤定义远程仓库，第一次提交，没有选择远程的仓库，所以需要定义远程仓库：
 
-![image-20211113205509501](https://s2.loli.net/2022/04/09/L62n1oIOVTKefsE.png)
+![image-20211113205509501](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ffc0102221257c52.webp)
 
 URL 填写之前的仓库地址即可，Name 选择默认的 origin 即可。
 
 ⑥ 推送选中的代码文件：
 
-![image-20211113205654143](https://s2.loli.net/2022/04/09/vLQpZufickw6X21.png)
+![image-20211113205654143](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/eff566d14234652d.webp)
 
 ⑦ 选择推送之后，如果初次使用会提示登录账号密码，填写完毕之后等待提交就可以了。
 
@@ -629,7 +629,7 @@ CREATE TABLE `discuss_post` (
 
 `score` 字段用来存储帖子的分数，标注帖子的热度质量等评判因素，给帖子进行排名（暂时用不上）。
 
-![image-20211108235130420](https://s2.loli.net/2022/04/09/BNTd3chRx9qs74f.png)
+![image-20211108235130420](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/fee6dc32437ddda7.webp)
 
 需要根据上述流程完成一次请求的处理。首页中的数据处理，首先解决用户以及帖子的相关信息处理。
 
@@ -650,7 +650,7 @@ th:src="@{../static/js/global.js}"
 
 > 如果 ThymeLeaf 的表达式中发生报错，修改表达式检查即可。
 >
-> ![image-20211113002558290](https://s2.loli.net/2022/04/09/LF4oe8uaEvrOfIk.png)
+> ![image-20211113002558290](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/eed2e0465af88c5c.webp)
 
 **后端处理**
 
@@ -884,13 +884,13 @@ public String getIndexPage(Model model, Page page) {
 
 服务端断点调试技巧：在程序中打断点，Debug 启动服务之后，查看值的状态，调查错误信息。
 
-![image-20211113021945486](https://s2.loli.net/2022/04/09/xFThXeCcKWHdMtq.png)
+![image-20211113021945486](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9f4db129f3bb7a66.webp)
 
 客户端断点调试技巧：在前端代码中打断点，之后使用浏览器的开发工具进行调试。
 
 设置日志级别，并将日志输出到不同的终端：
 
-> Spring Boot内置的日志：[Chapter 2: Architecture (qos.ch)](http://logback.qos.ch/manual/architecture.html)
+> Spring Boot内置的日志：[Chapter 2: Architecture (qos.ch)](https://logback.qos.ch/manual/architecture.html)
 >
 > ```java
 > package org.slf4j; 
@@ -956,17 +956,17 @@ logging:
 
 找到自己使用邮箱客户端提供的 SMTP 服务，打开服务即可。
 
-![image-20211113210858256](https://s2.loli.net/2022/04/09/15HQr6UwtuVxDJo.png)
+![image-20211113210858256](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/57702caba74d9db0.webp)
 
 打开服务之后，一般会有一个授权码，之后会使用到：`nkphtzkshprpdidj`
 
-![image-20211113211343248](https://s2.loli.net/2022/04/09/tckzGO5aPhdLgfM.png)
+![image-20211113211343248](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e0f6a8e83586b356.webp)
 
 二、Spring Mail：导入 jar 包，设置邮箱参数，使用 JavaMailSender 发送邮件
 
 添加 JavaMailSender 服务的 jar 包：
 
-![image-20211113211746285](https://s2.loli.net/2022/04/09/J1mMcoQFSlXW3aI.png)
+![image-20211113211746285](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ab889c2332e5fdb9.webp)
 
 ```xml
 <dependency>
@@ -1272,7 +1272,7 @@ public String setCookie(HttpServletResponse response) {
 
 启动项目，输入目标 URL，可以在浏览器的客户端的开发工具看到 Cookie 的相关信息：
 
-![image-20211115204234980](https://s2.loli.net/2022/04/09/1YkgXqGvEaR7UPD.png)
+![image-20211115204234980](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/5f824da8a5a44f7d.webp)
 
 对于 Cookie 的使用，可以通过 `@CookieValue` 来获取目标的 Cookie 对象：
 
@@ -1287,7 +1287,7 @@ public String getCookie(@CookieValue("Code") String code) {
 
 点击目标链接，可以看到浏览器的信息状态：
 
-![image-20211115204700902](https://s2.loli.net/2022/04/09/QnRDOFLKdja2bl9.png)
+![image-20211115204700902](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4909ffe7d76f0d53.webp)
 
 **Session**
 
@@ -1307,7 +1307,7 @@ public String setSession(HttpSession session) {
 
 运行的时候访问特定的 URL 路径，查看网络，可以发现 SessionID 的一些信息：
 
-![image-20211115230830247](https://s2.loli.net/2022/04/09/1vkcTixXLFnbzt3.png)
+![image-20211115230830247](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0c2440fd437f84fc.webp)
 
 使用的时候只需要通过 session 对象调用相对应的 get 方法即可。
 
@@ -1323,7 +1323,7 @@ public String getSession(HttpSession session) {
 
 运行的结果可以看到：
 
-![image-20211115230941751](https://s2.loli.net/2022/04/09/no5HQztcWNrXi3V.png)
+![image-20211115230941751](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/78b6dfa3dec04977.webp)
 
 运行之后可以看到相同的 `JSessionID` 字段值，控制台也相应输出 session 对应的 key-value 值。
 
@@ -1331,7 +1331,7 @@ public String getSession(HttpSession session) {
 
 如果在分布式环境中使用 Session 来管理会话，那么由于多服务器的存在，使用 Nginx 等负载均衡组件可能造成下次请求的服务器与第一次请求的服务器不一致，导致无法访问到第一次的 Session ，造成无法管理 Session 。
 
-![image-20211115232856805](https://s2.loli.net/2022/04/09/VObgtyRwcl3mJXF.png)
+![image-20211115232856805](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e94864c285aff037.webp)
 
 解决方法一：粘性 Session 。指的是在负载均衡中，将第一次分配的服务器和客户端绑定。之后的连接中的步骤，所有的请求都由这台服务器管理。这样带来的问题：① 无法真正实现在某一时间点上的负载均衡，导致负载均衡的效果下降；② 如果在提供服务的时候该服务器发生故障，那么后续的服务将无法再提供，分布式作用下降。
 
@@ -1339,11 +1339,11 @@ public String getSession(HttpSession session) {
 
 解决方法三：共享 Session。额外部署一台服务器来存储 Session，当其他服务器要获取 Session 的时候，都向这台 Session 服务器获取 Session 数据。这样的弊端也很明显：① 整体的容错率下降，如果 Session 服务器出现问题，最终会导致所有服务不可用； ② 所有的 Session 都在一台服务器上，也会造成性能瓶颈，违背了分布式设计的初衷。
 
-![image-20211115234039260](https://s2.loli.net/2022/04/09/al4cmFvHzMDXtC6.png)
+![image-20211115234039260](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/5572bd3a792ec116.webp)
 
 最终解决办法：尽量使用 Cookie 来存储会话数据；如果存在敏感数据不方便存储在 Cookie 中，可以存储在 Redis 等非关系型数据库中。这样做的好处有：① 不需要在服务器之间进行 Session 的同步，只需要在 Redis 集群中进行即可； ② 本身 Redis 的访问速度比较快，不会造成性能瓶颈；③ 方便进行 Session 的管理。
 
-![image-20211115234607042](https://s2.loli.net/2022/04/09/lzYRsc6WLCmjt3M.png)
+![image-20211115234607042](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/be0da66647a37f8d.webp)
 
 ## 生成验证码
 
@@ -1630,7 +1630,7 @@ public void addInterceptors(InterceptorRegistry registry) {
 
 在项目中，拦截器所应当实现的作用就是拦截未登录用户的一些越权请求，将请求转向注册/登录页面。
 
-![image-20211118225329530](https://s2.loli.net/2022/04/09/q5GYEpzwcJgRhXK.png)
+![image-20211118225329530](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4c692868c5893796.webp)
 
 首先实现一个拦截器：
 
@@ -2085,7 +2085,7 @@ public @interface LoginRequired {
 
 过滤敏感词我们使用前缀树这样的数据结构来实现。这种树的特点是根节点不存储信息，其他每个节点只存储一个字符。遍历的时候从根节点开始，往下遍历其他的所有节点，判断是否匹配。每次遍历到末尾节点表示符合预设的敏感词，于是将词汇进行替换。整个过程需要用到三个指针，第一个指向前缀树，第二个指向匹配的子串开头处，第三个指向匹配的子串末尾处。每次匹配完成就将后两个指针下移，然后将第一个指针移动至根节点。
 
-![image-20211127161122000](https://s2.loli.net/2022/04/09/XoEhu7O5UkHTJPZ.png)
+![image-20211127161122000](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2f8c59f26a80d6c4.webp)
 
 敏感词过滤器在实现的时候需要定义前缀树，之后根据预设的敏感词初始化前缀树，最后使用匹配算法将敏感词替换返回。
 
@@ -2496,7 +2496,7 @@ public String getDiscussPost(@PathVariable("discussPostId") int id, Model model,
   - Repeatable Read：可重复读
   - Serializable：串行化
 
-![image-20211202205832096](https://s2.loli.net/2022/04/09/8hvFnJR6IzgkcWM.png)
+![image-20211202205832096](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/df6708499e6ce5ac.webp)
 
 隔离级别的实现方式：
 
@@ -2758,7 +2758,7 @@ public String getDiscussPost(@PathVariable("discussPostId") int id, Model model,
 
 首先， Comment 分为两种类型，一种是对于帖子的直接评论，我们直接称之为评论；另一种，对于帖子的评论的回复，我们称为回复。创建一个 VOList 最终用于显示层中，List 中使用 Map 存储 Comment 对象中需要显示的数据。
 
-![image-20211205171140915](https://s2.loli.net/2022/04/09/i1DgbqhcyI7j2TL.png)
+![image-20211205171140915](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/66c09adc6f6be6db.webp)
 
 一条评论包含的部分如图所示。其中，一条评论下可能包含多条回复，直接回复层主的帖子没有显示回复层级关系，回复其他用户则会显示回复逻辑关系。首先查询所有的评论（根据评论类型 Entity_Type 可以指定查询到的是帖子的评论） Comment 用 List 进行保存，然后遍历其中的 Comment ，之后根据评论的 ID （Entity_Id）和 Comment 的类型（指定为评论的回复，即“回复”）查询出这条评论对应有哪些回复，存放在一个 `List<Comment>` 对象中（这里的查询是一对多的查询，一条评论对应多个回复，是具有层级关系的，但是考虑到设计的复杂性以及效率，在 Comment 数据表中存储有冗余字段用来表示 Comment 的类型以及回复的对象等）。再指定一个 `List<Map>` 对象，查询回复对象中是否存在有效的 Target_Id 可以得知是否需要显示 “回复” 字样。根据 Map 对象，可以很轻松利用 Thymeleaf 从 Map 对象中取值渲染。
 
@@ -3429,11 +3429,11 @@ public class ExceptionAdvice {
 
 之前的记录日志，分为两种：① 直接在各个类中添加 Logger 对象，然后记录 Exception 级别的日志； ② 使用拦截器对所有的请求进行拦截，然后使用 Logger 进行日志记录。第一种方式比较繁琐，而且高耦合；第二种方式仅限针对 Controller 中的方法，并没有对 Service 以及 DAO 进行覆盖。所以使用 AOP 对于业务层代码进行切面，集成日志，分割了业务层代码和系统级功能代码是一种合适的解决方案。
 
-![image-20211207175157859](https://s2.loli.net/2022/04/09/rLPvtef3IG98Wzq.png)
+![image-20211207175157859](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c75302132341e6c0.webp)
 
 AOP 的术语简介：
 
-![image-20211207175417905](https://s2.loli.net/2022/04/09/PFovXLZ53NDde6V.png)
+![image-20211207175417905](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3f6bbd6408818d49.webp)
 
 AOP 的实现方式分为两种：
 
@@ -3711,9 +3711,9 @@ like:entity:entityType:entityId -> set(userId)
 
 点赞的功能一共涵盖三处：对帖子进行点赞，对评论进行点赞，对评论的回复进行点赞。
 
-![image-20211209233832086](https://s2.loli.net/2022/04/09/PwHLdem7NMfOkVc.png)
+![image-20211209233832086](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/99a0ec9e4eea4fb5.webp)
 
-![image-20211209233853389](https://s2.loli.net/2022/04/09/etWDsr9iQURunXF.png)
+![image-20211209233853389](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/99dbb7571e6667a2.webp)
 
 在点赞的时候，我们需要知道点赞的目标对象、点赞的状态、点赞的数量。
 
@@ -3977,7 +3977,7 @@ setInterval(refresh_kaptcha, 120000);
 
 
 
-![image-20211211134320386](https://s2.loli.net/2022/04/09/5XREPFUDxy2YnA1.png)
+![image-20211211134320386](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2f4e3e2f7f7d541c.webp)
 
 
 
@@ -3999,7 +3999,7 @@ Kafka 主要被用来充当消息队列，可以处理 TB 级别的数据量。�
 
 下载完成之后，对压缩文件进行解压缩处理。
 
-![image-20211211141157162](https://s2.loli.net/2022/04/09/gOa4LnJ7AEZN5yp.png)
+![image-20211211141157162](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/8ccb5639a772fa8f.webp)
 
 打开 config 目录下的 zookeeper.properties 文件以及 server.properties 文件，分别修改其中的属性：
 
@@ -4016,7 +4016,7 @@ log.dirs=D:/Java/IdeaProjects/community/log/kafka-logs
 bin\windows\zookeeper-server-start.bat config\zookeeper.properties
 ```
 
-![image-20211211142356677](https://s2.loli.net/2022/04/09/K5Yu1FTwljoyQkW.png)
+![image-20211211142356677](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/188ce5e2cc38dd1f.webp)
 
 启动完成会有相应的提示。
 
@@ -4028,7 +4028,7 @@ bin\windows\zookeeper-server-start.bat config\zookeeper.properties
 bin\windows\kafka-server-start.bat config\server.properties
 ```
 
-![image-20211211143753597](https://s2.loli.net/2022/04/09/jC6EKqrSu5xbTLw.png)
+![image-20211211143753597](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1429b255d0793261.webp)
 
 之后再启动一个 cmd 窗口，进入 Kafka 安装目录下的 \bin\windows 目录，输入
 
@@ -4040,7 +4040,7 @@ kafka-topics.bat --create --bootstrap-server localhost:9092 --replication-factor
 
 创建一个名为 test 的主题，之后可以使用 `--list` 命令指定查看哪一台机器上的主题。
 
-![image-20211211144551581](https://s2.loli.net/2022/04/09/iorw8UhqpsnQmS7.png)
+![image-20211211144551581](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/81134085ed47066d.webp)
 
 创建主题，就相当于创建了一个消息队列。此时我们就可以向这个 test 的主题中发送生产者消息了。发送消息使用指令：
 
@@ -4050,7 +4050,7 @@ kafka-console-producer.bat --broker-list localhost:9092 --topic test
 
 之后会出现 `>` 符号，我们直接输入需要发送的消息即可：
 
-![image-20211211145003316](https://s2.loli.net/2022/04/09/iLPFQqBnI2zas3p.png)
+![image-20211211145003316](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9a123138f46663e8.webp)
 
 消息队列中的消息要想消费，也需要相应的操作，我们再启动一个窗口，输入指令消费消息队列中的消息：
 
@@ -4058,11 +4058,11 @@ kafka-console-producer.bat --broker-list localhost:9092 --topic test
 kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic test --from-beginning
 ```
 
-![image-20211211145219213](https://s2.loli.net/2022/04/09/kTZOoMwDFrRYdn4.png)
+![image-20211211145219213](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3eeaf8e48528968c.webp)
 
 在此之后，我们在生产者中输入新的消息，消费者窗口就能同步查看到同样的消息。测试发现，目前只能直接发送英文消息，输入中文会造成编码错误，源于 GBK 字符集与 Unicode 字符集之间的转换问题。
 
-![image-20211211145515643](https://s2.loli.net/2022/04/09/D7eEpdkFz9svAjg.png)
+![image-20211211145515643](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/af08ccb18e22ce09.webp)
 
 > 其中出现问题， zk 启动报错： Unexpected exception exiting abnormally java.io.eofexception 。解决方法：找到 zoo.conf 中配置的 dataDir 和 dataLogDir 路径，然后删除两个文件夹下的 version -2 文件夹，重新启动即可。
 
@@ -4174,7 +4174,7 @@ class KafkaConsumer {
 
 最后运行结果：
 
-![image-20211211160746479](https://s2.loli.net/2022/04/09/ufcGLAgRrkDWUKO.png)
+![image-20211211160746479](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/efab7203d8550c63.webp)
 
 ## 发送系统通知
 
@@ -4189,11 +4189,11 @@ class KafkaConsumer {
 
 在整个项目中，对于自己发布的帖子、评论、回复等，收到点赞或回复，系统会给用户发送通知，提醒被其他用户点赞；包括用户新增粉丝，系统同样会发送通知，我们使用 Kafka 来完成系统通知整个模块。
 
-![image-20211211161235214](https://s2.loli.net/2022/04/09/hRbrOZF1WBUQHYP.png)
+![image-20211211161235214](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e5fc6257bd74ff1a.webp)
 
 系统通知的形式比较相似，我们直接利用一个方法将所有类型的通知全部抽象起来。
 
-![image-20211211163640619](https://s2.loli.net/2022/04/09/diYvGM8enAog2fm.png)
+![image-20211211163640619](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/70f3185aeeb6bd9c.webp)
 
 分为三种类型的通知：评论、点赞、关注。我们利用不同的 Topic 处理不同的通知消息。
 
@@ -4247,7 +4247,7 @@ path.logs: D:\Java\IdeaProjects\community\log\Elaticsearch-6.4.3\logs
 
 ES 在启动的时候，默认申请 1G 的内存空间，我们可以指定分配的内存大小，打开 config 目录下的 jvm.options 文件，修改其中的参数：
 
-![image-20211212172323364](https://s2.loli.net/2022/04/09/rjkmCvHwpJZUPDF.png)
+![image-20211212172323364](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/35bfa7f0462fcfbc.webp)
 
 第一个调整的是初始内存，第二个调整的是最大内存。分别调小一点就可以。
 
@@ -4259,11 +4259,11 @@ ES 在启动的时候，默认申请 1G 的内存空间，我们可以指定分�
 
 下载之后，将文件解压缩到 ES 安装目录的 plugins 目录中，在此新建一个 ik 文件夹，解压缩至此即可。注意需要新建一个文件夹，之后再将插件解压缩，否则会出现错误。
 
-![image-20211212173106461](https://s2.loli.net/2022/04/09/ZQbB6juhz4VCacF.png)
+![image-20211212173106461](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/5173a035e1a0fbbe.webp)
 
 IK 分词插件是根据 config 目录下的 dic 词典文件进行分词操作的，但是因为新词语的出现，原有的词典并不一定能满足所有需要。用户可以在 config 目录下的 IKAnalyzer.cfg.xml 文件中自己配置一些新的词语。
 
-![image-20211212173359772](https://s2.loli.net/2022/04/09/UZTRPmy6rHaeNLC.png)
+![image-20211212173359772](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9cb5cf7c9cbbcf4b.webp)
 
 之后，我们需要安装 postman 软件，使用 postman 软件对其中的一些功能进行测试。
 
@@ -4278,17 +4278,17 @@ IK 分词插件是根据 config 目录下的 dic 词典文件进行分词操作�
 
 查找原因得知，错误发生的原因是 jdk 版本过高，导致 ElasticSearch 不兼容。之后重新装上 JDK 11，配置好新的 Java 环境变量，重新启动 ES ，最后启动成功。
 
-![image-20211213161924334](https://s2.loli.net/2022/04/09/2zrwgDmoqlNvaP8.png)
+![image-20211213161924334](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/39cd65fa0e37d590.webp)
 
 启动成功的运行状态：
 
-![image-20211213162004956](https://s2.loli.net/2022/04/09/lhM6Fasp3yWnqvk.png)
+![image-20211213162004956](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6ae6e4158726adb4.webp)
 
 可以从中看到，ES 默认占用端口 9200 。
 
 由于已经调整 ES 占用内存为默认的 1G 内存，打开任务管理器可以看到非常高的内存占用。
 
-![image-20211213162907391](https://s2.loli.net/2022/04/09/xaULWRGEiwdHVzT.png)
+![image-20211213162907391](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/167dc5b31dada3e7.webp)
 
 现在就可以直接使用命令行查看 ES 的一些状态了。
 
@@ -4302,7 +4302,7 @@ D:\Java\elasticsearch-6.4.3\bin>
 curl -X GET "localhost:9200/_cat/health?v"
 ```
 
-![image-20211213163302277](https://s2.loli.net/2022/04/09/OrpcjWhm74PEldi.png)
+![image-20211213163302277](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6fd3255187ccc944.webp)
 
 输入命令行查看 ES 的节点状态。
 
@@ -4310,7 +4310,7 @@ curl -X GET "localhost:9200/_cat/health?v"
 curl -X GET "localhost:9200/_cat/nodes?v"
 ```
 
-![image-20211213163413258](https://s2.loli.net/2022/04/09/xNyiX1BlLSqVOPe.png)
+![image-20211213163413258](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7bbc07172e94e1c3.webp)
 
 输入命令行查看 ES 的索引。
 
@@ -4320,7 +4320,7 @@ curl -X GET "localhost:9200/_cat/indices?v"
 
 这种状态表示没有索引存在。
 
-![image-20211213163542632](https://s2.loli.net/2022/04/09/yXAjkl1mCtbLPiW.png)
+![image-20211213163542632](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/272ef9a94f598178.webp)
 
 创建索引命令：
 
@@ -4330,11 +4330,11 @@ curl -X PUT "localhost:9200/test"
 
 表示在 localhost:9200 这台机器上创建一个名为 test 的索引。
 
-![image-20211213163740799](https://s2.loli.net/2022/04/09/dMci7DUytn5kjoJ.png)
+![image-20211213163740799](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/5ca9c618eb778c7f.webp)
 
 再次输入命令查看索引，可以看到：
 
-![image-20211213163816659](https://s2.loli.net/2022/04/09/o7Tz2C4AZ3p5bPY.png)
+![image-20211213163816659](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/42f06010b8a160e2.webp)
 
 输入指令删除索引。
 
@@ -4344,23 +4344,23 @@ curl -X DELETE "localhost:9200/test"
 
 再次查询就不存在 test 索引了。
 
-![image-20211213164019110](https://s2.loli.net/2022/04/09/kJygEAYhNoG5fQd.png)
+![image-20211213164019110](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/19d96287350f5309.webp)
 
 同样，我们可以利用 postman 发送不同的 web 请求，包括 GET 、PUT 、 DELETE 等。测试的方法以及结果与命令行的结果一样，只是测试流程会更加简单。
 
-![image-20211213164548612](https://s2.loli.net/2022/04/09/zh3NSTUOLwYFsqu.png)
+![image-20211213164548612](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/310a49be499593df.webp)
 
 发送创建索引的请求：
 
-![image-20211213164610664](https://s2.loli.net/2022/04/09/17BjxFP4Ncusa2q.png)
+![image-20211213164610664](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3e4693eddbce2843.webp)
 
 发送删除索引的请求：
 
-![image-20211213164637738](https://s2.loli.net/2022/04/09/gEfGpZjy3eb7LNr.png)
+![image-20211213164637738](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3722af7c0f938fc2.webp)
 
 我们现在需要往索引中插入数据，指定提交的路径之后，我们添加 JSON 格式的字符串即可。
 
-![image-20211213165159811](https://s2.loli.net/2022/04/09/BOgHQbVX1DpC4vr.png)
+![image-20211213165159811](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2e88abb14122352a.webp)
 
 PUT 请求的路径格式：【localhost:9200/test/_doc/1】端口号 / 索引名 / 类型 / ID ，之后我们在 Body 中添加 JSON 格式的字符串，添加完毕之后发送请求，可以得到：
 
@@ -4383,17 +4383,17 @@ PUT 请求的路径格式：【localhost:9200/test/_doc/1】端口号 / 索引�
 
 查询该数据，只需要将请求类型修改为 GET 即可，一样的请求路径，得到：
 
-![image-20211213165530241](https://s2.loli.net/2022/04/09/b5RarteQd8vk1El.png)
+![image-20211213165530241](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/fbb88fb6bdf46479.webp)
 
 删除数据与查询一致，只需要将请求方式修改为 DELETE 即可，返回的结果为删除操作成功与否的提示。
 
-![image-20211213165724240](https://s2.loli.net/2022/04/09/M5yFwfx1EhIZvlN.png)
+![image-20211213165724240](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/8a10a09ada9c909d.webp)
 
 至此，对于 ES 的操作，我们可以大致了解到步骤：创建索引，之后向索引中添加索引，并且针对这些索引中的内容进行增删改查。
 
 我们可以创建更多的 _doc 类型的数据，添加更多的文字信息。使用命令可以进行搜索指定关键字、指定位置（标题/内容）。
 
-![image-20211213171025573](https://s2.loli.net/2022/04/09/ZHy4lAmhrp7Ue5b.png)
+![image-20211213171025573](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3f19bc015412821b.webp)
 
 使用查询命令，可以查到标题中有关键字的数据：
 
@@ -4403,7 +4403,7 @@ localhost:9200/test/_search?q=title:互联网
 
 我们可以从查询结果中的 hits 列中看到命中的数据：
 
-![image-20211213170509108](https://s2.loli.net/2022/04/09/G6Vex4uiENjfOJI.png)
+![image-20211213170509108](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/beaae11ca5eb501c.webp)
 
 如果我们既要针对标题也要针对内容进行匹配，就需要更复杂的操作。在 Body 中提交 JSON 字符串数据，发送一些更加复杂的请求命令。
 
@@ -4641,7 +4641,7 @@ public class CommunityApplication {
 
 在 Java EE 体系以及 Spring 的体系中，过滤器、拦截器之间的关系如下：
 
-![image-20211217225852201](https://s2.loli.net/2022/04/09/mBckfKDqbA6UeZM.png)
+![image-20211217225852201](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/30004c1ddbf3d8ae.webp)
 
 在实际实现中， Spring Security 算是底层非常复杂的，因为涉及到的层面比较多。
 
@@ -4663,13 +4663,13 @@ Spring Security 一旦引入，即刻生效，会对整个系统的安全进行�
 
 弊端在于 A 组件与 B 组件之间不方便传数据，要想实现数据之间的传输，需要使用 Cookie 和 Session 的方式来完成组件之间的传参。
 
-![image-20211218142907712](https://s2.loli.net/2022/04/09/BJgRTGaKUxX6ZEt.png)
+![image-20211218142907712](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/124e451fe4b229fc.webp)
 
 转发：
 
 浏览器向服务器发出请求，最终请求完成需要 A 和 B 组件一起协作完成，那么 A 组件会向 B 组件发起调用，会造成组件之间的耦合。整个过程是在一个请求之间完成的，在组件之间传参很容易实现。
 
-![image-20211218143240196](https://s2.loli.net/2022/04/09/GQTntgYyvzw63pU.png)
+![image-20211218143240196](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a014afe4ea861148.webp)
 
 
 
@@ -4731,13 +4731,13 @@ String AUTHORITY_MODERATOR = "moderator";
 
 CSRF 攻击简单来说就是用户的 Cookie 被用户访问的其他网站窃取，造成 Cookie 中的 ticket 泄漏。其他用户使用 Cookie 来向服务器发起伪造请求，达到伪造请求获取用户信息的目的。
 
-![image-20211218154131203](https://s2.loli.net/2022/04/09/RvIqhVCTGywjuKf.png)
+![image-20211218154131203](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f7d46273eae0063e.webp)
 
 Security 的解决方案，是在返回 Cookie 的时候向 Cookie 中添加一个 Hidden 的 Token 字段，Cookie 被窃取可以获得 Ticket 但是无法获得 Token ，所以最终无法造成 CSRF 攻击。
 
 之前的配置中，在使用了 Security 进行了上述的配置之后，我们在一个带有表单的页面中，打开源代码可以看到 Security 针对 CSRF 攻击自动生成了一个隐藏的值，也就是 CSRF 令牌。
 
-![image-20211218155458038](https://s2.loli.net/2022/04/09/OEonG7ZRDxMIjmL.png)
+![image-20211218155458038](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f23c113da39203f0.webp)
 
 这样的处理方式是针对同步请求的，但是对于异步请求，我们还需要做更多的处理。
 
@@ -4757,11 +4757,11 @@ Security 的解决方案，是在返回 Cookie 的时候向 Cookie 中添加一�
 
 
 
-![image-20211218161037893](https://s2.loli.net/2022/04/09/anShgTMGR9UvBbx.png)
+![image-20211218161037893](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a74819656002bbef.webp)
 
 使用浏览器进行网络请求记录，查看 CSRF 令牌的传输，可以看到：
 
-![image-20211218163522776](https://s2.loli.net/2022/04/09/TAOt2KZ54YzdcE7.png)
+![image-20211218163522776](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7a3b2cb779c21110.webp)
 
 请求方式是异步请求，且可以看到 CSRF 令牌值。
 
@@ -5074,7 +5074,7 @@ public class DataController {
 
 
 
-![image-20211220134944821](https://s2.loli.net/2022/04/09/OJVUpKMdrxRbsHY.png)
+![image-20211220134944821](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9efdd297e52e74a7.webp)
 
 
 
@@ -5121,7 +5121,7 @@ redisTemplate.opsForSet().add(postScoreKey, discussionPostId);
 
 我们主要使用工具来完成网页转换成 image / pdf 的功能，使用的工具就是 wkhtmltopdf ，下载网址为：[wkhtmltopdf](https://wkhtmltopdf.org/downloads.html) 。下载完工具之后，我们进行安装即可。在安装的时候，我们需要记住安装的位置。我们届时需要调用的是安装目录下的 bin 目录中的两个程序。
 
-![image-20211220170050638](https://s2.loli.net/2022/04/09/HgUJw8ZyPpzo6jl.png)
+![image-20211220170050638](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e4d8a0da562cb0c4.webp)
 
 
 
@@ -5143,13 +5143,13 @@ redisTemplate.opsForSet().add(postScoreKey, discussionPostId);
 
 本地缓存与分布式缓存 Redis 的对比：
 
-![image-20211220181807924](https://s2.loli.net/2022/04/09/fjSsGTAxdctaeR4.png)
+![image-20211220181807924](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/04129b54a193d0c4.webp)
 
 本地缓存与 app 是存储在同一台服务器上的，由于没有服务器之间的请求应答，所以访问速度更快。但是分布式缓存可以处理多台服务器之间的缓存需求，使用上更加广泛。
 
 如果服务端部署了一级缓存与二级缓存，在使用上，一级缓存是要优先于二级缓存的。如果两次缓存访问均未命中目标数据，那么就要将请求打到数据库上。由于命中了数据库，那么新的数据应该更新到缓存中，更新的过程是需要先更新二级缓存，再更新一级缓存。
 
-![image-20211220182148160](https://s2.loli.net/2022/04/09/q6kECFOjWMTluYQ.png)
+![image-20211220182148160](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/5d917af1763dc7b8.webp)
 
 我们在项目中使用缓存，主要使用的是 Caffeine 来将查询到的热点帖子进行缓存，并不缓存新发布的帖子，而是发布按照热度排序的帖子。主要原因是新发布的帖子数据多变，实际使用比较少；而热度比较高的帖子在一段事件内都是比较稳定的，可以有效避免数据库频繁查询带来的性能开销。
 

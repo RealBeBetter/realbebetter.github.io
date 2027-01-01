@@ -10,15 +10,15 @@ description: "这种情况下，多个数组指向同一个地址值。"
 
 ### 单个数组内存分配图
 
-![image-20210424235050443](https://s2.loli.net/2022/04/06/wKWoyQ7qkVeEv2O.png)
+![image-20210424235050443](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9fb5ea50d679139a.webp)
 
 ### 多个数组内存分配图
 
-![image-20211018155323251](https://s2.loli.net/2022/04/06/8CZvwok5BdJUOKb.png)
+![image-20211018155323251](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7f8c1da56a5d8772.webp)
 
 ### 多个数组指向相同地址
 
-![image-20211018155340856](https://s2.loli.net/2022/04/06/fTlpwzcJYDFrS7H.png)
+![image-20211018155340856](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a699efddc2f4c256.webp)
 
 这种情况下，多个数组指向同一个地址值。
 
@@ -26,7 +26,7 @@ description: "这种情况下，多个数组指向同一个地址值。"
 
 ### 数组空指针异常
 
-![image-20210424235746162](https://s2.loli.net/2022/04/06/yOhXxHkI5GDdcQl.png)
+![image-20210424235746162](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9298b6e3bc72eab7.webp)
 
 如果数组被赋值为null，那么将找不到数组本身存放的堆内存地址。再次使用的时候会报错：空指针异常
 
@@ -281,7 +281,7 @@ public abstract class Animal {
 
 ### 包装类
 
-![image-20210406145151828](https://s2.loli.net/2022/04/06/1hQbc6XYZ3liowj.png)
+![image-20210406145151828](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/cf446d7b66809847.webp)
 
 基本数据类型使用虽然非常方便，但是没有对应的方法来操作这些数据。所以我们可以使用包装类将这些基本数据类型进行一定的封装，把基本类型的数据包装起来，这就是包装类。
 
@@ -289,7 +289,7 @@ public abstract class Animal {
 
 #### 装箱与拆箱
 
-![image-20210406150512203](https://s2.loli.net/2022/04/06/6JWcV72nRAgFfvl.png)
+![image-20210406150512203](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c35541b7d97bc4e8.webp)
 
 ### 修饰符
 
@@ -297,7 +297,7 @@ Java中的修饰符分为两大类：权限修饰符、状态修饰符
 
 #### 权限修饰符
 
-![image-20210509204638596](https://s2.loli.net/2022/04/06/FfbgpCJHvQhqtjI.png)
+![image-20210509204638596](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7ada0b6ec2acf3e5.webp)
 
 权限修饰符，修饰的是访问的权限，指的是在同一个module中的不同类中的访问权限
 
@@ -357,7 +357,7 @@ final修饰局部变量：
 - super：代表父类存储空间的标识（可以理解为父类对象引用）
 - this：代表本类对象的引用
 
-![image-20210509194539063](https://s2.loli.net/2022/04/06/SYXpV9JCav4sidr.png)
+![image-20210509194539063](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/355a0548a5d66401.webp)
 
 #### 继承中成员方法的访问
 
@@ -411,7 +411,7 @@ public static void main(String[] args) {
 
 #### super中的内存图
 
-![image-20210509201403215](https://s2.loli.net/2022/04/06/iWmrRlfZjKANtzv.png)
+![image-20210509201403215](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/76754a82f37cf231.webp)
 
 #### 方法重写
 
@@ -569,7 +569,7 @@ public interface Inter {
 
 ### 泛型Generic
 
-![image-20210424221805237](https://s2.loli.net/2022/04/06/uOPcYqH4MdyosiJ.png)
+![image-20210424221805237](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/751b1fd22b4194fb.webp)
 
 泛型的使用可以使一些集合的使用中可能出现的类型错误，由运行期错误转换为编译期错误，编码的时候更加安全。
 
@@ -700,7 +700,7 @@ geneticInterface3.show(true);
 
 #### 类型通配符
 
-![image-20210424230018722](https://s2.loli.net/2022/04/06/a2PSMGLZvoIC79x.png)
+![image-20210424230018722](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f754dd3ec380e3ff.webp)
 
 ```java
 public class GenericDemo {
@@ -755,13 +755,13 @@ static int sum(int... a) {
 
 ***如果sum方法有多个参数，那么可变参数应该放在后面***
 
-![image-20210424231843121](https://s2.loli.net/2022/04/06/MyinlN6I9aGP4Sg.png)
+![image-20210424231843121](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d1a7169cd2a976d6.webp)
 
 如果调换二者的顺序，则不能通过编译。
 
 #### 可变参数的使用
 
-![image-20210424233045153](https://s2.loli.net/2022/04/06/BrIgyu3Mc6aULDb.png)
+![image-20210424233045153](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4fc41271807b8306.webp)
 
 ```java
 public static void main(String[] args) {

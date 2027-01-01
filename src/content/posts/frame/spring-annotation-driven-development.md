@@ -362,11 +362,11 @@ public class SpringComponentScanTest {
 
 业务实现：借助汽车销售行业中，针对不同的分区以及汽车类型，计算不同的提成以及绩效。
 
-![image-20210831102840825](https://s2.loli.net/2022/04/06/3WhaMKyCkO9zHUJ.png)
+![image-20210831102840825](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0b9add8c85a70ee6.webp)
 
 类图如上所示。需要实现的目标就是达到修改配置文件就能修改计算的分区的目的。先来看看项目结构：
 
-![image-20210615164011142](https://s2.loli.net/2022/04/06/cOkWsnbd1X5CTwa.png)
+![image-20210615164011142](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c8ba8c5f46336773.webp)
 
 当我们需要计算North区域的时候，我们就指定扫描northImpl包；反之，则扫描Southwest。
 

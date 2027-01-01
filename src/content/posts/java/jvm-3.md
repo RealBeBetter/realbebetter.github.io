@@ -10,125 +10,125 @@ description: "用HSDB工具，利用进程ID获取进程相关信息。"
 
 ### 类文件结构
 
-![image-20210325183540435](https://s2.loli.net/2022/04/08/Ke2vsYlQzSH8Xn4.png)
+![image-20210325183540435](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2d3806a85ebc62cc.webp)
 
-![image-20210325183717293](https://s2.loli.net/2022/04/08/Ww2isvOezuQ9TVH.png)
+![image-20210325183717293](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b7e6cd72f7c9cc62.webp)
 
-![image-20210325183808759](https://s2.loli.net/2022/04/08/pwx4VgiZhK5lFma.png)
+![image-20210325183808759](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/067ecb9d4c82206b.webp)
 
-![image-20210325183903397](https://s2.loli.net/2022/04/08/msvDeakyEuL9X4i.png)
+![image-20210325183903397](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/00fd74b08b2c356c.webp)
 
-![image-20210325184037793](https://s2.loli.net/2022/04/08/QwGRCF3qI2ZiYJE.png)
+![image-20210325184037793](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ac4648a19a7a156f.webp)
 
-![image-20210325184845340](https://s2.loli.net/2022/04/08/KIMXeBtgPkhCmTn.png)
+![image-20210325184845340](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/213e988e3976e497.webp)
 
-![image-20210325184450360](https://s2.loli.net/2022/04/08/xkdfP81TQNWhapG.png)
+![image-20210325184450360](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9eb649cb0c0f06e2.webp)
 
-![image-20210325185025493](https://s2.loli.net/2022/04/08/7pNvZfQBG85Okdh.png)
+![image-20210325185025493](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f1106778c081249c.webp)
 
-![image-20210325185204157](https://s2.loli.net/2022/04/08/W2rut1ofk3UAYcs.png)
+![image-20210325185204157](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/fc348576a3e742a1.webp)
 
-![image-20210325185341790](https://s2.loli.net/2022/04/08/lcbCMOexSqARsv1.png)
+![image-20210325185341790](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3c1f819184d81849.webp)
 
-![image-20210325185556662](https://s2.loli.net/2022/04/08/BLhqa8Ktxo4jpNM.png)
+![image-20210325185556662](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/928e3159eb4c78cd.webp)
 
-![image-20210325185610484](https://s2.loli.net/2022/04/08/vFeVHNYIJSLZycf.png)
+![image-20210325185610484](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/29c867769686127b.webp)
 
-![image-20210325185910414](https://s2.loli.net/2022/04/08/nCY19jrvUd3iPBA.png)
+![image-20210325185910414](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ff33eaaf57abc7d5.webp)
 
 ### 字节码指令
 
-![image-20210325190112864](https://s2.loli.net/2022/04/09/M4LWHbcduxyrXfN.png)
+![image-20210325190112864](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/edeb6a2773c69946.webp)
 
-![image-20210325195243335](https://s2.loli.net/2022/04/09/po8muJNflHPMRGz.png)
+![image-20210325195243335](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/52f7b49418503f53.webp)
 
-![image-20210325195753963](https://s2.loli.net/2022/04/09/yYePSEGsHcxK4OC.png)
+![image-20210325195753963](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/56adf75adcff6bbc.webp)
 
-![image-20210325195829138](https://s2.loli.net/2022/04/09/PqTWk64BSucnCvz.png)
+![image-20210325195829138](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f6f6ea2be77e4d95.webp)
 
-![image-20210325195911657](https://s2.loli.net/2022/04/09/7P6S9ImgoMnZY4u.png)
+![image-20210325195911657](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c1158f4a33e1739f.webp)
 
-![image-20210325200028260](https://s2.loli.net/2022/04/09/4DacRCktuAWPmUI.png)
+![image-20210325200028260](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6dfe11c66569a16d.webp)
 
-![image-20210325200048656](https://s2.loli.net/2022/04/09/HKx1UBePhGvsay9.png)
+![image-20210325200048656](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e9d2f6641a435b9f.webp)
 
-![image-20210325200203428](https://s2.loli.net/2022/04/09/UfuTgLGPZkJY9nc.png)
+![image-20210325200203428](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/56d9980e39602fd8.webp)
 
-![image-20210325200401619](https://s2.loli.net/2022/04/09/6SRHExOVjyI1JYQ.png)
+![image-20210325200401619](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/706b3724e67e30de.webp)
 
-![image-20210325200503749](https://s2.loli.net/2022/04/09/3TaCoHwkOVQXrjs.png)
+![image-20210325200503749](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ce18e7c9aedd01b3.webp)
 
-![image-20210325200551086](https://s2.loli.net/2022/04/09/TrJUAnRkSfN6HcQ.png)
+![image-20210325200551086](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/cea0546c0eae9b8e.webp)
 
-![image-20210325201134614](https://s2.loli.net/2022/04/09/BWLy7xrOcYVXuqD.png)
+![image-20210325201134614](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/306d83234cc9cadc.webp)
 
-![image-20210325202722167](https://s2.loli.net/2022/04/09/xU8KPR5yVmWE4GS.png)
+![image-20210325202722167](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/72c37a6dcd2a7648.webp)
 
-![image-20210325202753274](https://s2.loli.net/2022/04/09/VmrlQwBiT1hexXM.png)
+![image-20210325202753274](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f80909dc22de0b30.webp)
 
-![image-20210325203118692](https://s2.loli.net/2022/04/09/zfpc3A895WVqTY4.png)
+![image-20210325203118692](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f2bc029b2c19f10b.webp)
 
-![image-20210325203345916](https://s2.loli.net/2022/04/09/7cRnNCSObvY9h3M.png)
+![image-20210325203345916](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6e5657d44c8828f4.webp)
 
 **多态的原理**
 
-![image-20210325203819554](https://s2.loli.net/2022/04/09/mnH6PWseDftCOMz.png)
+![image-20210325203819554](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/50fb7bd30687e520.webp)
 
 用HSDB工具，利用进程ID获取进程相关信息。
 
-![image-20210325204120985](https://s2.loli.net/2022/04/09/z6E1C5MRSkJNFPt.png)
+![image-20210325204120985](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ad0de44461343bf6.webp)
 
-![image-20210325204656800](https://s2.loli.net/2022/04/09/gUhPAkBsLdZveGD.png)
+![image-20210325204656800](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4b22f1b141ea9e8d.webp)
 
 ### 编译期处理
 
-![image-20210327145450462](https://s2.loli.net/2022/04/09/Gwr7B9lPitjqhsv.png)
+![image-20210327145450462](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/112984cc210e71d9.webp)
 
 #### **默认构造器**
 
-![image-20210327145652021](https://s2.loli.net/2022/04/09/YlpWxSahg6jm4Zb.png)
+![image-20210327145652021](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7b7c614447ee23d9.webp)
 
 #### 自动拆装箱
 
-![image-20210327145813371](https://s2.loli.net/2022/04/09/sHapIrDz6eli4Zq.png)
+![image-20210327145813371](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0ada280263d89e47.webp)
 
 #### 泛型集合取值
 
-![image-20210327150134769](https://s2.loli.net/2022/04/09/QFhp5Ne79Bv2dom.png)
+![image-20210327150134769](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9d5ca0358cc713c9.webp)
 
 在字节码文件中，在第十四行中，调用接口，这一步做到了擦除泛型的操作。将泛型统一使用`Object`对象来操作，最后在27行的时候用`checkcast`执行了类型转换，转换回`Integer`。
 
 擦除的是字节码上的泛型信息，可以看到`LocalVariableTypeTable`（局部变量类型表）仍然保留了方法参数泛型的信息。
 
-![image-20210327150650307](https://s2.loli.net/2022/04/09/ZHBELDuIgFwYROQ.png)
+![image-20210327150650307](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/81904cc3b48b7213.webp)
 
 #### 泛型反射
 
-![image-20210327151340316](https://s2.loli.net/2022/04/09/61wHaYOMgVdLZu9.png)
+![image-20210327151340316](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0248b9581bc0e000.webp)
 
-![image-20210327151507379](https://s2.loli.net/2022/04/09/w82OEbVvakdlzpQ.png)
+![image-20210327151507379](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/89ac82de05f42263.webp)
 
 #### foreach循环
 
-![image-20210327152843131](https://s2.loli.net/2022/04/09/Vc1UpGZOfASF6M2.png)
+![image-20210327152843131](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/969aae58af2c0034.webp)
 
 #### Switch字符串
 
-![image-20210327154245038](https://s2.loli.net/2022/04/09/CotchXTlauWkvgQ.png)
+![image-20210327154245038](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f60e946bc6bf4f41.webp)
 
-![image-20210327154325673](https://s2.loli.net/2022/04/09/ylNkDTx4MGHuaLr.png)
+![image-20210327154325673](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c1eef0e34245fdd8.webp)
 
 如果hashcode相等，将会进一步利用equals方法进行比较。
 
-![image-20210327162718663](https://s2.loli.net/2022/04/09/nQUOWJlKtMH3uYD.png)
+![image-20210327162718663](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/cc10cbf9d06cbded.webp)
 
 #### Switch枚举类
 
 Switch枚举类在转换成字节码之后，会生成一个静态合成类。
 
-![image-20210328160739476](https://s2.loli.net/2022/04/09/TeKQkpUF7aLArIg.png)
+![image-20210328160739476](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ec86ffbb4c3e169c.webp)
 
-![image-20210328161023156](https://s2.loli.net/2022/04/09/qmbinSyogE2zreB.png)
+![image-20210328161023156](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ffe75c09c1469d9f.webp)
 
 在这样的结构中，实际上是根据合成类的数组下标的值找到对应的case项。
 
@@ -136,35 +136,35 @@ Switch枚举类在转换成字节码之后，会生成一个静态合成类。
 
 枚举类的字节码生成，与上述的Switch枚举类类似，会生成静态类。
 
-![image-20210328161312617](https://s2.loli.net/2022/04/09/YK7O4Hi8hw2SknR.png)
+![image-20210328161312617](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0e7781d2323d360b.webp)
 
 #### Try-with-resources
 
-![image-20210328161631524](https://s2.loli.net/2022/04/09/8zyxG4KdBP1Ycrb.png)
+![image-20210328161631524](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/bab6aa2a6454914f.webp)
 
 上述的代码在经过字节码转换后，会被转换为：
 
-![image-20210328161835711](https://s2.loli.net/2022/04/09/knTIhV49u3PGbim.png)
+![image-20210328161835711](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/960ac6cbb34d57e8.webp)
 
-![image-20210328161927559](https://s2.loli.net/2022/04/09/b7pq3tnNxBSzY81.png)
+![image-20210328161927559](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0e69fe06526a6045.webp)
 
 #### 方法重写时的桥接方法
 
-![image-20210328162525503](https://s2.loli.net/2022/04/09/S2VoIniPFUt8vwT.png)
+![image-20210328162525503](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e8fa8569614f386b.webp)
 
-![image-20210328162756624](https://s2.loli.net/2022/04/09/HROFx5NA4CYsQkc.png)
+![image-20210328162756624](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/322e769967fe8a1d.webp)
 
 #### 匿名内部类
 
-![image-20210328162914226](https://s2.loli.net/2022/04/09/HP2Uk4OAuhZsoM6.png)
+![image-20210328162914226](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9cbfe16648dbf367.webp)
 
 ### 类加载阶段
 
 #### 加载
 
-![image-20210328163303867](https://s2.loli.net/2022/04/09/6NfkMs48hKijuDq.png)
+![image-20210328163303867](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e7f70c20755779e9.webp)
 
-![image-20210328163754384](https://s2.loli.net/2022/04/09/fiBpEONY7tb2Ro9.png)
+![image-20210328163754384](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1cb12a2b4f48826d.webp)
 
 #### 链接
 
@@ -184,7 +184,7 @@ Switch枚举类在转换成字节码之后，会生成一个静态合成类。
   - 如果static变量是final的基本类型，那么编译阶段值就确定了，赋值在准备阶段完成
   - 如果static变量是final的，但属于引用类型，那么赋值也会在初始化阶段完成
 
-![image-20210328165519199](https://s2.loli.net/2022/04/09/9CzmIfxo4ZYADka.png)
+![image-20210328165519199](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1e3f14bf71d63b95.webp)
 
 ```java
 Class C {
@@ -220,17 +220,17 @@ Class D {
 
 ### 类加载器
 
-![image-20210328171548823](https://s2.loli.net/2022/04/09/c8D34AZpe16xyFT.png)
+![image-20210328171548823](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c59a3b29b46ee257.webp)
 
 #### 启动类加载器
 
 用getClassLoader方法得到类加载器，并且根据参数指定类交由特定的类加载器。
 
-![image-20210328172025443](https://s2.loli.net/2022/04/09/2esqYWJ5ryA74MX.png)
+![image-20210328172025443](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d9db96a45ec158d4.webp)
 
 上述代码的执行结果：
 
-![image-20210328172230982](https://s2.loli.net/2022/04/09/sLxOQit1JIXFUk7.png)
+![image-20210328172230982](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/cfa41f3f71e607ae.webp)
 
 - 可以用这个办法替换核心类
   - `java - Xbootclasspath: <new bootclasspath>`
@@ -241,7 +241,7 @@ Class D {
 
 #### 扩展类加载器
 
-![image-20210328173006999](https://s2.loli.net/2022/04/09/S5ezO23lfWnouEM.png)
+![image-20210328173006999](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/008d02562a6b1f7d.webp)
 
 #### 应用程序类加载器
 
@@ -253,13 +253,13 @@ Class D {
 
 #### 线程上下文类加载器
 
-![image-20210328173505576](https://s2.loli.net/2022/04/09/1G7oPrniyJ25mq3.png)
+![image-20210328173505576](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2c56708f16593056.webp)
 
-![image-20210328173625781](https://s2.loli.net/2022/04/09/hVjQZAaH26ObEXI.png)
+![image-20210328173625781](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1a07e8a5b1e7ec22.webp)
 
 在JDk源码中，使用的是`ClassLoader.getSystemClassLoader()`方法来加载`DriverManager`类的。这一加载器其实就是`ApplicationClassLoader`加载器。所以真正开始使用的不是启动类加载器bootstrap，反而是应用程序类加载器，打破了原有的双亲委派模式。
 
-![image-20210328180527279](https://s2.loli.net/2022/04/09/BcRQoewanUC341t.png)
+![image-20210328180527279](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d39aedcd789fd17c.webp)
 
 #### 重点部分—破坏双亲委派机制的实现
 
@@ -269,23 +269,23 @@ Class D {
 
 部分源代码如下所示：
 
-![image-20210328174052239](https://s2.loli.net/2022/04/09/2DJl3Z5AzqGR8Pg.png)
+![image-20210328174052239](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d2e346572c429618.webp)
 
 ------
 
 **SPI（Service Provider Interface）的使用**在一些项目中，在jar包下会有一个META-INF的文件夹，里面有一个services的子文件夹，内部存放着一些类的全限定名文件，文件内容是实现类名称。
 
-![image-20210328174506881](https://s2.loli.net/2022/04/09/nSzuU3TIqFOa2Mp.png)
+![image-20210328174506881](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/78a7f5d6a1862d49.webp)
 
 以这样的方式得到实现类，体现的是【**面向接口编程+解耦**】的编程思想，在一些框架中都使用了这一思想：JDBC、Servlet初始化器、Spring容器、Dubbo（对SPI进行了扩展）。
 
-![image-20210328174910607](https://s2.loli.net/2022/04/09/PC8ihyqGDJIjtKv.png)
+![image-20210328174910607](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c0a0a2881423d554.webp)
 
-![image-20210328175007174](https://s2.loli.net/2022/04/09/piMQjEBnzVwtrGe.png)
+![image-20210328175007174](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d13564a435b84712.webp)
 
 #### 自定义类加载器
 
-![image-20210328180734181](https://s2.loli.net/2022/04/09/ZpQg8aTx2Pu6ncO.png)
+![image-20210328180734181](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a9376bd17dd540ea.webp)
 
 步骤：
 
@@ -331,7 +331,7 @@ Class D {
 
 > JIT[编译器](https://baike.baidu.com/item/编译器)，英文写作Just-In-Time Compiler，中文意思是[即时编译器](https://baike.baidu.com/item/即时编译器/18428531)。
 
-![image-20210328185703536](https://s2.loli.net/2022/04/09/barhlU9Wox6Ms5I.png)
+![image-20210328185703536](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/510e5f3bc4e12bf7.webp)
 
 ##### 分层编译
 
@@ -349,21 +349,21 @@ Class D {
 
 对于逃逸分析，目的就是发现新建的对象是否“逃逸”。在下面的代码中，后续的执行阶段中已经完成了逃逸分析，循环后期的运行速度大幅提升。高亮部分就是关闭逃逸分析。逃逸分析完成之后，代码的执行速度会大大加快，执行效率也会提升。
 
-![image-20210328192828901](https://s2.loli.net/2022/04/09/RaXcBPjpMDA1KnE.png)
+![image-20210328192828901](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/95d16eea6fd4300f.webp)
 
 ##### 方法内联
 
-![image-20210328210100942](https://s2.loli.net/2022/04/09/Y9yaJ3XnVGPOZ6W.png)
+![image-20210328210100942](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/020daee300756d8b.webp)
 
 实验案例中的代码：
 
-![image-20210328210344021](https://s2.loli.net/2022/04/09/1SqvWG2mspOgVxb.png)
+![image-20210328210344021](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9206c650425eec7c.webp)
 
 ##### 字段优化
 
 针对（静态）变量读写进行优化
 
-![image-20210328210712720](https://s2.loli.net/2022/04/09/JaqrtXO6FRN3sZb.png)
+![image-20210328210712720](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0a33918d5dd6217a.webp)
 
 方法是否内联会影响到成员变量读取的优化。
 
@@ -371,7 +371,7 @@ Class D {
 
 但是如果刚才的代码没有进行方法内联（被禁用），则不会进行上述的首次读取缓存操作，最终会导致效率下降。
 
-![image-20210328211524295](https://s2.loli.net/2022/04/09/vnHK2aFsELzx18W.png)
+![image-20210328211524295](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/318c35167678d56e.webp)
 
 #### 反射优化
 
@@ -413,15 +413,15 @@ JMM定义了一套在多线程读写共享数据（成员变量、数组）时�
 
 在Java中，由两个线程，对一个静态变量0分别进行5000次的自增和自减，最终输出的结果会是0吗？答案是不一定，多次运行的结果并不相同，可能是正数，也可能是负数，也可能是0。原因是因为：**Java中对静态变量的自增自减操作并不是原子操作**。
 
-![image-20210328215405647](https://s2.loli.net/2022/04/09/9zApR1bfsrunxXq.png)
+![image-20210328215405647](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0b83db742f91dece.webp)
 
 Java中对于静态变量的自增自减会在主内存和线程内存中进行数据交换。也就是说，对于共享的变量，比如静态变量，进行线程操作的话，会在主内存和线程内存中进行数据交换。共享变量储存在主内存中，这里的主内存区别于计算机组成原理中的主存。
 
-![image-20210328215637790](https://s2.loli.net/2022/04/09/2NtL7jGiyZhAknd.png)
+![image-20210328215637790](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/8180027b3a0f94d6.webp)
 
 之前的案例中，出现负数的情况，有可能如下所示：
 
-![image-20210328220156581](https://s2.loli.net/2022/04/09/hZIOmGKyufi6TJq.png)
+![image-20210328220156581](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0f63b688f1040b59.webp)
 
 正数的情况就是将线程1、2的执行顺序调换了，这种情况就属于更新数据丢失，最终打印的值并不能体现实际的变换过程。因为在实际的运行过程中，线程是会交错运行的，这就是导致刚才的案例结果不确定的原因。
 
@@ -443,7 +443,7 @@ synchronized (Object) {
 
 #### 可见性
 
-![image-20210328222112248](https://s2.loli.net/2022/04/09/OzX9Ycl54Eh2pkL.png)
+![image-20210328222112248](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/36fbee3c2df9145b.webp)
 
 在这个案例中，循环并不会像预期中的那样停下来，会陷入一个死循环中。
 
@@ -453,11 +453,11 @@ synchronized (Object) {
 
 下图表明了为何会出现程序的可见性问题（JIT编译器优化后的高速缓存）：
 
-![image-20210328222230816](https://s2.loli.net/2022/04/09/gtCBWRDhGxMQzbA.png)
+![image-20210328222230816](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7ca7c21780e39a09.webp)
 
-![image-20210328222315146](https://s2.loli.net/2022/04/09/4eHja2RYuVrIvSk.png)
+![image-20210328222315146](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e5dea8ebce836c92.webp)
 
-![image-20210328222356016](https://s2.loli.net/2022/04/09/JLsKy4dMcnj18qV.png)
+![image-20210328222356016](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/808e0650c98f0411.webp)
 
 由于主线程和t线程读取的变量并不是在同一个区域，从而导致主线程修改的变量值没有传到t线程，这就是可见性的问题。这样导致了主线程的修改失败，从而使得刚才的程序一直陷入死循环。
 
@@ -473,13 +473,13 @@ volatile可以用来修饰成员变量和静态成员变量，它可以避免线
 
 > **被volatile修饰的变量能够保证每个线程能够获取该变量的最新值，从而避免出现数据脏读的现象。**
 
-![image-20210328224510544](https://s2.loli.net/2022/04/09/eQXZDyswzhLn1OF.png)
+![image-20210328224510544](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d8cb3d2255cbdab8.webp)
 
 它保证的是在多个线程之间，一个线程对volatile变量的修改对另一个线程可见，**保证的是可见性**，**不能保证原子性**。仅用在一个写线程，多个读线程的情况。
 
 #### 有序性
 
-![image-20210328224358153](https://s2.loli.net/2022/04/09/LAX8p697lu2gqCb.png)
+![image-20210328224358153](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/44d8f510a6e69df1.webp)
 
 上面这段代码被执行后，可能有几种情况？
 
@@ -497,7 +497,7 @@ volatile可以用来修饰成员变量和静态成员变量，它可以避免线
 
 这种特性我们称之为【指令重排】，多线程下的指令重排会影响正确性，例如double-check locking模式实现单例。
 
-![image-20210329122955677](https://s2.loli.net/2022/04/09/8hxKIvDYGkb4jwT.png)
+![image-20210329122955677](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/add8349f8114a593.webp)
 
 以上的实现特点是：
 
@@ -512,7 +512,7 @@ happens-before规定了哪些写操作对其他的读操作可见，它是可见
 
 #### CAS和原子类
 
-![image-20210329124327644](https://s2.loli.net/2022/04/09/agpPIHcf1NrSRV3.png)
+![image-20210329124327644](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a91579ed23c631c3.webp)
 
 **乐观锁和悲观锁**
 
@@ -535,15 +535,15 @@ Java HotSpot虚拟机中，每个对象都有对象头（包括class指针和Mar
 
 #### 锁膨胀
 
-![image-20210329140454426](https://s2.loli.net/2022/04/09/ZOJysmkK6wFbnzh.png)
+![image-20210329140454426](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/990e82ad0c877859.webp)
 
 #### 重量锁
 
-![image-20210329141857579](https://s2.loli.net/2022/04/09/IrOvE3ypK5kTjzQ.png)
+![image-20210329141857579](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/023bcb10dd0fc459.webp)
 
 #### 偏向锁
 
-![image-20210329143223539](https://s2.loli.net/2022/04/09/v5QmD6UAzuyahg2.png)
+![image-20210329143223539](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2e1e9b55a70ad94d.webp)
 
 #### 其他优化
 

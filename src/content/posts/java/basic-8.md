@@ -47,7 +47,7 @@ public class LambdaDemo {
 
 #### Lambda表达式的标准格式
 
-![image-20210526014306386](https://s2.loli.net/2022/04/06/5KuDnptoI7Cg48Z.png)
+![image-20210526014306386](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/85bc609ec99b3075.webp)
 
 三要素：***形式参数、箭头、代码块***
 

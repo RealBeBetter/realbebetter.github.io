@@ -61,7 +61,7 @@ description: "定义：Spring Boot 中的 Starter 是 Spring Boot 相对于传�
 
 在选择起步的时候的依赖时，不需要勾选任何依赖。
 
-![image-20220218093857935](https://s2.loli.net/2022/03/31/kiuNcKXjzTGZ5CQ.png)
+![image-20220218093857935](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/52bb05552ece357f.webp)
 
 ### 二、导入必要的依赖
 
@@ -266,11 +266,11 @@ spring-configuration-metadata.json代码量挺大的，为了方便我们可以�
 
 **在idea设置中搜索Annotation Processors，接下来勾住Enable annonation processing就完成了。 在编译打包后的文件中看到自动生成的spring-configuration-metadata.json。这个文件不用我们编写**
 
-![image-20220218111135506](https://s2.loli.net/2022/03/31/XVljw8z72YBQ3OJ.png)
+![image-20220218111135506](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6a24c94cc45750f6.webp)
 
 自动生成的 json 文件可以在 target 下的 META-INF 中看见：
 
-![image-20220218110929396](https://s2.loli.net/2022/03/31/v4n2FAJS17ehZUT.png)
+![image-20220218110929396](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d864a9148420a9c8.webp)
 
 下面是自动生成的：
 
@@ -347,7 +347,7 @@ public class TestController implements CommandLineRunner {
 
 经过一番折腾，终于成功运行，运行结果如下：
 
-![image-20220218114111294](https://s2.loli.net/2022/03/31/tbArlEcO1SPsoBH.png)
+![image-20220218114111294](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b224be33a60a0306.webp)
 
 ## 问题总结
 
@@ -357,7 +357,7 @@ public class TestController implements CommandLineRunner {
 
 - spring.factories 文件需要定义在 target 文件夹下，自己在 resource 下添加 META-INF 文件夹会导致打包之后 target 下出现两个 META-INF 文件夹，导致一直读取不到 spring.factories 文件。正确操作是在执行 mvn:compiler 之后，将生成的相关文件（除了application.properties文件）全部剪贴到 META-INF 下。
 
-  ![image-20220218114719959](https://s2.loli.net/2022/03/31/kw23789fVahIQuE.png)正确的 target 文件夹应该如上所示。
+  ![image-20220218114719959](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/81b5b08c6780a5c4.webp)正确的 target 文件夹应该如上所示。
 
 > 参考文件：
 >

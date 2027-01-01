@@ -28,13 +28,13 @@ description: "使用串行垃圾回收器的代码："
 
 使用串行垃圾回收器的代码：
 
-![image-20210316211933373](https://s2.loli.net/2022/04/07/Az65XeyPsBNV9Z4.png)
+![image-20210316211933373](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/66ba2eb8e3174c7c.webp)
 
 在VM Options中设置的参数。前者Serial使用的是复制算法的新生代区，后者SerialOld表示的是老年代，使用的是标记整理算法。
 
 因为串行回收器是单线程的，所以在使用串行回收器的时候，需要将其他的线程阻塞，只留下串行垃圾回收器线程在运行，确保垃圾回收的安全可靠。
 
-![image-20210316212216311](https://s2.loli.net/2022/04/07/T34pthSJCVefKq6.png)
+![image-20210316212216311](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/952b563b91407535.webp)
 
 #### 吞吐量优先（Parallel）
 
@@ -50,15 +50,15 @@ description: "使用串行垃圾回收器的代码："
 | Ratio    | 比率; 比例;                  |
 | Millis   | 耗时                         |
 
-![image-20210316212544222](https://s2.loli.net/2022/04/07/VaomlgQz3yrCvjJ.png)
+![image-20210316212544222](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e89cec3813f21644.webp)
 
 由于吞吐量优先的垃圾回收器算法是多线程的，所以在进行垃圾回收的时候，同时运行多个垃圾回收线程（一般线程数等于处理器核心数），降低单位内的STW时间。
 
-![image-20210316213611886](https://s2.loli.net/2022/04/07/Ibc6x4BGyDEPRJK.png)
+![image-20210316213611886](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c804bf2d5d5ad9ed.webp)
 
 #### 响应时间优先
 
-![image-20210320160533454](https://s2.loli.net/2022/04/07/as25cZLTyuUzSXN.png)
+![image-20210320160533454](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9d53e641f9eac6d7.webp)
 
 第一个参数，UseConcMarkSweepGC——Concurrent，并发；意即”使用并发标记清除GC算法“。
 
@@ -74,7 +74,7 @@ CMS垃圾回收存在一些弊端：当新生代中内存碎片过多时，可�
 
 #### G1垃圾回收器（Garbage First）
 
-![image-20210320174010992](https://s2.loli.net/2022/04/07/p8LVw25Ix1HGTf4.png)
+![image-20210320174010992](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ec7a26ff688493c7.webp)
 
 根据介绍可知，在jdk9中，已经默认使用G1垃圾回收器了，废弃了之前使用的CMS响应时间优先垃圾回收器。G1和CMS同属于并发的垃圾回收器，两者在堆内存空间小的情况下，暂停的时间几乎一致；但是若是堆空间超大的堆内存，则G1的垃圾回收时间更短。
 
@@ -84,7 +84,7 @@ CMS垃圾回收存在一些弊端：当新生代中内存碎片过多时，可�
 
 ##### G1垃圾回收阶段
 
-![image-20210320175436971](https://s2.loli.net/2022/04/07/WLbfvrpnE2TSPB7.png)
+![image-20210320175436971](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0c67caab09cd915f.webp)
 
 在G1回收器中，以上三个阶段是一个循环的过程。从新生代收集开始，之后进入新生代的收集和并发标记阶段，再进入混合收集阶段，这一阶段同时回收新生代和老年的垃圾。
 
@@ -92,19 +92,19 @@ CMS垃圾回收存在一些弊端：当新生代中内存碎片过多时，可�
 
 因为G1在使用的时候会将堆内存划分成一个个的Region区域，每一个区域都可以看作包含有老年代与包含Eden伊甸园、幸存区from、幸存区To的新生代。此阶段新生代的垃圾回收跟此前的垃圾回收一样，都会触发一次STW。
 
-![image-20210320180213997](https://s2.loli.net/2022/04/07/2HUGOlZc39hMuXg.png)
+![image-20210320180213997](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a0305542eec8a6a3.webp)
 
 一段时间之后，会将新生代中的幸存对象通过复制算法复制到幸存区。
 
-![image-20210320180635421](https://s2.loli.net/2022/04/07/W29YZiuCMmsrt5V.png)
+![image-20210320180635421](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3c0ea5cf0f601562.webp)
 
 此后，在经历多轮的新生代垃圾回收之后，有一部分的幸存对象会晋升到老年区。
 
-![image-20210320180743628](https://s2.loli.net/2022/04/07/7GMWQ9bLInzJ6s1.png)
+![image-20210320180743628](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4bb9538087c0a131.webp)
 
 ##### Young Collection + Concurrent Mark
 
-![image-20210320180848396](https://s2.loli.net/2022/04/07/dUDqljmrYhBtpSg.png)
+![image-20210320180848396](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7b6fbc65c39c13a3.webp)
 
 这个阶段相比于前一个Young Collection阶段多了个并发标记。当前一阶段的Serial幸存区对象晋升到老年代中，这个时候老年代内存空间开始累积。当老年代占用堆空间比例达到阈值时，开始进行并发标记（由于是并发标记，不会STW，参考之前的CMS），阈值可以由图中的参数决定。
 
@@ -114,7 +114,7 @@ CMS垃圾回收存在一些弊端：当新生代中内存碎片过多时，可�
 
 此阶段的垃圾收集存在一个最终标记过程，由于之前在进行并发标记的时候，用户线程在使用，可能产生新的一写浮动垃圾或者改变对象的引用关系，这个时候垃圾回收的效果会受到影响，所以在进行最终标记的时候会出现STW。拷贝存货时候，会回收那些垃圾最多的老年代区域。
 
-![image-20210320181519023](https://s2.loli.net/2022/04/07/NYbym1nfDoFg5uT.png)
+![image-20210320181519023](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3f08841bef51803b.webp)
 
 ##### Full GC
 
@@ -155,15 +155,15 @@ CMS垃圾回收存在一些弊端：当新生代中内存碎片过多时，可�
 
 经过这一次的Minor GC之后，From的空间会被全部清空，这个时候就会交换From区域和To区域。这个时候Minor GC已经基本完成。在进行下一次的Minor GC之前（也就是GC刚开始的时候），幸存区To的空间是空的，因为要将Eden中的对象和From区域的对象进行复制到To区域。
 
-![image-20210320185148752](https://s2.loli.net/2022/04/07/W5IZpgB2mOi7GNf.png)
+![image-20210320185148752](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0e2b1d015789594d.webp)
 
 整个过程中，那么在寻找GC Root对象的时候，就会产生问题：GC Root中有一些对象是老年区的，老年代引用新生代中的对象时，需要怎么处理呢？这个时候如果遍历整个老年代的话，会产生非常高的消耗。这个时候我们采取”卡（card）表（table）“的方式，将老年代区域划分成多个细块——卡。其中有引用新生代对象的卡，称之为”脏卡“。脏卡引用的新生代对象是不能够被直接垃圾回收的。
 
-![image-20210320185943338](https://s2.loli.net/2022/04/07/8aZmrMsT1Qlpwzq.png)
+![image-20210320185943338](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/bf1e8b1556daca7b.webp)
 
 ##### Remark
 
-![image-20210320190858047](https://s2.loli.net/2022/04/07/tqR9DcXKMf6SbyO.png)
+![image-20210320190858047](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c2aa9e3788222a6f.webp)
 
 其中，黑色表示已经处理完成的；灰色表示尚在处理当中的；白色表示尚未处理的。此图中，当灰色的处理完成，因为强引用（直线箭头），灰色最终会变成黑色；而连接着灰色的白色最终也会变成黑色。独立的白色最终会被当成垃圾进行回收。
 
@@ -173,13 +173,13 @@ CMS垃圾回收存在一些弊端：当新生代中内存碎片过多时，可�
 
 在原本的处理中，下列的对象的处理中，将C对象（原本是白色状态）转变为处理中的状态（灰色）。这个时候就会进入重新标记的状态，重新标记会发生STW，并将队列中的对象重新取出来做检查
 
-![image-20210320191845723](https://s2.loli.net/2022/04/07/SepGLKqFuhnCUYz.png)
+![image-20210320191845723](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b02e102840c2964a.webp)
 
 ##### JDK 8u20 字符串去重
 
 这个字符串去重开关为默认开启的。具体开启方法参看下图中的开启参数。因为该过程发生于新生代的垃圾回收，所以占用更多的CPU时间，但是相比于带来的内存空间收益，这个时间上的些微更多的花费更加划算。
 
-![image-20210320192316973](https://s2.loli.net/2022/04/07/CeZtL3YW4MBXHzd.png)
+![image-20210320192316973](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c7cabe23ebddb556.webp)
 
 ##### JDK 8u40 并发标记类卸载
 
@@ -202,7 +202,7 @@ CMS垃圾回收存在一些弊端：当新生代中内存碎片过多时，可�
 
 根据内存占用情况以及垃圾回收所得的效益来看，垃圾回收的时候会优先回收掉巨型对象。
 
-![image-20210323092253901](https://s2.loli.net/2022/04/07/S4eB2tiJRQ6mxfa.png)
+![image-20210323092253901](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1483cd8a5a5bf1fc.webp)
 
 ##### JDK 9并发标记起始时间调整
 
@@ -268,17 +268,17 @@ CMS垃圾回收存在一些弊端：当新生代中内存碎片过多时，可�
 
 以上的特点，说明了新生代优化空间大。在实际情况中，我们一般通过预设新生代的堆内存大小（预设堆内存），达到调优新生代的目的。
 
-![image-20210323101252815](https://s2.loli.net/2022/04/07/4L1ButXP7FWQYyD.png)
+![image-20210323101252815](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6bb5cd8f48b4851e.webp)
 
 根据Oracle的官方建议，新生代的内存预设最好控制在整个堆内存的25%-50%之间。
 
 吞吐量和新生代空间大小的关系大致如下所示：
 
-![image-20210323101805081](https://s2.loli.net/2022/04/07/3D9yHicG67vBj4d.png)
+![image-20210323101805081](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4a387b8d9b773cee.webp)
 
 新生代需要能容纳所有【并发量*（请求-响应）】的数据。其中，新生代中的幸存区需要能满足保留【当前活跃对象+需要晋升对象】的空间大小。
 
-![image-20210323102852967](https://s2.loli.net/2022/04/07/GAtxQHRcYIkezbg.png)
+![image-20210323102852967](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/bf02b5c11affc529.webp)
 
 其中，第一个参数是设置新生代晋升为老年代的阈值；第二个参数是打印相关的参数信息，参数信息例如存活周期、内存大小、总内存。
 

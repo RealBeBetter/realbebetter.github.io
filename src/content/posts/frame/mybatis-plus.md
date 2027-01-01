@@ -20,7 +20,7 @@ description: "首先在使用之前，我们先使用Mybatis完成CRUD操作，�
 
 > 图片来源官网
 
-![image-20220406091608984](https://s2.loli.net/2022/04/06/qXKterM5Y8DWo1L.png)
+![image-20220406091608984](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/afb1fae06cdafa71.webp)
 
 ## 二、Mybatis-Plus使用
 
@@ -182,7 +182,7 @@ public interface UserMapper extends BaseMapper<User> {
 
 ②测试代码中：
 
-![image-20210625152821147](https://s2.loli.net/2022/04/06/fVXR7O2p5Yh9lQP.png)
+![image-20210625152821147](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/8a0830a1223207fe.webp)
 
 创建sqlSession的时候，使用Mybatis-Plus提供的类，而不是使用Mybatis提供的类。
 
@@ -350,7 +350,7 @@ public class MybatisPlusSpringTest {
 
 解决方法二：不使用jdbc.properties文件，直接使用字符串类型的value值
 
-![image-20210625171752077](https://s2.loli.net/2022/04/06/GxiCPJ7rdcVSE5g.png)
+![image-20210625171752077](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6c8cfe3a050eb169.webp)
 
 根据上述的写法，还会发生错误：
 
@@ -360,7 +360,7 @@ public class MybatisPlusSpringTest {
 
 因为使用的是Druid数据源，Druid数据源对于配置的name都有具体的要求。需要将driver改成`driverClassName`才能解决错误。
 
-![image-20210630161950738](https://s2.loli.net/2022/04/06/Tk7cDn5rwf1SvAd.png)
+![image-20210630161950738](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9aaa320f5aed8ca8.webp)
 
 ### Mybatis-Plus和Spring Boot以及Mybatis的整合
 
@@ -449,7 +449,7 @@ class MybatisPlusSpringBootApplicationTests {
 
 运行的结果如下所示：
 
-![image-20210630171623802](https://s2.loli.net/2022/04/06/ScCUDvYQNgEmAIo.png)
+![image-20210630171623802](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e01681c083ba05d6.webp)
 
 ### 通用CRUD
 
@@ -467,7 +467,7 @@ Mybatis-Plus框架使用的时候相比于Mybatis更加简单。根据上述的S
 
 根据源码，键入Alt+7可以查看到BaseMapper中提供的一些方法：
 
-![image-20210630172206567](https://s2.loli.net/2022/04/06/qIU2pwFxDKBYWMC.png)
+![image-20210630172206567](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/77bbe518e5a2b5db.webp)
 
 #### Insert方法测试
 
@@ -504,7 +504,7 @@ public class InsertUserTest {
 
 上述代码中，调用userMapper的insert方法，传入设置好参数的user对象（ID不设置）。
 
-![image-20210701093411652](https://s2.loli.net/2022/04/06/8d4vTtKAhIG6eW7.png)
+![image-20210701093411652](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/82dfc6f95c11003f.webp)
 
 这个时候能够实现插入成功。但是主键却变成了32位的数字，不符合我们的使用要求。
 
@@ -521,11 +521,11 @@ private Long id;
 
 二、添加注解后，还是出现32位主键的情况。通过查看他人的解决方法，先将数据库中的主键自增长取消勾选，之后又重新勾选，解决
 
-![image-20210701093803826](https://s2.loli.net/2022/04/06/kPbrdmcvueoaY1z.png)
+![image-20210701093803826](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ace4a9b44662eeec.webp)
 
 运行结果最终可以看到结果：
 
-![image-20210701093840938](https://s2.loli.net/2022/04/06/P5DSAeqTLVGWnIv.png)
+![image-20210701093840938](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/eb8863ac9c782d2a.webp)
 
 **@TableField**
 
@@ -542,7 +542,7 @@ private String mail;
 
 同时更改set方法的方法名。
 
-![image-20210701095010177](https://s2.loli.net/2022/04/06/lVXqUMRJyQgHmzo.png)
+![image-20210701095010177](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/def892f4d098e378.webp)
 
 二、解决数据库中字段名不存在的问题
 
@@ -568,7 +568,7 @@ private String password;
 
 查询出来之后，显示password的值为`null`。
 
-![image-20210701095509752](https://s2.loli.net/2022/04/06/IkoXNTlyg1Ajei9.png)
+![image-20210701095509752](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/48dd8c0aa4d1dcb8.webp)
 
 #### Update方法测试
 
@@ -584,7 +584,7 @@ int update(@Param("et") T entity, @Param("ew") Wrapper<T> updateWrapper);
 
 根据代码测试可以看到，该方法需要传入的是一个user实例对象，首先需要创建一个对象。
 
-![image-20210701101203787](https://s2.loli.net/2022/04/06/jKnzwHITLM7sxBi.png)
+![image-20210701101203787](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d19b85dedd0e5e48.webp)
 
 然后对该对象的主键ID进行设置，设置成数据库中需要修改的字段的ID值，然后设置需要更改的属性，最终传入对象。
 
@@ -613,10 +613,10 @@ public void testUpdateById() {
 
 根据测试，该方法需要传入的是一个user对象以及包装器`wrapper`对象。
 
-![image-20210701101132485](https://s2.loli.net/2022/04/06/gjSdJ19WO34Esx6.png)
+![image-20210701101132485](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f596d50181d6a8cb.webp)
 
 查看包装器对象的实现类，如下：
-![image-20210701101458735](https://s2.loli.net/2022/04/06/zASmJTKPgdnfEeR.png)
+![image-20210701101458735](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/623875f690584e65.webp)
 
 我们先编写测试方法，设置个别需要修改的属性。
 
@@ -645,7 +645,7 @@ public void testUpdate() {
 
 运行结果：
 
-![image-20210701101934551](https://s2.loli.net/2022/04/06/Owbp6WszDnrYefU.png)
+![image-20210701101934551](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f5ca98aa238278d3.webp)
 
 此外，根据条件更新还有另外一种写法：（直接使用上述包装器的是实现对象之一的UpdateWrapper类）
 
@@ -665,7 +665,7 @@ public void testDirectUpdate() {
 
 删除的方法常见的有下面几种：
 
-![image-20210701103143796](https://s2.loli.net/2022/04/06/zO35qupFnUtHIbG.png)
+![image-20210701103143796](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6cdc843a81a12261.webp)
 
 `deleteById()`方法测试：
 
@@ -870,11 +870,11 @@ public void testSelectPage() {
 
 在MP中，ISqlInjector负责SQL的注入工作，它是一个接口，AbstractSqlInjector是它的实现类，实现关系如下：
 
-![image-20210701145036040](https://s2.loli.net/2022/04/06/bWD4G9XH28gSLdi.png)
+![image-20210701145036040](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1f49b007e06bd35c.webp)
 
 主要是使用`AbstractSqlInjector`中的`inspectInject()`方法对SQL进行注入，关键语句是使用Lambda表达式的语句。
 
-![image-20210701145333703](https://s2.loli.net/2022/04/06/k3tu5419BNawixm.png)
+![image-20210701145333703](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/276bb9eadbedaaf7.webp)
 
 ## 三、Mybatis-Plus的配置
 
@@ -1001,7 +1001,7 @@ mybatis-plus.global-config.db-config.table-prefix=tb_
 
 在MP中，Wrapper包装器的实现如下所示：
 
-![image-20210701160733297](https://s2.loli.net/2022/04/06/juROkMVlynPgh2i.png)
+![image-20210701160733297](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/e51e88baaf0f49b3.webp)
 
 一共有两个抽象类，并拥有各自的具体实现类。
 
@@ -1982,19 +1982,19 @@ Java与XML来回跳转：
 
 点击Mybatis的图片会自动实现跳转：
 
-![image-20210702142328314](https://s2.loli.net/2022/04/06/eR7VvNJODGX35Px.png)
+![image-20210702142328314](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c0b096d2571d11cc.webp)
 
 点击上图的mybatis的小鸟logo，会跳转到下面的地方：
 
-![image-20210702142410086](https://s2.loli.net/2022/04/06/tJKmdcuyRvxH9bL.png)
+![image-20210702142410086](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d1f753380c0b7de6.webp)
 
 Mapper方法自动生成XML：
 
 在UserMapper接口中添加方法，然后选中高亮选项：
 
-![image-20210702143045861](https://s2.loli.net/2022/04/06/KjN476UMcGqVAnf.png)
+![image-20210702143045861](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ad948b37f9cce381.webp)
 
 会在UserMapper.xml文件中自动生成下面的XML代码（SQL语句需要自己写）
 
-![image-20210702143138269](https://s2.loli.net/2022/04/06/v9bpjA5rVPfmyol.png)
+![image-20210702143138269](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/228abaa8a7b6d626.webp)
 

@@ -84,7 +84,7 @@ NoSQL：即Not-Only SQL（泛指非关系型的数据库），作为关系型数
 
 **基本信息存储逻辑图**
 
-![image-20210529160940639](https://img-blog.csdnimg.cn/img_convert/a71a2c92330c288df12431dadd34d628.png)
+![image-20210529160940639](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/db455c3ec81ec38d.webp)
 
 ### Redis介绍
 
@@ -234,7 +234,7 @@ exit
 - Redis自身是一个Map，其中所有的数据都是采用key: value的形式存储
 - 数据类型指的是存储的数据的类型，也就是value部分的类型，key 部分永远都是字符串
 
-![img](https://img-blog.csdnimg.cn/img_convert/945c0024677b3e8b331008cbbd33417d.png)
+![img](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/d90df7815e1075d4.webp)
 
 ### string
 
@@ -286,7 +286,7 @@ append key value
 
 根据以上的指令，单数据操作和多数据操作的选择：
 
-![image-20210529170810434](https://img-blog.csdnimg.cn/img_convert/cb345504eaecd03fe2e8c1a31642a353.png)
+![image-20210529170810434](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9d4b0844c92e0871.webp)
 
 Redis的数据处理上，单数据操作和多数据操作都会花费时间，但是在数据量特别大的时候，多数据操作一次发送和返回的数据量过大，可能会导致单线程阻塞，所以需要切割数据。根据上述指令操作可以看出，一般情况下，在一定范围内的单词多数据操作，花费的时间要小于多次的单数据操作。
 
@@ -294,7 +294,7 @@ Redis的数据处理上，单数据操作和多数据操作都会花费时间，
 
 大型企业级应用中，分表操作是基本操作，使用多张表存储同类型数据，但是对应的主键id必须保证统一性，不能重复。Orade数据库具有sequence设定，可以解决该问题，但是MySQl数据库并不具有类似的机制，那么如何解决？
 
-![image-20210529171319018](https://img-blog.csdnimg.cn/img_convert/e7becc89abc9fb1ab34580f9b75b9d53.png)
+![image-20210529171319018](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/5f601a495f2ff63c.webp)
 
 **解决方案**
 
@@ -371,7 +371,7 @@ user:id:3506728370	→	{ id:3506728370, name:春晚, fans:12210862, blogs:6164 ,
 - redis应用于各种结构型和非结构型高热度数据访问加速
 - 数据库中的热点数据key命名规范
 
-![image-20210529173754488](https://img-blog.csdnimg.cn/img_convert/300b3a32ec5a035f90a95bc3cda60e62.png)
+![image-20210529173754488](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/1732425bcd28d9a6.webp)
 
 #### 注意事项
 
@@ -399,7 +399,7 @@ user:id:3506728370	→	{ id:3506728370, name:春晚, fans:12210862, blogs:6164 ,
 
 对象类的数据如果具有较为频繁的更新需求，操作会显得笨重
 
-![image-20210529174027526](https://img-blog.csdnimg.cn/img_convert/7f870c8d8a7b73a455d6a8354f7ad7ac.png)
+![image-20210529174027526](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/00d559ca14a76fde.webp)
 
 - 新的存储需求：对一系列存储的数据进行编组，方便管理，典型应用存储对象信息
 - 需要的存储结构：一个存储空间保存多个键值对数据
@@ -546,9 +546,9 @@ hsetnx key field value
 - 需要的存储结构：一个存储空间保存多个数据，且通过数据可以体现进入顺序
 - list类型：保存多个数据，底层使用双向链表存储结构实现
 
-![image-20210529182146931](https://img-blog.csdnimg.cn/img_convert/6593b801a22da7ce23eda62bd8e6318b.png)
+![image-20210529182146931](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6045d127b3c7dbc9.webp)
 
-![image-20210529182311519](https://img-blog.csdnimg.cn/img_convert/3bcb0f4bef161e4398a6f39e534e2afe.png)
+![image-20210529182311519](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b3a320d768da6db2.webp)
 
 #### 基本操作
 
@@ -615,7 +615,7 @@ twitter、新浪微博、腾讯微博中个人用户的关注列表需要按照�
 
 企业运营过程中，系统将产生出大量的运营数据，如何保障多台服务器操作日志的统一顺序输出？
 
-![image-20210529184922754](https://img-blog.csdnimg.cn/img_convert/f28ad2fb42eeccd16e838446380d1ce1.png)
+![image-20210529184922754](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/fd9220d831588237.webp)
 
 **解决方案**
 
@@ -633,7 +633,7 @@ twitter、新浪微博、腾讯微博中个人用户的关注列表需要按照�
 - 需要的存储结构：能够保存大量的数据，高效的内部存储机制，便于查询
 - set类型：与hash存储结构完全相同，仅存储键，不存储值(nil)，并且值是不允许重复的
 
-![image-20210529185509880](https://img-blog.csdnimg.cn/img_convert/52c5f8f0a3f386a80d48a67655e96fcb.png)
+![image-20210529185509880](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/2e1b834e2e2a538e.webp)
 
 #### 基本操作
 
@@ -745,7 +745,7 @@ smove source destination member
 
 集团公司共具有12000名员工，内部OA系統中具有700多个角色，3000多 个业务操作，23000多种数据，每位员工具有一个或多 个角色，如何快速进行业务操作的权限校验？
 
-![image-20210529191522034](https://img-blog.csdnimg.cn/img_convert/8c93c83ac922f7b99d33f69a9dde4eb5.png)
+![image-20210529191522034](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9d7b8665be023080.webp)
 
 **解决方案**
 
@@ -807,7 +807,7 @@ ps：不是说爬虫一定做摧毁性的工作，有些小型网站需要爬虫
 - 需要的存储结构：新的存储模型，可以保存可排序的数据
 - sorted_ set类型：在set的存储结构基础上添加可排序字段
 
-![image-20210529193249705](https://img-blog.csdnimg.cn/img_convert/85ebc88fc0b2b59fb5e56d97a9731edb.png)
+![image-20210529193249705](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b6ff5d652d82fb92.webp)
 
 #### 基本操作
 
@@ -972,7 +972,7 @@ zincrby key increment member
     - 业务调用失败，计数-1
 - 遇到异常即+操作超过上限，视为使用达到上限
 
-![image-20210529222921012](https://img-blog.csdnimg.cn/img_convert/3a3462af621b81062c02d8edb3129694.png)
+![image-20210529222921012](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ec7c9239c80b48b3.webp)
 
 **建议**
 
@@ -1179,7 +1179,7 @@ flushall
     - Lettuce
 - C、C ++、C#、Erlang、Lua、Objective-C、Perl、PHP、Python、Ruby、Scala
 
-![image-20210530135005838](https://img-blog.csdnimg.cn/img_convert/186a0a59c050c34ba92b0b704238d92d.png)
+![image-20210530135005838](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/57fba5c5c94c2c5e.webp)
 
 ### HelloWorld (Jedis版)
 

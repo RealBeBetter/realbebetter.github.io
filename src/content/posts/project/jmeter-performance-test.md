@@ -35,22 +35,22 @@ Apache JMeter 可以用于对静态的和动态的资源（文件，Servlet，Pe
 - 安装 JMeter ，完成解压。
 
 一、打开 ApacheJMeter
-![image.png](https://img-blog.csdnimg.cn/img_convert/0aa988d1d13c6be4398d6115891b65dd.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/129ac020728e251f.webp)
 二、新建测试计划
-![image.png](https://img-blog.csdnimg.cn/img_convert/a3f46d993035bbfd8180f6ee1098d06c.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a55ada3aa9411a5c.webp)
 三、创建线程组
-![image.png](https://img-blog.csdnimg.cn/img_convert/165634fe29f9289958ab5376785eec2a.png)
-![image.png](https://img-blog.csdnimg.cn/img_convert/ea3968578a09b60358d036e5d5a62b1b.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/6aeb909ed18f68a9.webp)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/63646dacb42b72b8.webp)
 四、选中线程组，创建 HTTP 取样器
-![image.png](https://img-blog.csdnimg.cn/img_convert/aeb40081e46d0bb431790ddb8602b16a.png)
-![image.png](https://img-blog.csdnimg.cn/img_convert/d0bd90d3c5224f513e9e59af7e425868.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/41935fd5173debea.webp)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/64ba8fd6d2cba47d.webp)
 五、选择线程组，创建统一随机定时器
 
 > 这一项表示的是线程会在多久的时间间隔中启动并访问。
 
-![image.png](https://img-blog.csdnimg.cn/img_convert/bddd6d7bfaf9b47dbd05354e1e8b6508.png)
-![image.png](https://img-blog.csdnimg.cn/img_convert/18b8b45e65d44a33d95bfda6b011cc98.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ee0d9d04935d0a2f.webp)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/a40b094d65b9b03c.webp)
 六、创建聚合报告
-![image.png](https://img-blog.csdnimg.cn/img_convert/7faada46d7dad219decb331d49d7c835.png)
-![image.png](https://img-blog.csdnimg.cn/img_convert/392848504fb6de6e02290036b5f0083a.png)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/4f8b5cd370856936.webp)
+![image.png](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/88efb771629edef5.webp)
 聚合报告包含了吞吐量、异常等指标。

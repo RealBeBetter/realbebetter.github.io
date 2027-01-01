@@ -98,7 +98,7 @@ public class ClassLoaderDemo {
 
 Java反射机制：是指在运行时去获取一个类的变量和方法信息。然后通过获取到的信息来创建对象，调用方法的一种机制。由于这种动态性，可以极大的增强程序的灵活性，程序不用在编译期就完成确定，在运行期仍然可以扩展
 
-![image-20210528134700143](https://s2.loli.net/2022/04/06/AURKXGoW7TwnEFs.png)
+![image-20210528134700143](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ade8d25f0d47f35d.webp)
 
 #### 获取Class类的对象
 

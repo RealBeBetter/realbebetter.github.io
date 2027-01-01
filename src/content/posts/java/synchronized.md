@@ -28,7 +28,7 @@ Java程序在执行之前，编译器会对程序做一些优化。这些优化�
 
 主内存是一个所有线程都可以访问到的内存区，对于所有线程都是共享的，主要存放一些共享变量信息。
 
-![image-20210926222523059](https://s2.loli.net/2022/04/02/3MhboQstz4NHeWg.png)
+![image-20210926222523059](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/11d9e9a8a2b52c2e.webp)
 
 主要需要注意的点：
 
@@ -147,11 +147,11 @@ public class Uninterruptible {
 
 Lock是一个在Java中经常使用到的JDK提供的锁，本身是一个接口，我们经常使用到的是他的实现类。
 
-![image-20210927130636097](https://s2.loli.net/2022/04/02/YCNvHz6BF1Xq5us.png)
+![image-20210927130636097](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3bafe354ecff292e.webp)
 
 实现类有以下几种：
 
-![image-20210927130736017](https://s2.loli.net/2022/04/02/DOqY6E1G3VlMJZH.png)
+![image-20210927130736017](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/8382db3ed12ce372.webp)
 
 使用较多的是ReentrantLock类。
 
@@ -322,13 +322,13 @@ CAS操作依赖3个值：内存中的值V，旧的预估值X，要修改的新�
 
 Java 对象的布局如下所示：
 
-![image-20210927175141194](https://s2.loli.net/2022/04/02/vQi9bthrFYmDj5O.png)
+![image-20210927175141194](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/aa8667f57a2b3b54.webp)
 
 在加锁的过程中，锁的状态信息保存在对象头中。对象头中存在一个Mark Word字段，用于保存对象的各种信息，比如哈希码（Hash Code）、GC分代年龄、锁状态标志、线程持有的锁、偏向线程ID、偏向时间戳等。这个对象头的大小由虚拟机位数决定，64位或者32位，与虚拟机的位数一致。
 
 64位虚拟机下，Mark Word的存储结构如下：
 
-![image-20210927175904174](https://s2.loli.net/2022/04/09/9NCnbz1WBZS35j2.png)
+![image-20210927175904174](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/f9e53680dc2cc4bb.webp)
 
 对象布局中的对象头还存在一个Klass，一般被成为类型指针。在64位虚拟机中，Mark Word占8个byte，Klass占8个byte，一共占据16个字节，也就是128bit。
 

@@ -64,7 +64,7 @@ description: "传统项目指的是在一定范围内限定人群使用的项目
 
 ### 分布式架构演进
 
-![image-20210717105001868](https://s2.loli.net/2022/04/01/XQG5JixtjfrClLh.png)
+![image-20210717105001868](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0bd1e62514a985db.webp)
 
 Dubbo是SOA时代的产物，SpringCloud是微服务时代的产物
 
@@ -78,14 +78,14 @@ Dubbo是SOA时代的产物，SpringCloud是微服务时代的产物
 
 #### SOA架构
 
-![image-20210717105021613](https://s2.loli.net/2022/04/01/plO8vjT9g5Dm4yx.png)
+![image-20210717105021613](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ca4e07d26c6505dc.webp)
 
 - SOA：(Service-Oriented Architecture，面向服务的架构)是一个组件模型，它将应用程序的不同功能单元(称为服务)进行拆分，并通过这些服务之间定义良好的接口和契约联系起来
 - ESB：(Enterprise Service Bus)企业服务总线，服务中介。主要是提供了一个服务于服务之间的交互。ESB包含的功能有负载均衡，流量控制，加密处理，服务的监控，异常处理，监控告急等等。
 
 #### 微服务架构
 
-![image-20210717105039488](https://s2.loli.net/2022/04/01/P1nB7aW2lciwMNt.png)
+![image-20210717105039488](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/16a9ccc97a415f5b.webp)
 
 微服务架构就是将项目拆分成多个微服务组件，每个组件只访问自己的数据库即可。组件之间互不干扰，可以独立开发、设计、运行。
 
@@ -107,7 +107,7 @@ Dubbo是SOA时代的产物，SpringCloud是微服务时代的产物
 
 Dubbo的架构图
 
-![image-20210915160232669](https://s2.loli.net/2022/04/01/wRWu6DMpnYqerTj.png)
+![image-20210915160232669](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ee8f0ef15a829a6b.webp)
 
 根据架构图，我们可以得知一些Dubbo的启动信息。
 
@@ -134,19 +134,19 @@ Dubbo官方提供的注册中心参考手册，推荐使用的是Zookeeper注册
 
 使用之前，我们还需要做一些准备工作。首先，进入bin目录下，查看所有的解压之后的文件。准备为Zookeeper创建一份新的存放数据的文件夹。在`[root@localhost zookeeper]# mkdir zkdata`下创建名为zkdata的文件夹。进入conf目录下，将其中的zoo_sample.cfg文件复制一份，命名为zoo.cfg。使用命令`vim zoo.cfg`编译该文件，修改其中的dataDir的内容为`dataDir=/opt/zookeeper/zkdata`。
 
-![image-20210614153122475](https://s2.loli.net/2022/04/01/EWeSn3Au4F78bcp.png)
+![image-20210614153122475](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/35419d421c437b57.webp)
 
 Zookeeper服务启动流程：首先，进入安装路径下的bin目录，这个时候会看到很多标成绿色的文件。其中，zkServer.sh文件就是Zookeeper的启动执行文件，使用命令`./zkServer.sh start`启动Zookeeper服务。对应的停止命令就是将`start`改成`stop`命令。
 
-![image-20210614153802284](https://s2.loli.net/2022/04/01/RTIykFhpDJHL8jQ.png)
+![image-20210614153802284](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/74d3066e284e337e.webp)
 
 启动之后，会看到如下的提示：
 
-![image-20210614154025743](https://s2.loli.net/2022/04/01/E6eOYSuilfMX39Z.png)
+![image-20210614154025743](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/25b4145a47bff435.webp)
 
 使用命令`./zkServer.sh status`可以查看到zookeeper的状态：
 
-![image-20210614154329147](https://s2.loli.net/2022/04/01/GtaxFoskTLiCVXU.png)
+![image-20210614154329147](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c74be3bca5a3c691.webp)
 
 其中，有一些参数的含义需要了解。Client port客户端端口号为2181，客户端地址为localhost，Mode模式为单节点。
 
@@ -583,7 +583,7 @@ public class UserServiceImpl implements UserService {
 
 ### 超时与重试
 
-![image-20210713135959846](https://s2.loli.net/2022/04/01/wx6ITn1D5cNQGzt.png)
+![image-20210713135959846](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/3a221dde22538d1b.webp)
 
 超时机制
 
@@ -602,14 +602,14 @@ public class UserServiceImpl implements UserService {
 
 ### 多版本
 
-![image-20210713144610671](https://s2.loli.net/2022/04/01/L9BnWPCdi6xKZkX.png)
+![image-20210713144610671](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/7d80a02465986faa.webp)
 
 - 灰度发布：当出现新功能时，会让一部分用户先使用新功能，用户反馈没问题时，再将所有用户迁移到新功能，相当于小范围测试
 - dubbo中使用version属性来设置和调用同一个接口的不同版本
 
 ### 负载均衡
 
-![image-20210713150049379](https://s2.loli.net/2022/04/01/mdJrSWefphDq3wb.png)
+![image-20210713150049379](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/8857a62adb09abf8.webp)
 
 负载均衡首先要有集群，才能够实现负载均衡。主要是针对服务提供方进行，当有大量的服务消费者需要调用服务时，将请求均衡发送到集群中，交由多台机器共同完成大量请求。
 
@@ -619,7 +619,7 @@ Dubbo一共提供了四种负载均衡的策略：
 
   - 权重值配置：在Service的实现类上加上weight属性值，默认是0
 
-  - ![image-20210713145535839](https://s2.loli.net/2022/04/01/nJKTgEGfs6uDNSp.png)
+  - ![image-20210713145535839](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/c3cad95f84300215.webp)
 
   - 使用的时候在服务消费者方注入UserService的时候，配置Reference注解的时候加上：
 
@@ -629,7 +629,7 @@ Dubbo一共提供了四种负载均衡的策略：
     private UserService userService;
     ```
 
-  - ![image-20210713145853059](https://s2.loli.net/2022/04/01/M4xjORnhoIVULbv.png)
+  - ![image-20210713145853059](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9e64ae72b41d68f8.webp)
 
 - RandomRobin：按权重轮询
 

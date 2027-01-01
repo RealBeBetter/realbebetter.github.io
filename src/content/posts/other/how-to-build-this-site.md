@@ -18,7 +18,7 @@ description: "安装开发工具以及开发环境"
 
 - node核心                                 [node.js下载链接](https://nodejs.org/dist/v14.17.1/node-v14.17.1-x64.msi)
 
-- ![image-20210904211547688](https://s2.loli.net/2022/04/01/G5TUbNp6Fkwaxvo.png)
+- ![image-20210904211547688](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/86d1cc6f27481668.webp)
 
 - 安装cnpm，使用淘宝镜像
 
@@ -29,7 +29,7 @@ description: "安装开发工具以及开发环境"
     （上面的经测试可正常使用，下面的没测试过）
     ```
 
-  - ![image-20210904212943849](https://s2.loli.net/2022/04/01/QieZmbfaUYnqcw1.png)
+  - ![image-20210904212943849](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/06b3a7c59b4e7854.webp)
 
 - 安装Webpack，前端打包工具
 
@@ -39,7 +39,7 @@ description: "安装开发工具以及开发环境"
 
   - 使用上述命令安装webpack之后，使用命令`webpack -v`测试安装结果，之后按照提示安装webpack cli客户端：
 
-  - ![image-20210904213514966](https://s2.loli.net/2022/04/01/bOI4C3vj95DUflZ.png)
+  - ![image-20210904213514966](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0eec187a0ac39f1d.webp)
 
 - 安装vue-cli，构建工具，生成Vue工程模板
 
@@ -53,7 +53,7 @@ description: "安装开发工具以及开发环境"
     vue -V
     ```
 
-  - ![image-20210904213810840](https://s2.loli.net/2022/04/01/O7QrxCuJFKveSdL.png)
+  - ![image-20210904213810840](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/ebfaab27a215ec67.webp)
 
 ## 二、VuePress入门
 
@@ -125,7 +125,7 @@ description: "安装开发工具以及开发环境"
 
 编写完成的效果如下所示：
 
-![image-20210623163634898](https://s2.loli.net/2022/04/01/3WSkdCo4XEgDhl7.png)
+![image-20210623163634898](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/9d44c5c9bf6712c0.webp)
 
 ### 使用默认主题配置
 
@@ -155,7 +155,7 @@ footer: MIT Licensed | Copyright © 2018-present Evan You
 
 运行完成后，可以看到下面的页面：
 
-![image-20210623164509357](https://s2.loli.net/2022/04/01/h5RnGdlD4wSgYfo.png)
+![image-20210623164509357](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/0a3a0e5ded5b6b6e.webp)
 
 ### 页面路由的映射规则
 
@@ -173,7 +173,7 @@ footer: MIT Licensed | Copyright © 2018-present Evan You
 
 三、将该md文件剪切至docs文件夹下，命名为about.md，之后输入地址[关于我](http://localhost:8080/about.html)可以看到页面的内容
 
-![image-20210623170440159](https://s2.loli.net/2022/04/01/fIbQWgqBVp768cS.png)
+![image-20210623170440159](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/fd3ac7bf7cd7e191.webp)
 
 ### 导航栏的配置
 
@@ -201,7 +201,7 @@ module.exports = {
 
 这样编写之后，可以出现很多导航栏选项。
 
-![image-20210623172620654](https://s2.loli.net/2022/04/01/qH2zwyY8c5WEMDZ.png)
+![image-20210623172620654](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/fcb1fe7fddf6a4a3.webp)
 
 图片等静态资源存放在.vuepress/public/assets目录下，例如图片的路径为docs\.vuepress\public\assets\img\logo.img
 
@@ -238,15 +238,15 @@ theme-cli init blog
 
 四、根据提示完成初始化，从Git加载文件
 
-![image-20210904214603293](https://s2.loli.net/2022/04/01/KrDFN8CXlj6Qk3J.png)
+![image-20210904214603293](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/13346ebcb934390f.webp)
 
 五、完成初始化之后，文件目录结构如下：
 
-![img](https://s2.loli.net/2022/04/01/zEbTZrJ7WPwLpxy.png)
+![img](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b976877d82f17421.webp)
 
 六、可以在文件管理中查看整个项目的文件结构
 
-![image-20210904214835949](https://s2.loli.net/2022/04/01/d6g8LEcDl3WjMFf.png)
+![image-20210904214835949](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/bb915639910e80eb.webp)
 
 七、完成上述的步骤之后，启动项目的步骤如下：
 
@@ -263,7 +263,7 @@ npm run dev
 
 八、此时会自动跳转到浏览器，可以看到主页
 
-![image-20210904221206983](https://s2.loli.net/2022/04/01/C6UqY1Bofi32bS7.png)
+![image-20210904221206983](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/50a97cb1761655c3.webp)
 
 之后此时需要根据官方的设定去修改一些设定。
 
@@ -388,7 +388,7 @@ module.exports = {
 
 这样我们就能看到我们每篇文章的最底部都有留言功能了
 
-![img](https://s2.loli.net/2022/04/01/CY8NOg6ksdmBn5H.png)
+![img](https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/b08f81d768a077f8.webp)
 
 当然如果我们不想让某篇文章有留言板，也可以设置 isShowComments 属性为 false 即可
 
