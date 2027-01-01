@@ -120,7 +120,8 @@ Tokens live in `src/styles/global.css` (`:root` and `html[data-theme="dark"]`):
 
 - Paper `#faf7f1`, ink `#171410`, single vermilion accent `#bc3f16`
   (dark: paper `#131110`, accent `#e0653a`). One accent color only.
-- Serif display (Newsreader, italic mixing) for headlines; Chinese serif stack
+- Serif display (Newsreader, italic mixing) for headlines, one weight
+  site-wide (`--serif-weight: 480`); do not introduce other serif weights; Chinese serif stack
   (Songti SC / Noto Serif SC) for Chinese headings; Inter/system Chinese sans
   for body; IBM Plex Mono for dates, numbers, and micro-labels.
 - Hairline rules (`--hairline`) and numbered index rows instead of cards.

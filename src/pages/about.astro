@@ -84,12 +84,12 @@ import Base from '../layouts/Base.astro';
   h1 {
     font-family: var(--serif);
     font-size: clamp(56px, 8.5vw, 116px);
-    font-weight: 480;
+    font-weight: var(--serif-weight);
     letter-spacing: -0.025em;
     line-height: 1;
     margin: 24px 0 64px;
   }
-  h1 em { font-style: italic; font-weight: 420; }
+  h1 em { font-style: italic; font-weight: var(--serif-weight); }
   .grid {
     display: grid;
     grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
@@ -100,7 +100,7 @@ import Base from '../layouts/Base.astro';
   .lead {
     font-family: var(--serif);
     font-size: 27px;
-    font-weight: 460;
+    font-weight: var(--serif-weight);
     font-variation-settings: "opsz" 72;
     line-height: 1.5;
     margin-bottom: 32px;
@@ -109,7 +109,7 @@ import Base from '../layouts/Base.astro';
   .body h2 {
     font-family: var(--serif);
     font-size: 30px;
-    font-weight: 520;
+    font-weight: var(--serif-weight);
     margin: 56px 0 20px;
     padding-top: 28px;
     border-top: 1px solid var(--hairline);
@@ -151,7 +151,7 @@ import Base from '../layouts/Base.astro';
     text-transform: uppercase;
     color: var(--muted);
   }
-  .facts dd { font-family: var(--serif); font-size: 18px; text-align: right; }
+  .facts dd { font-family: var(--serif); font-weight: var(--serif-weight); font-size: 18px; text-align: right; }
   .facts a:hover { color: var(--accent); }
   @media (max-width: 900px) { .grid { grid-template-columns: 1fr; gap: 48px; } }
 </style>

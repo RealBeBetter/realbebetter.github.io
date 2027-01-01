@@ -116,12 +116,12 @@ const fmt = (d: Date) =>
   .hero-title {
     font-family: var(--serif);
     font-size: clamp(84px, 13.5vw, 196px);
-    font-weight: 480;
+    font-weight: var(--serif-weight);
     line-height: 0.94;
     letter-spacing: -0.025em;
     font-variation-settings: "opsz" 144;
   }
-  .hero-title em { font-style: italic; font-weight: 420; }
+  .hero-title em { font-style: italic; font-weight: var(--serif-weight); }
   .hero-title .dot { color: var(--accent); }
   .hero-vertical {
     position: absolute;
@@ -130,6 +130,7 @@ const fmt = (d: Date) =>
     writing-mode: vertical-rl;
     letter-spacing: 0.5em;
     font-family: var(--serif);
+    font-weight: var(--serif-weight);
     font-size: 15px;
     color: var(--muted);
   }
@@ -141,7 +142,7 @@ const fmt = (d: Date) =>
   }
   .hero-statement .en {
     font-family: var(--serif);
-    font-weight: 460;
+    font-weight: var(--serif-weight);
     font-variation-settings: "opsz" 72;
     font-size: clamp(26px, 3vw, 38px);
     line-height: 1.28;
@@ -173,7 +174,7 @@ const fmt = (d: Date) =>
     text-transform: uppercase;
     color: var(--muted);
   }
-  .hero-facts dd { font-family: var(--serif); font-size: 18px; text-align: right; }
+  .hero-facts dd { font-family: var(--serif); font-weight: var(--serif-weight); font-size: 18px; text-align: right; }
   .hero-facts dd a { margin-left: 18px; transition: color 0.25s; }
   .hero-facts dd a:hover { color: var(--accent); }
 
@@ -209,7 +210,7 @@ const fmt = (d: Date) =>
     display: block;
     font-family: var(--serif);
     font-size: 30px;
-    font-weight: 500;
+    font-weight: var(--serif-weight);
     line-height: 1.25;
     letter-spacing: -0.01em;
     transition: transform 0.4s var(--ease), color 0.3s;
@@ -234,6 +235,7 @@ const fmt = (d: Date) =>
   .post-tags { display: block; margin-top: 6px; color: var(--muted); text-transform: none; letter-spacing: 0.04em; }
   .post-arrow {
     font-family: var(--serif);
+    font-weight: var(--serif-weight);
     font-size: 22px;
     text-align: right;
     color: var(--muted);
@@ -252,6 +254,7 @@ const fmt = (d: Date) =>
   }
   .notes-statement {
     font-family: var(--serif);
+    font-weight: var(--serif-weight);
     font-size: clamp(30px, 3.6vw, 46px);
     line-height: 1.25;
     letter-spacing: -0.01em;

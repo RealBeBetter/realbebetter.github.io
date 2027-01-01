@@ -45,7 +45,7 @@ const fmt = (d: Date) =>
   .title {
     font-family: var(--serif);
     font-size: 26px;
-    font-weight: 500;
+    font-weight: var(--serif-weight);
     line-height: 1.3;
     letter-spacing: -0.01em;
     transition: transform 0.4s var(--ease), color 0.3s;
@@ -60,6 +60,7 @@ const fmt = (d: Date) =>
   }
   .arrow {
     font-family: var(--serif);
+    font-weight: var(--serif-weight);
     font-size: 20px;
     text-align: right;
     color: var(--muted);
