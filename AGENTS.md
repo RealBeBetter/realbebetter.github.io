@@ -17,7 +17,7 @@ specializes in AI development.
 
 - **Astro** (static output, no SSR adapter) + `@astrojs/sitemap`
 - **Pagefind** for search (`npm run build` runs `astro build && pagefind --site dist`)
-- Fonts via Fontsource: Fraunces Variable (serif display), Inter Variable
+- Fonts via Fontsource: Newsreader Variable (serif display), Inter Variable
   (sans), IBM Plex Mono (labels/dates)
 - Node 22 in CI; `npm ci` — always commit `package-lock.json` changes
 - Deployment: GitHub Actions (`.github/workflows/deploy.yml`) →
@@ -120,7 +120,7 @@ Tokens live in `src/styles/global.css` (`:root` and `html[data-theme="dark"]`):
 
 - Paper `#faf7f1`, ink `#171410`, single vermilion accent `#bc3f16`
   (dark: paper `#131110`, accent `#e0653a`). One accent color only.
-- Serif display (Fraunces, italic mixing) for headlines; Chinese serif stack
+- Serif display (Newsreader, italic mixing) for headlines; Chinese serif stack
   (Songti SC / Noto Serif SC) for Chinese headings; Inter/system Chinese sans
   for body; IBM Plex Mono for dates, numbers, and micro-labels.
 - Hairline rules (`--hairline`) and numbered index rows instead of cards.
