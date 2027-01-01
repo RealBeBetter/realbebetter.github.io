@@ -1,0 +1,21 @@
+name: Cleanup legacy VuePress files
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove legacy files and gh-pages branch
+        run: |
+          git config user.name "RealBeBetter"
+          git config user.email "swrely@qq.com"
+          git rm -r -q --ignore-unmatch docs .vuepress .idea deploy.sh .github/workflows/npm-publish-github-packages.yml
+          git commit -m "chore: remove legacy VuePress files"
+          git push origin main
+          git push origin --delete gh-pages || true
