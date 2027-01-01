@@ -94,7 +94,7 @@ description: "One or two sentences, used in lists, RSS and meta tags."
   `https://cdn.jsdelivr.net/gh/RealBeBetter/image@master/blog/<name>.webp`
 - To add an image: convert to WebP (quality ~82), commit it to
   `RealBeBetter/image` `blog/`, reference the jsDelivr URL. The migration
-  script and manifest are in that repo under `tools/blog-migration/`.
+  script and manifest are in that repo under `blog/migration/`.
 - Do not commit image binaries to this repository.
 - External links: prefer https; strip tracking parameters
   (CSDN `spm=`, `utm_*`, `ops_request_misc`, etc.). Do not rewrite URLs
